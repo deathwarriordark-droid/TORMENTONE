@@ -1,7 +1,7 @@
 // Carte da stampare: musicali (QR) ed extra (quiz, parole, mimo, imprevisti), con grafica personalizzabile.
 // La soluzione delle carte musicali NON è stampata: si vede solo nell'app.
 import { esc, qrSvg } from '../util.js';
-import { MODI } from '../modi.js';
+import { MODI, modoEsp, chiaveEsp } from '../modi.js';
 
 const PER_FOGLIO = 9;
 
@@ -101,13 +101,19 @@ export const carteMalus = (lista, g) => lista.flatMap((m) => Array.from({ length
 
 /** Carte modalità: sfondo bianco, un colore per carta, QR "#m/NOME" letto dal lettore. */
 const COLORI_MODO = ['var(--acc-ind)', 'var(--acc-con)', 'var(--acc-ext)'];
-export const carteModi = (base, g) => Object.entries(MODI).map(([k, m], i) => ({ r: retro(g, '🧭 MODALITÀ', 'extra'), f:
-  `<div class="carta fronte modo-carta" style="--acc:${COLORI_MODO[i % 3]}"><div class="modo">🧭 MODALITÀ</div>
+const fronteModo = (k, m, acc, base, g) => `<div class="carta fronte modo-carta" style="--acc:${acc}"><div class="modo">🧭 MODALITÀ</div>
     <div class="mc-nome">${m.icona} ${esc(m.nome)}</div>
     <div class="qr">${qrSvg(`${base}#m/${k}`)}</div>
     <div class="mc-chiede">${esc(m.chiede)}</div>
     <div class="mc-punti">${esc(m.punti)}</div>
-    ${g.mostraCodice ? `<div class="cod">M/${k}</div>` : ''}</div>` }));
+    ${g.mostraCodice ? `<div class="cod">M/${k}</div>` : ''}</div>`;
+export const carteModi = (base, g) => Object.entries(MODI).map(([k, m], i) => ({ r: retro(g, '🧭 MODALITÀ', 'extra'), f: fronteModo(k, m, COLORI_MODO[i % 3], base, g) }));
+
+/** Carta modalità di un mazzo espansione (QR "#m/ESP-<ID>"): si stampa in testa al mazzo, con il suo retro. */
+export function cartaModoEsp(e, base, g) {
+  const m = { ...modoEsp(e), chiede: modoEsp(e).chiede ?? `Solo carte ${e.icona || ''} ${e.nome}: segue la carta, 🎵 indovina o 🎤 continua` };
+  return { r: retroEsp(g, e, '🧭 MODALITÀ'), f: fronteModo(chiaveEsp(e), m, esc(e.colore || '#7b3fe4'), base, g) };
+}
 
 /**
  * Impagina le carte in fogli A4 da 9. Ogni carta è { f: fronte, r: retro } (o solo HTML del fronte).
@@ -150,7 +156,10 @@ const logoColori = () => '<div class="logo-stampa">T<span class="o"></span>RMENT
 const MALUS_SU = [7, 13, 18, 24, 29, 34, 38, 43, 47]; // caselle Malus del percorso
 
 /** Foglio A4 del percorso dei punti (serpentina 0–50) per pedine proprie. Poco inchiostro: fondo bianco, colori solo sui bordi. */
-export function fogliPunteggio(base) {
+export function fogliPunteggio(base, espansioni = []) {
+  // QR delle modalità in 2 righe; quelle dei mazzi espansione solo se stanno in 8 colonne (le caselle non si stringono)
+  const tutti = [...Object.entries(MODI), ...espansioni.map((e) => [chiaveEsp(e), modoEsp(e)])];
+  const modi = tutti.length <= 16 ? tutti : Object.entries(MODI);
   const COL = 6;
   const MAX = 50;
   const caselle = Array.from({ length: MAX + 1 }, (_, n) => {
@@ -167,6 +176,6 @@ export function fogliPunteggio(base) {
       chi si ferma su <b>⚠️ MALUS</b> pesca una carta Malus e la gioca alla prossima carta musicale</div></div>
     <div class="pt-griglia">${caselle}</div>
     <div class="pt-modi-tit">🧭 Modalità: il game master inquadra un QR con il lettore per cambiare modo di giocare</div>
-    <div class="pt-modi">${Object.entries(MODI).map(([k, m]) => `<div class="pt-modo">
+    <div class="pt-modi" style="grid-template-columns:repeat(${Math.max(6, Math.ceil(modi.length / 2))}, 1fr)">${modi.map(([k, m]) => `<div class="pt-modo">
       <div class="qr">${qrSvg(`${base}#m/${k}`)}</div><div class="pt-modo-nome">${m.icona} ${esc(m.nome)}</div></div>`).join('')}</div></div>`;
 }

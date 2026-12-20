@@ -16,6 +16,7 @@ function disegna() {
   $('#info').textContent = `Stanza ${codice}${st ? ` · ${st.giocatori} giocatori` : ''}`;
   if (!conn?.open || !st) { $('#stato').textContent = 'Collegamento al banco…'; $('#stato').className = ''; return; }
   $('#modo').textContent = `${st.modo?.icona ?? ''} ${st.modo?.nome ?? ''}`;
+  $('#modo').style.background = st.modo?.colore || ''; // mazzo espansione: il suo colore
   $('#carta').hidden = !st.carta;
   $('#carta').textContent = `Carta ${st.carta}`;
 

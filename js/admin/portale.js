@@ -1,6 +1,7 @@
 // Portale: catalogo canzoni (filtri, modifica, verifica video e anno) + stampa carte.
 import { esc, nuovoId, toast } from '../util.js';
 import { inEspansione, caricaEspansioni } from '../espansioni.js';
+import { chiaveEsp } from '../modi.js';
 import { totali, difficoltaReale, tempoMedio, esporta, importa } from '../statistiche.js';
 
 let brani = [];
@@ -182,6 +183,10 @@ const AZ = {
       <label class="riga"><input type="radio" name="esp-regola" value="elenco" ${r.codici ? 'checked' : ''}> Elenco di carte scelte a mano</label>
       ${r.codici ? elenco : filtro}
       <p><b>${membri(e).length} carte</b> · i codici restano quelli: una canzone può stare in più mazzi.</p>
+      <h3>🧭 Modalità mazzo</h3>
+      <p class="tenue small">Carta modalità <b>M/${esc(chiaveEsp(e))}</b>, stampata col mazzo: nel lettore valgono solo queste carte. Campi vuoti: come la Classica.</p>
+      ${[['consegna', 'Consegna', 'segue la carta: indovina o continua'], ['punti', 'Punti', 'come la Classica'], ['bonus', 'Bonus', 'es. +1 se indovini anche l\'anno']].map(([k, n, ph]) =>
+        `<label class="colonna">${n}<input data-esp-campo="regole.${k}" value="${esc(e.regole?.[k] ?? '')}" placeholder="${esc(ph)}"></label>`).join('')}
       <div class="riga"><button class="btn-no btn-piccolo" data-a="espElimina">🗑 Elimina</button><span class="spazio"></span>
         <button class="btn-giallo" data-a="espStampa">🖨️ Stampa il mazzo</button><button class="btn-pri" data-a="chiudiModale">Fatto</button></div>
     </div>`;
@@ -382,6 +387,11 @@ document.addEventListener('input', (e) => {
     if (k === 'nome' || k === 'icona' || k === 'colore') {
       esp[k] = ec.value;
       if (k === 'nome' && esp.nuova) espSel = esp.id = siglaLibera(ec.value, esp);
+    } else if (k.startsWith('regole.')) { // regole della modalità mazzo: { consegna, punti, bonus }, tutte facoltative
+      const r = (esp.regole ??= {});
+      const c = k.slice(7);
+      if (ec.value.trim()) r[c] = ec.value.trim(); else delete r[c];
+      if (!Object.keys(r).length) delete esp.regole;
     } else if (ec.value) esp.regola[k] = k === 'decennio' ? Number(ec.value) : ec.value;
     else delete esp.regola[k];
     espCambiata();
