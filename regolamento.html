@@ -12,8 +12,8 @@
     body { margin: 0; font-family: "Outfit", system-ui, sans-serif; color: #1a1030; background: #eee; line-height: 1.45; font-size: 10.5pt; }
     .pagina { max-width: 190mm; margin: 0 auto; background: #fff; padding: 12mm; }
     @media screen { .pagina { margin: 1em auto; box-shadow: 0 4px 20px rgba(0,0,0,.2); } }
-    @media print { body { background: #fff; } .pagina { padding: 0; } .no-stampa { display: none; } }
-    h1 { font-family: "Bungee", sans-serif; font-weight: 400; font-size: 30pt; margin: 0; background: linear-gradient(90deg, #e6a800, #ff3d8b 50%, #0bb4d6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    @media print { body { background: #fff; } .pagina { padding: 0; } .no-stampa { display: none !important; } }
+    h1 { display: inline-block; font-family: "Bungee", sans-serif; font-weight: 400; font-size: 30pt; margin: 0; background: linear-gradient(90deg, #e6a800, #ff3d8b 50%, #0bb4d6); -webkit-background-clip: text; background-clip: text; color: transparent; }
     h2 { font-family: "Bungee", sans-serif; font-weight: 400; font-size: 13pt; color: #6a1fd1; margin: 1.1em 0 .3em; break-after: avoid; }
     h3 { font-size: 11pt; margin: .8em 0 .2em; break-after: avoid; }
     .sottotitolo { font-size: 12pt; color: #6b5c8f; margin: .2em 0 1em; }
@@ -26,120 +26,140 @@
     table { border-collapse: collapse; width: 100%; font-size: 9.5pt; } td, th { border-bottom: 1px solid #e2d8f5; padding: .25em .3em; text-align: left; }
     .barra { position: sticky; top: 0; background: #120a24; color: #fff; padding: .6em 1em; display: flex; gap: 1em; align-items: center; }
     .barra button, .barra a { font: inherit; background: #ff3d8b; color: #fff; border: 0; border-radius: 99px; padding: .4em 1em; text-decoration: none; cursor: pointer; }
+    .breve { border: 2px solid #6a1fd1; background: #f6f1ff; border-radius: 12px; padding: .6em .9em; margin: 0 0 .8em; break-inside: avoid; }
+    .breve h2 { margin-top: 0; }
+    .breve ol { margin: 0; }
+    .otto td:first-child { font-weight: 700; white-space: nowrap; }
   </style>
 </head>
 <body>
   <div class="barra no-stampa"><a href="index.html">← Gioco</a><button onclick="print()">🖨️ Stampa / Salva PDF</button></div>
   <div class="pagina">
     <h1>TORMENTONE</h1>
-    <p class="sottotitolo">Il party game delle canzoni che non ti escono dalla testa · da 3 a 20 giocatori · 30–90 minuti</p>
+    <p class="sottotitolo">Il party game delle canzoni che non ti escono dalla testa · da 3 a 20 giocatori · perfetto in 8 · 30–90 minuti</p>
+
+    <div class="breve">
+      <h2>In breve</h2>
+      <ol>
+        <li>Si gioca <b>a squadre</b> (in 8: 4 coppie oppure 2 squadre da 4). Ogni squadra ha una pedina sul <b>tabellone</b>.</li>
+        <li>Il <b>game master</b> (GM) inquadra una carta con il telefono: parte la musica. Chi si prenota per primo risponde.</li>
+        <li>Ogni punto la pedina avanza di una casella. Sulle caselle <b>⚠️ MALUS</b> e <b>🎲 IMPREVISTO</b> si pesca una carta.</li>
+        <li>Tra una canzone e l'altra arrivano le <b>sfide extra</b>: domande, mimo, canzoni con una parola. Vince chi arriva a <b>🏆 50</b>.</li>
+      </ol>
+    </div>
 
     <div class="colonne">
+      <h2>Giocare in 8</h2>
+      <table class="otto">
+        <tr><th></th><th>4 coppie</th><th>2 squadre da 4</th></tr>
+        <tr><td>Pedine</td><td>4</td><td>2</td></tr>
+        <tr><td>Buzzer</td><td>un telefono per coppia</td><td>ognuno col suo telefono, ma tutti scrivono <b>il nome della squadra</b>: vale il primo che preme</td></tr>
+        <tr><td>Rispondere</td><td colspan="2">chi si prenota può consultarsi <b>3 secondi</b> con la sua squadra, poi risponde uno solo</td></tr>
+        <tr><td>Un giro</td><td>circa 25 minuti</td><td>circa 15 minuti</td></tr>
+        <tr><td>Partita</td><td>2–3 giri</td><td>3–4 giri</td></tr>
+      </table>
+      <p><b>Il game master gioca anche lui:</b> la soluzione compare sul telefono solo dopo <b>Rivela</b>, quindi non sa la risposta prima degli altri. A ogni giro il telefono passa alla squadra successiva. Chi preferisce può attivare nel lettore <b>🤖 Senza game master</b>: chi si prenota sceglie tra 4 risposte sul suo telefono e il punto si assegna da solo.</p>
+
+      <h2>La serata completa: 🎪 Gran varietà</h2>
+      <p>È il modo consigliato: dentro c'è tutto il gioco. Si gioca <b>a giri</b>; ogni giro è fatto così:</p>
+      <ol>
+        <li><b>5 carte musicali</b> con il buzzer, tutti contro tutti (vedi <i>Il turno con le carte musicali</i>).</li>
+        <li><b>⚡ Botta e risposta</b>: una carta per squadra.</li>
+        <li><b>🎭 Mima o canticchia</b>: una carta per squadra.</li>
+        <li><b>🎤 Parola al microfono</b>: 3 carte, tutti contro tutti.</li>
+      </ol>
+      <p>Dopo ogni giro si guarda il tabellone. Vince la prima squadra che arriva a <b>🏆 50</b>, oppure chi è più avanti all'ora stabilita. Le caselle ⚠️ Malus e 🎲 Imprevisto valgono in ogni momento della partita.</p>
+      <p>Per variare, il GM può cambiare il modo di giocare le carte musicali con le <b>carte modalità</b> (vedi in fondo): per esempio un giro di <b>📅 Indovina l'anno</b> o di <b>⚡ Intro lampo</b>.</p>
+
       <h2>Cosa serve</h2>
       <ul>
-        <li><b>Carte musicali</b> con QR: <span class="tag">🎵 INDOVINA</span> e <span class="tag con">🎤 CONTINUA</span>. Le stelle ★ indicano quanto è difficile la canzone.</li>
+        <li><b>Carte musicali</b> con QR: <span class="tag">🎵 INDOVINA</span> e <span class="tag con">🎤 CONTINUA</span>. Le stelle ★ dicono quanto è difficile la canzone.</li>
         <li><b>Carte extra</b> <span class="tag ext">EXTRA</span>: Botta e risposta, Parola al microfono, Mima o canticchia, Imprevisti, Malus.</li>
-        <li>Facoltativo: le <b>carte modalità</b> (12 carte con QR) per cambiare il modo di giocare le carte musicali.</li>
-        <li>Facoltativo: i <b>mazzi espansione</b> (Anni '80, Tormentoni d'estate, Fiori di Sanremo…): carte musicali con un retro colorato tutto loro.</li>
-        <li>Il <b>telefono del game master</b> con il sito del gioco: legge le carte, fa ascoltare lo spezzone e mostra la soluzione solo quando serve.</li>
-        <li>Il <b>tabellone segnapunti</b> (percorso da 0 a 50) e una pedina per giocatore o squadra.</li>
-        <li>Facoltativo: i <b>telefoni dei giocatori</b> come buzzer, un <b>timer</b> e il <b>segnapunti</b> digitale (sono nel sito).</li>
+        <li>Il <b>tabellone segnapunti</b> (da 0 a 50) e una pedina per squadra.</li>
+        <li>Il <b>telefono del GM</b> con il sito del gioco: legge le carte, fa ascoltare lo spezzone e mostra la soluzione solo dopo Rivela.</li>
+        <li>Facoltativi: i <b>telefoni dei giocatori</b> come buzzer, le <b>carte modalità</b>, i <b>mazzi espansione</b>, uno <b>schermo TV</b> (sito → <i>tv.html</i>, stesso codice stanza) con buzzer, classifica e soluzione in grande.</li>
       </ul>
 
       <h2>Preparazione</h2>
       <ol>
-        <li>Scegliete un <b>game master</b> (GM): legge le carte e fa da giudice. Si può cambiare a ogni giro.</li>
-        <li>Il GM apre il sito, tocca <b>Leggi le carte → Inizia a giocare</b> e sceglie la <b>difficoltà dello spezzone</b>.</li>
-        <li>Buzzer (facoltativo): il GM tocca <b>Collega i telefoni</b>; i giocatori inquadrano il QR della stanza e scrivono il loro nome.</li>
-        <li>Mescolate i mazzi e metteteli coperti al centro.</li>
+        <li>Fate le squadre e mettete le pedine sulla casella <b>VIA</b>.</li>
+        <li>Il GM apre il sito, tocca <b>Leggi le carte → Inizia a giocare</b> e sceglie la difficoltà dello spezzone (Medio va bene per iniziare).</li>
+        <li>Buzzer: il GM tocca <b>Collega i telefoni</b>; i giocatori inquadrano il QR della stanza e scrivono il nome (in 2 squadre da 4: il nome della squadra).</li>
+        <li>Mescolate i mazzi e metteteli coperti al centro: carte musicali, Botta e risposta, Mima, Parole, Malus, Imprevisti.</li>
       </ol>
 
-      <h2>Difficoltà</h2>
+      <h2>Il turno con le carte musicali</h2>
+      <ol>
+        <li>Il GM pesca una carta musicale e la inquadra: lo spezzone parte da solo.</li>
+        <li>Chi sa la risposta <b>si prenota</b>: col buzzer sul telefono, oppure battendo la mano sul tavolo. La musica si ferma e risponde il primo.</li>
+        <li>Se sbaglia, risponde il secondo prenotato, poi il terzo… Chi ha sbagliato non riprova su quella carta.</li>
+        <li>Il GM tocca <b>Rivela</b> e assegna i punti.</li>
+      </ol>
+      <div class="box ind"><span class="tag">🎵 INDOVINA LA CANZONE</span>
+        <p><b>Titolo e artista: 2 punti.</b> Solo uno dei due: 1 punto. Piccoli errori e titoli abbreviati vanno bene.</p></div>
+      <div class="box con"><span class="tag con">🎤 CONTINUA IL TESTO</span>
+        <p>La musica si ferma prima di una frase famosa: bisogna <b>cantare come continua</b> (4-5 parole giuste). <b>2 punti</b>, +1 con titolo e artista. Per controllare il GM tocca <b>Senti come continua</b>.</p></div>
       <table>
         <tr><th>Spezzone</th><th>Cosa si sente</th></tr>
         <tr><td>Facile</td><td>il ritornello, 15 secondi</td></tr>
-        <tr><td>Medio</td><td>il pezzo scelto per ogni canzone, ~15 secondi, di solito prima del titolo</td></tr>
+        <tr><td>Medio</td><td>il pezzo scelto per ogni canzone, circa 15 secondi</td></tr>
         <tr><td>Difficile</td><td>solo 6 secondi</td></tr>
       </table>
-      <p>Le stelle sulla carta (★ facile, ★★ media, ★★★ difficile) dicono quanto è conosciuta la canzone. Variante: <b>★★★ indovinata vale 1 punto in più</b>.</p>
+      <p>Variante: una canzone <b>★★★</b> indovinata vale 1 punto in più.</p>
 
-      <h2>Il turno base</h2>
-      <ol>
-        <li>Il GM pesca una carta musicale e la inquadra: lo spezzone parte da solo.</li>
-        <li>Chi vuole rispondere <b>si prenota</b>: con il buzzer sul telefono, oppure battendo la mano sul tavolo. Il primo risponde; la musica si ferma.</li>
-        <li>Se sbaglia, risponde il secondo che si è prenotato, poi il terzo… Chi ha sbagliato non può riprovare su quella carta.</li>
-        <li>Il GM tocca <b>Rivela</b>: la soluzione compare solo ora. Il GM assegna i punti.</li>
-      </ol>
-
-      <div class="box ind"><span class="tag">🎵 INDOVINA LA CANZONE</span>
-        <p><b>Titolo e artista: 2 punti.</b> Solo uno dei due: 1 punto. Il GM accetta piccoli errori di pronuncia o titoli abbreviati.</p></div>
-
-      <div class="box con"><span class="tag con">🎤 CONTINUA IL TESTO</span>
-        <p>La musica si ferma un attimo prima di una frase famosa. Chi si prenota deve <b>cantare come continua</b> (bastano 4-5 parole giuste): <b>2 punti</b>, +1 se dice anche titolo e artista. Per controllare, il GM tocca <b>Senti come continua</b>.</p></div>
-
-      <h2>Le sfide con le carte extra</h2>
+      <h2>Le sfide extra</h2>
       <div class="box ext"><span class="tag ext">⚡ BOTTA E RISPOSTA</span>
         <p>Un giocatore di un'altra squadra legge le domande a raffica per <b>45 secondi</b> (timer). La risposta è stampata capovolta in fondo alla carta: la vede solo chi legge. <b>1 punto per risposta</b>, si può passare.</p></div>
       <div class="box ext"><span class="tag ext">🎭 MIMA O CANTICCHIA</span>
-        <p>Chi recita guarda la carta di nascosto, sceglie una delle tre canzoni e la mima o la canticchia senza parole per <b>45 secondi</b>. La sua squadra indovina: <b>2 punti</b>. Se nessuno ci arriva, gli avversari hanno 15 secondi per rubare.</p></div>
+        <p>Uno della squadra guarda la carta di nascosto, sceglie una delle tre canzoni e la mima o la canticchia senza parole per <b>45 secondi</b>. La sua squadra indovina: <b>2 punti</b>. Se nessuno ci arriva, le altre squadre hanno 15 secondi per rubare.</p></div>
       <div class="box ext"><span class="tag ext">🎤 PAROLA AL MICROFONO</span>
-        <p>Si gira la carta: tutti cercano una canzone che contenga quella parola. Chi si prenota per primo canta il pezzo: <b>1 punto</b> per ogni canzone valida, poi si riapre il buzzer. Niente canzoni ripetute; i verbi si possono coniugare. Quando per 20 secondi nessuno canta, si passa alla parola dopo.</p></div>
-      <div class="box ext"><span class="tag ext">🎲 IMPREVISTO</span>
-        <p>Chi ferma la pedina su una <b>casella 🎲 IMPREVISTO</b> del tabellone pesca un imprevisto e lo applica subito (o lo tiene, se la carta lo dice).</p></div>
-      <h2>Il tabellone segnapunti</h2>
-      <p>Ogni giocatore o squadra ha una pedina sulla casella <b>VIA</b>. Per ogni punto guadagnato la pedina avanza di una casella; per ogni punto perso torna indietro di una (mai prima del VIA). Vince chi arriva per primo a <b>🏆 50</b>, oppure chi è più avanti allo scadere del tempo.</p>
-      <p><b>Caselle ⚠️ MALUS</b> (7, 13, 18, 24, 29, 34, 38, 43, 47): chi ci si ferma pesca subito una carta Malus e la gioca alla prossima carta musicale a cui risponde.</p>
-      <p><b>Caselle 🎲 IMPREVISTO</b> (4, 9, 15, 21, 27, 32, 41, 45): chi ci si ferma pesca subito una carta Imprevisto e la applica.</p>
-      <p>Se lo spostamento causato da un Malus o da un Imprevisto fa finire una pedina su un'altra casella speciale, non si pesca un'altra carta.</p>
+        <p>Si gira la carta: tutti cercano una canzone che contenga quella parola. Chi si prenota per primo canta il pezzo: <b>1 punto</b> per ogni canzone valida, poi si riapre il buzzer. Niente canzoni ripetute; i verbi si possono coniugare. Se per 20 secondi nessuno canta, si passa alla parola dopo.</p></div>
 
+      <h2>Il tabellone</h2>
+      <p>Per ogni punto guadagnato la pedina avanza di una casella; per ogni punto perso torna indietro di una (mai prima del VIA).</p>
       <div class="box ind"><span class="tag">⚠️ MALUS</span>
-        <p>Chi indovina <b>due carte di fila</b>, oppure chi ferma la pedina su una <b>casella ⚠️ MALUS</b> del tabellone, pesca un Malus e lo tiene scoperto davanti a sé. Alla prossima carta a cui risponde deve dire, oltre al solito, anche <b>il cantante</b>, <b>l'anno esatto</b> o <b>entrambi</b> (è scritto sulla carta). Tutto giusto: <b>+1 punto extra</b>. Se sbaglia anche una sola cosa perde i punti scritti sulla carta (−1, −2 o −3). Poi il Malus si scarta.</p></div>
+        <p>Caselle 7, 13, 18, 24, 29, 34, 38, 43, 47, oppure <b>due carte indovinate di fila</b>: si pesca un Malus e lo si tiene scoperto. Alla prossima carta musicale a cui la squadra risponde deve dire anche <b>il cantante</b>, <b>l'anno esatto</b> o <b>entrambi</b> (è scritto sulla carta). Tutto giusto: <b>+1 punto extra</b>; se sbaglia anche una cosa perde i punti scritti sulla carta (−1, −2 o −3). Poi il Malus si scarta.</p></div>
+      <div class="box ext"><span class="tag ext">🎲 IMPREVISTO</span>
+        <p>Caselle 4, 9, 15, 21, 27, 32, 41, 45: si pesca un imprevisto e lo si applica subito (o lo si tiene, se la carta lo dice).</p></div>
+      <p>Se un Malus o un Imprevisto sposta una pedina su un'altra casella speciale, non si pesca un'altra carta.</p>
 
-      <h2>Le carte modalità</h2>
-      <p>Un mazzetto di 12 carte con QR, una per modalità (gli stessi QR sono anche in fondo al tabellone segnapunti). Il GM sceglie la modalità che vuole e ne inquadra la carta con il lettore (o con la fotocamera del telefono): da quel momento ogni carta musicale si gioca in quella modalità, finché non inquadra un'altra carta modalità. Il lettore mostra cosa chiedere e quanti punti vale; <b>Classica</b> torna alle regole della carta.</p>
+      <h2>Altre modalità (per variare)</h2>
+      <p>Con le <b>carte modalità</b> (i QR sono anche in fondo al tabellone) il GM cambia come si giocano le carte musicali: inquadra la carta e vale fino alla prossima carta modalità. Il lettore mostra sempre cosa chiedere e quanti punti vale. <b>🃏 Classica</b> torna alle regole normali.</p>
+      <h3>Con il buzzer</h3>
       <table>
-        <tr><th>Modalità</th><th>Cosa si chiede</th><th>Punti</th></tr>
-        <tr><td>🃏 Classica</td><td>quello che dice la carta</td><td>come sopra</td></tr>
-        <tr><td>🎵 Indovina</td><td>titolo e artista, anche sulle carte 🎤</td><td>2 · 1 se solo uno</td></tr>
-        <tr><td>🎤 Continua il testo</td><td>cantare come prosegue, anche sulle carte 🎵</td><td>2 · +1 con titolo e artista</td></tr>
-        <tr><td>📅 Indovina l'anno</td><td>l'anno di uscita</td><td>esatto 3 · entro 2 anni 1</td></tr>
-        <tr><td>🎙️ Solo artista</td><td>chi la canta</td><td>1</td></tr>
-        <tr><td>⏳ Linea del tempo</td><td>a turno, niente buzzer: dove va nella tua fila</td><td>tieni la carta</td></tr>
-        <tr><td>🤝 Sfida a squadre</td><td>niente buzzer: ogni squadra scrive la risposta in 20"</td><td>2 a ogni squadra giusta · 1 se solo uno</td></tr>
-        <tr><td>⚠️ Malus</td><td>titolo, artista e anno esatto</td><td>tutto giusto 3 · errore −2</td></tr>
-        <tr><td>⚡ Intro lampo</td><td>titolo e artista dall'inizio dello spezzone: prima 2", poi il GM tocca <b>Ancora</b> per 5" e 10"</td><td>con 2" 3 · con 5" 2 · con 10" 1</td></tr>
-        <tr><td>🎲 Anno a scommessa</td><td>niente buzzer: tutti scrivono l'anno su un foglietto (20"), poi Rivela</td><td>il più vicino: esatto 3 · entro 2 anni 2 · entro 5 anni 1</td></tr>
-        <tr><td>🏃 Staffetta</td><td>solo carte 🎤: la squadra continua il testo, una parola a testa a turno</td><td>1 per ogni parola giusta di fila</td></tr>
-        <tr><td>🤫 Muto (labiale)</td><td>niente audio: il GM tocca <b>Mostra a chi mima</b>, canta lo spezzone senza voce e gli altri leggono il labiale; poi Rivela e ascolto</td><td>2 · 1 se solo uno</td></tr>
+        <tr><th>Modalità</th><th>Cosa si chiede · punti</th></tr>
+        <tr><td>🎵 Indovina</td><td>titolo e artista anche sulle carte 🎤 · 2 (1 se solo uno)</td></tr>
+        <tr><td>🎤 Continua il testo</td><td>come prosegue, anche sulle carte 🎵 · 2, +1 con titolo e artista</td></tr>
+        <tr><td>📅 Indovina l'anno</td><td>l'anno di uscita · esatto 3, entro 2 anni 1</td></tr>
+        <tr><td>🎙️ Solo artista</td><td>chi la canta · 1</td></tr>
+        <tr><td>⚡ Intro lampo</td><td>2 secondi, poi il GM tocca <b>Ancora</b> per 5" e 10" · 3, 2 o 1</td></tr>
+        <tr><td>⚠️ Malus</td><td>titolo, artista e anno esatto · tutto giusto 3, errore −2</td></tr>
+        <tr><td>🤫 Muto</td><td>niente audio: il GM canta senza voce, si legge il labiale · 2 (1 se solo uno)</td></tr>
+      </table>
+      <h3>Senza buzzer, a squadre</h3>
+      <table>
+        <tr><th>Modalità</th><th>Cosa si chiede · punti</th></tr>
+        <tr><td>🤝 Sfida a squadre</td><td>ogni squadra scrive titolo e artista in 20" · 2 a ogni squadra giusta (1 se solo uno)</td></tr>
+        <tr><td>🎲 Anno a scommessa</td><td>ogni squadra scrive l'anno in 20"; vince la più vicina · esatto 3, entro 2 anni 2, entro 5 anni 1</td></tr>
+        <tr><td>🏃 Staffetta</td><td>solo carte 🎤: la squadra continua il testo, una parola a testa · 1 per ogni parola giusta di fila</td></tr>
+        <tr><td>⏳ Linea del tempo</td><td>a turno: metti la carta al posto giusto nella tua fila di anni · tieni la carta, vince chi arriva a 10</td></tr>
       </table>
 
-      <h2>Mazzi espansione</h2>
-      <p>Mazzi a tema fatti con le stesse carte musicali: stesso QR e stesso codice, ma sul retro c'è <b>l'icona e il nome dell'espansione</b> con un <b>colore suo</b>, così a fine serata si separano al volo. Una canzone può stare in più mazzi. Si gioca un'espansione da sola (serata a tema) o mescolata al mazzo base. Le espansioni si creano nel portale e si stampano da <b>Carte da stampare → Mazzi espansione</b>.</p>
-
-      <h3>Giocare con un mazzo espansione</h3>
-      <p>Ogni mazzo ha in testa la sua <b>carta modalità</b> (stesso retro colorato, QR <b>M/ESP-…</b>). Il GM la inquadra col lettore: da quel momento il lettore mostra icona, nome e colore del mazzo e valgono <b>solo le sue carte</b>. Se finisce in mano una carta di un altro mazzo, il lettore avvisa <i>"Questa carta non è del mazzo…"</i> e non la suona: se ne pesca un'altra, oppure il GM tocca <b>Suona lo stesso</b>. Le carte seguono la loro consegna (🎵 indovina o 🎤 continua) con i punti della Classica, più il bonus del mazzo:</p>
+      <h3>Partite brevi</h3>
       <ul>
-        <li>🌹 Fiori di Sanremo: +1 se indovini anche l'anno del Festival.</li>
-        <li>🏖️ Tormentoni d'estate: +1 se balli per tutto lo spezzone.</li>
-        <li>📼 Anni '80: +1 se dici anche l'anno esatto.</li>
+        <li><b>⚡ Serata veloce</b> (30 minuti): solo carte musicali; vince chi arriva per primo a 15 punti.</li>
+        <li><b>⏳ Solo linea del tempo</b>: ognuno parte da una carta già rivelata con l'anno scritto a matita; a turno si piazza la carta nuova, se l'anno è al posto giusto la tieni. Anni uguali vanno bene da entrambi i lati. Vince chi arriva a <b>10 carte</b>.</li>
+        <li><b>🤝 Tutti contro il juke-box</b>: cooperativo, 5 vite; ogni carta sbagliata costa una vita. Arrivate a 20 carte indovinate prima di finirle.</li>
       </ul>
-      <p>Consegna, punti e bonus di ogni mazzo si cambiano nel portale (🧩 Espansione). Per tornare al gioco normale basta inquadrare un'altra carta modalità, per esempio 🃏 Classica.</p>
 
-      <h2>Formati di partita</h2>
-      <h3>⚡ Serata veloce (30 minuti)</h3>
-      <p>Solo carte musicali, livello Medio. Vince chi arriva per primo a <b>15 punti</b>.</p>
-      <h3>🎪 Gran varietà (60–90 minuti)</h3>
-      <p>Si gioca a giri: 5 carte musicali, 1 Botta e risposta per squadra, 1 Mima per squadra, 3 Parole al microfono. Dopo ogni giro si guarda il segnapunti. Si gioca per 3 giri o fino all'ora stabilita.</p>
-      <h3>⏳ Linea del tempo</h3>
-      <p>Ognuno parte con una carta già rivelata, con l'anno scritto a matita sul retro bianco. A turno il GM fa ascoltare una carta solo a te: mettila nella tua fila prima, dopo o tra le tue carte, poi il GM tocca Rivela. Se l'anno è al posto giusto la tieni (scrivi l'anno sul retro), altrimenti va scartata. Anni uguali vanno bene da entrambi i lati. Vince chi arriva prima a <b>10 carte</b>.</p>
-      <h3>🤝 Tutti contro il juke-box</h3>
-      <p>Cooperativo: giocate tutti insieme con 5 vite. Ogni carta sbagliata costa una vita; arrivate a 20 carte indovinate prima di finirle.</p>
+      <h3>Mazzi espansione</h3>
+      <p>Mazzi a tema (Anni '80, Tormentoni d'estate, Fiori di Sanremo…) con il retro colorato. In testa c'è la loro carta modalità: il GM la inquadra e valgono solo le carte di quel mazzo, con il suo bonus (🌹 +1 con l'anno del Festival, 🏖️ +1 se balli per tutto lo spezzone, 📼 +1 con l'anno esatto). Una carta di un altro mazzo non suona: se ne pesca un'altra o si tocca <b>Suona lo stesso</b>.</p>
 
       <h2>Il game master decide</h2>
       <ul>
-        <li>Risposte a metà, nomi storpiati e versioni cover: decide il GM, in modo coerente per tutta la serata.</li>
-        <li>Se una carta non suona (video non disponibile), si pesca la successiva: nessuna penalità.</li>
-        <li><b>Pareggio:</b> spareggio con carte a livello Difficile finché qualcuno indovina.</li>
+        <li>Risposte a metà, nomi storpiati e versioni cover: decide il GM, sempre allo stesso modo per tutta la serata.</li>
+        <li>Se una carta non suona (video non disponibile), si pesca la successiva senza penalità.</li>
+        <li><b>Pareggio:</b> spareggio con carte a livello Difficile finché una squadra indovina.</li>
       </ul>
     </div>
   </div>
