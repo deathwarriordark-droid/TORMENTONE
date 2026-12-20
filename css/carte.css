@@ -142,3 +142,22 @@
 .pt-modo .qr svg rect { fill: #fff; }
 .pt-modo .qr svg path { fill: #000; }
 .pt-modo-nome { font-size: 2.3mm; font-weight: 800; text-align: center; line-height: 1.1; }
+/* Tabellone Trivia "Il Vinile": disco di 400 × 297 mm su 2 A4 affiancati (fogliTrivia); fondo bianco, colori sui bordi */
+.foglio.trivia { display: block; padding: 0; position: relative; overflow: hidden; color: #120a24; font-family: "Outfit", system-ui, sans-serif; }
+.foglio.trivia > svg { position: absolute; left: 0; top: 0; width: 210mm; height: 297mm; }
+.foglio.trivia svg text { text-anchor: middle; dominant-baseline: central; font-family: "Outfit", sans-serif; }
+.tv-blocco { position: absolute; font-size: 3mm; line-height: 1.3; }
+.tv-blocco .logo-stampa { font-size: 9.5mm; }
+.tv-tit { font-family: "Bungee", sans-serif; font-size: 5mm; margin-top: 1.5mm; }
+.tv-h { font-family: "Bungee", sans-serif; font-size: 4mm; }
+.tv-nota { display: block; font-size: 2.5mm; font-weight: 700; opacity: .7; margin: 1mm 0; }
+.tv-legenda { display: flex; flex-direction: column; gap: 1.6mm; }
+.tv-voce { display: flex; gap: 2mm; align-items: center; font-size: 2.7mm; line-height: 1.2; }
+.tv-voce b { display: block; font-size: 3mm; }
+.tv-cas { flex: none; width: 9mm; height: 9mm; display: flex; align-items: center; justify-content: center; font-size: 5mm; border: .4mm solid var(--c); border-radius: 1.5mm; }
+.tv-lettore { display: flex; gap: 3mm; align-items: center; }
+.tv-lettore .qr { flex: none; width: 26mm; height: 26mm; padding: 1mm; background: #fff; box-shadow: none; border-radius: 0; }
+.tv-lettore .qr svg rect { fill: #fff; }
+.tv-lettore .qr svg path { fill: #000; }
+.tv-taglio { position: absolute; left: 10mm; top: 0; bottom: 0; border-left: .3mm dashed #888; }
+.tv-taglio span { position: absolute; right: 1.5mm; top: 75mm; transform: translateY(-50%) rotate(180deg); writing-mode: vertical-rl; font-size: 2.6mm; color: #666; white-space: nowrap; }

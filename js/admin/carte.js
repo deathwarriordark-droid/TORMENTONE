@@ -182,3 +182,84 @@ export function fogliPunteggio(base, espansioni = []) {
     <div class="pt-modi" style="grid-template-columns:repeat(${Math.max(6, Math.ceil(modi.length / 2))}, 1fr)">${modi.map(([k, m]) => `<div class="pt-modo">
       <div class="qr">${qrSvg(`${base}#m/${k}`)}</div><div class="pt-modo-nome">${m.icona} ${esc(m.nome)}</div></div>`).join('')}</div></div>`;
 }
+
+// ---------- tabellone Trivia "Il Vinile": anello di 36 caselle, 4 raggi verso il Palco, su 2 A4 da affiancare ----------
+const TV_CAT = { // le 4 categorie dei gettoni, nell'ordine dei Dischi d'oro
+  ind: { icona: '🎵', nome: 'Indovina la canzone', r: ['INDOVINA', 'LA CANZONE'], c: '#e6006e' },
+  con: { icona: '🎤', nome: 'Continua il testo', r: ['CONTINUA', 'IL TESTO'], c: '#d98a00' },
+  bot: { icona: '⚡', nome: 'Botta e risposta', r: ['BOTTA E', 'RISPOSTA'], c: '#0098c7' },
+  mim: { icona: '🎭', nome: 'Mima o canticchia', r: ['MIMA O', 'CANTICCHIA'], c: '#13a35a' },
+};
+const TV_SPEC = {
+  sfida: { icona: '⚔️', nome: 'Sfida per tutti', r: ['SFIDA', 'PER TUTTI'], c: '#120a24' },
+  malus: { icona: '⚠️', nome: 'Malus', r: ['MALUS'], c: '#ff4d5e', fondo: 'url(#tv-righe)' },
+  imp: { icona: '🎲', nome: 'Imprevisto', r: ['IMPREVISTO'], c: '#7b3fe4', fondo: 'url(#tv-punti)' },
+};
+
+/** Tabellone Trivia: disco su 400 × 297 mm diviso su 2 A4 (ogni foglio mostra la sua parte con il viewBox) (il foglio 2 si taglia sulla linea e si sovrappone al foglio 1). Fondo bianco, colori sui bordi. */
+export function fogliTrivia(base) {
+  const CX = 200, CY = 148.5, RE = 140, RI = 116, RP = 30, CAT = Object.keys(TV_CAT);
+  const p = (r, a) => `${(CX + r * Math.sin(a * Math.PI / 180)).toFixed(2)} ${(CY - r * Math.cos(a * Math.PI / 180)).toFixed(2)}`;
+  const settore = (r1, r2, a1, a2) => `M${p(r2, a1)}A${r2} ${r2} 0 0 1 ${p(r2, a2)}L${p(r1, a2)}A${r1} ${r1} 0 0 0 ${p(r1, a1)}Z`;
+  const tipo = (t) => TV_CAT[t] || TV_SPEC[t];
+  const stile = (t, disco) => { const d = tipo(t); return `fill="${d.fondo || (disco ? d.c + '24' : '#fff')}" stroke="${d.c}" stroke-width="${disco ? 1.8 : 1.1}" stroke-linejoin="round"`; };
+  // scritte girate per leggerle da fuori: chi siede su quel lato le vede dritte
+  const scritta = (t, a, r, disco) => { const d = tipo(t); return `<g transform="rotate(${a} ${CX} ${CY}) translate(${CX} ${CY - r}) rotate(180)" fill="${d.c}">
+    ${disco ? '<text y="-8" font-size="2.2" font-weight="800">💿 DISCO D\'ORO</text>' : ''}
+    <text y="${disco ? -2.4 : -3}" font-size="${disco ? 7 : 7.5}">${d.icona}</text>
+    ${d.r.map((s, i) => `<text y="${(disco ? 4 : 3.6) + i * 2.6}" font-size="2.2" font-weight="800">${s}</text>`).join('')}</g>`; };
+
+  // anello: casella 0 a destra della cima, un Disco d'oro ogni 9 (caselle 4, 13, 22, 31); tra due Dischi: le 4 categorie, 2 sfide, Malus e Imprevisto
+  const anello = (i) => { const j = (i + 32) % 36, k = Math.floor(j / 9), q = j % 9, c = (n) => CAT[(k + n) % 4];
+    if (!q) return [c(0), true];
+    const [x, y] = k % 2 ? ['imp', 'malus'] : ['malus', 'imp'];
+    return [[c(1), 'sfida', c(2), x, c(3), 'sfida', c(0), y][q - 1], false]; };
+  let caselle = '';
+  for (let i = 0; i < 36; i++) {
+    const [t, disco] = anello(i);
+    caselle += `<path d="${settore(RI + .6, RE - .6, i * 10 + .3, i * 10 + 9.7)}" ${stile(t, disco)}/>${scritta(t, i * 10 + 5, (RI + RE) / 2, disco)}`;
+  }
+  // raggi: dai Dischi d'oro (in diagonale, così la piega tra i fogli non taglia nessuna casella) al Palco, 4 caselle
+  const L = (RI - RP) / 4;
+  for (let k = 0; k < 4; k++) {
+    const a = 45 + 90 * k, c = (n) => CAT[(k + n) % 4];
+    [c(1), c(2), 'sfida', c(3)].forEach((t, j) => {
+      const ro = RI - j * L;
+      caselle += `<rect x="${CX - 10.4}" y="${(CY - ro + .6).toFixed(2)}" width="20.8" height="${(L - 1.2).toFixed(2)}" rx="1.5" transform="rotate(${a} ${CX} ${CY})" ${stile(t)}/>${scritta(t, a, ro - L / 2)}`;
+    });
+  }
+  const solchi = Array.from({ length: 27 }, (_, n) => `<circle cx="${CX}" cy="${CY}" r="${33 + n * 3}" fill="none" stroke="#e6e6e6" stroke-width=".25"/>`).join('');
+  const svg = (x0) => `<svg viewBox="${x0} 0 210 297" xmlns="http://www.w3.org/2000/svg">
+    <defs><pattern id="tv-righe" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="4" fill="#fff"/><rect width="2" height="4" fill="#fff0f1"/></pattern>
+      <pattern id="tv-punti" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="3" fill="#fff"/><circle cx="1.5" cy="1.5" r=".6" fill="#efe6ff"/></pattern></defs>
+    <circle cx="${CX}" cy="${CY}" r="${RE + 1.5}" fill="#fff" stroke="#120a24" stroke-width=".5"/>${solchi}${caselle}
+    <circle cx="${CX}" cy="${CY}" r="${RP}" fill="#fff" stroke="#120a24" stroke-width="1.3"/>
+    <circle cx="${CX}" cy="${CY}" r="${RP - 2.2}" fill="none" stroke="#ff3d8b" stroke-width=".5"/>
+    <text x="${CX}" y="${CY - 12}" font-size="8">🏆</text>
+    <text x="${CX}" y="${CY - 1}" font-size="7" style="font-family:Bungee" fill="#120a24">PALCO</text>
+    <text x="${CX}" y="${CY + 6.5}" font-size="2.6" font-weight="800" fill="#120a24">PARTENZA · FINALE</text>
+    ${[8, 289].map((y) => `<path d="M${CX - 3} ${y}h6M${CX} ${y - 3}v6" stroke="#120a24" stroke-width=".3"/>`).join('')}</svg>`;
+
+  const voce = (t, spiega, disco) => { const d = tipo(t); return `<div class="tv-voce"><span class="tv-cas" style="--c:${disco ? '#d4a017' : d.c};${disco ? 'background:#d4a01724;border-width:.6mm' : ''}">${disco ? '💿' : d.icona}</span><div><b>${disco ? 'Disco d\'oro' : d.nome}</b>${spiega}</div></div>`; };
+  const sinistra = `
+    <div class="tv-blocco" style="left:8mm;top:8mm;width:98mm">${logoColori()}<div class="tv-tit">💿 TRIVIA · Il Vinile</div></div>
+    <div class="tv-blocco tv-legenda" style="left:8mm;top:46mm;width:49mm">
+      <div class="tv-h">Le caselle</div>
+      <div class="tv-nota">Solo la tua squadra · giusto = tiri ancora (max 3 tiri)</div>
+      ${voce('ind', 'Pila 🎵: titolo e artista')}${voce('con', 'Pila 🎤: canta come prosegue')}
+      ${voce('bot', 'Un avversario legge una domanda: 10"')}${voce('mim', '45": la tua squadra indovina')}
+      ${voce('ind', 'Come la sua categoria: giusto = gettone', true)}
+      <div class="tv-nota">Per tutti</div>
+      ${voce('sfida', 'Carta musicale col buzzer: chi indovina avanza di 2')}
+      ${voce('malus', 'Peschi un Malus: vale alla tua prossima carta musicale')}${voce('imp', 'Peschi un imprevisto e lo applichi')}
+    </div>
+    <div class="tv-blocco tv-testo" style="left:8mm;top:256mm;width:96mm"><b>Turno:</b> tira il dado e muovi di quel numero nella direzione che vuoi; agli incroci scegli la strada. Si parte tutti dal 🏆 Palco.
+      <span class="tv-nota">Foglio 1 di 2: taglia il foglio 2 sulla linea e appoggialo qui a destra facendo combaciare il disco.</span></div>`;
+  const destra = `
+    <div class="tv-blocco tv-testo" style="left:102mm;top:8mm;width:100mm"><b>Come si vince:</b> conquista i 4 gettoni sui 💿 Dischi d'oro, torna al 🏆 Palco e supera la finale:
+      3 carte con le categorie scelte dagli avversari, ne bastano 2 giuste.</div>
+    <div class="tv-blocco tv-lettore" style="left:108mm;top:256mm;width:94mm"><div class="qr">${qrSvg(`${base}#m/CLASSICA`)}</div>
+      <div><b>Lettore carte</b> in modalità 🃏 Classica: inquadra prima di iniziare. Pile separate: carte 🎵 e carte 🎤.</div></div>`;
+  return `<div class="foglio trivia">${svg(0)}${sinistra}</div>
+    <div class="foglio trivia">${svg(190)}${destra}<div class="tv-taglio"><span>✂ taglia qui · foglio 2 di 2</span></div></div>`;
+}
