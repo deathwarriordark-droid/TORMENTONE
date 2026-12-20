@@ -6,7 +6,7 @@ separatori sono stampati a colori.
 
 ![Assieme](export/anteprima.png)
 
-- **Coperchio** 250 × 199 × 75 mm, a tutta altezza. **Fondo** 244 × 193 × 72 mm (dentro 241 × 190 × 70).
+- **Coperchio** 250 × 198 × 75 mm, a tutta altezza. **Fondo** 245 × 193 × 72 mm (dentro 242 × 190 × 70).
 - Dentro: due file di carte 63×88 in piedi (93 mm per fila), costola centrale alta 63 mm con scanalature ogni
   10 mm per i separatori, 3 mm sopra le linguette per il tabellone piegato.
 - Stampante: Bambu Lab X2D, ugello 0.4, piatto Textured PEI. **Nessun supporto** su nessun pezzo.
@@ -15,13 +15,13 @@ separatori sono stampati a colori.
 
 | # | Pezzo | File (cartella `export/`) | Filamenti | Peso* |
 |---|---|---|---|---|
-| 1 | Coperchio (capovolto) | `coperchio/tormentone-coperchio.3mf` | PETG Nero + PLA Giallo, Rosso, Verdino, Blu (grafica incassata 1,2 mm) | 288 g |
-| 2 | Fondo | `fondo/tormentone-fondo.3mf` | PETG Nero | 289 g |
+| 1 | Coperchio (capovolto) | `coperchio/tormentone-coperchio.3mf` | PETG Nero + PLA Giallo, Rosso, Verdino, Blu (grafica incassata 1,2 mm) | 281 g |
+| 2 | Fondo | `fondo/tormentone-fondo.3mf` | PETG Nero | 276 g |
 | 3 | Medaglioni CANTA e ASCOLTA | `medaglioni/tormentone-medaglioni.3mf` | PETG Nero + PLA Rosso, Giallo | 41 g |
 | 4 | Separatori A: Musica, Quiz, Parole, Mimo | `separatori-a/tormentone-separatori-a.3mf` | PLA Rosso, Giallo, Blu, Verdino | 40 g |
 | 5 | Separatori B: Imprevisti, Malus, Modalità, Espansioni | `separatori-b/tormentone-separatori-b.3mf` | PLA Rosso, Giallo, Blu, Verdino | 40 g |
 
-\* Stima del modello (pareti piene, 15 % riempimento). **Totale ≈ 700 g**, quasi tutto PETG nero (~600 g).
+\* Stima del modello (pareti piene, 15 % riempimento). **Totale ≈ 680 g**, quasi tutto PETG nero (~580 g).
 Il tempo e il peso veri li dà Bambu Studio dopo lo slicing.
 
 Ogni cartella ha la sua `scheda_stampa.md` (generata) con filamenti e controllo di stampabilità.
@@ -55,7 +55,8 @@ Le immagini `export/faccia_*.png` mostrano la faccia con la grafica, che in stam
 
 ## Ritocchi facili (dizionario `P` in testa a `modello_scatola.py`)
 
-- `parete` 2.4 → 2.0 e `fondo_parete` 1.8 → 1.6: circa 60 g di PETG in meno (la sede dei medaglioni resta 1 mm).
+- `parete` 2.0 e `fondo_parete` 1.6 (prima 2.4 e 1.8: ~20 g di PETG in meno). Sotto la sede dei medaglioni restano 1 mm
+  di parete, sotto le tasche della carta 1,6 mm: non scendere oltre.
 - `fila` larghezza di una fila, `fondo_h` altezza interna, `scan_passo` passo delle scanalature.
 - `tasca_lato` / `tasca_dentro`: se le cambi, cambia anche `fogli3d()` in `scatola.html` (foglio 1 mm più piccolo).
 

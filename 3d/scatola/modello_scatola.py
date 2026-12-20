@@ -35,12 +35,12 @@ P = dict(
     scan_passo=10,
     costola_h=63,       # costola a filo delle carte: il tabellone piegato ci appoggia sopra
     # fondo
-    fondo_parete=1.8,
+    fondo_parete=1.6,
     fondo_pavimento=1.6,
     fondo_h=72,         # dentro 70,4: carte 63 + linguette fino a 67 + tabellone piegato
     # coperchio
     L=250,              # lunghezza esterna (il piatto X2D è 256)
-    parete=2.4,
+    parete=2.0,
     cielo=2.8,          # spessore sopra: inlay 1,2 + PETG 1,2 + tasca interna 0,4
     gioco=0.4,          # fondo ↔ coperchio, per lato
     r=4,                # raggio spigoli verticali del coperchio

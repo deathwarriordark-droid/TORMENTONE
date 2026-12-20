@@ -1,7 +1,7 @@
 # Scheda di stampa — TORMENTONE fondo
 
 - **Stampante:** Bambu Lab X2D, ugello 0.4, piatto Textured PEI
-- **Dimensioni:** 244.4 × 193.2 × 72.0 mm (già orientato come va stampato)
+- **Dimensioni:** 245.2 × 192.8 × 72.0 mm (già orientato come va stampato)
 - **Uso:** decorativo
 
 ## Filamenti
@@ -10,7 +10,7 @@
 |---|---|---|
 | fondo | PETG Nero | AMS slot 1 |
 
-Peso stimato: PETG Nero ≈ 289 g
+Peso stimato: PETG Nero ≈ 276 g
 
 ## Impostazioni Bambu Studio
 
@@ -30,12 +30,12 @@ Peso stimato: PETG Nero ≈ 289 g
 
 ```
 Controllo stampabilità — TORMENTONE fondo
-✅ Dimensioni 244.4 × 193.2 × 72.0 mm entro il volume X2D (ugello singolo: 256×256×260)
+✅ Dimensioni 245.2 × 192.8 × 72.0 mm entro il volume X2D (ugello singolo: 256×256×260)
 ✅ Tutto appoggia sul piatto, nessun pezzo volante
-✅ Base d'appoggio 46866 mm², stabile
+✅ Base d'appoggio 46921 mm², stabile
 ✅ Nessuno sbalzo oltre 45°: stampa senza supporti
 ✅ Pareti e dettagli ≥ 0,8 mm
-Filamento stimato: PETG Nero ≈ 289 g
+Filamento stimato: PETG Nero ≈ 276 g
 ESITO: PRONTO PER LA STAMPA
 ```
 
