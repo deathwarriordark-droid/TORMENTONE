@@ -33,9 +33,14 @@
         <option value="verificare">Da verificare</option>
         <option value="senza">Senza video</option>
         <option value="doppi">Possibili doppioni</option>
+        <option value="uscite">Già giocate (statistiche)</option>
+        <option value="diverse">Difficoltà reale ≠ stelle</option>
       </select>
       <span id="conteggio" class="tenue"></span>
       <span class="spazio"></span>
+      <button class="btn-piccolo" data-a="statEsporta" title="Statistiche delle partite col buzzer, per carta">📊 Esporta statistiche</button>
+      <button class="btn-piccolo" data-a="statImporta" title="Unisce le statistiche di un altro telefono">📥 Importa statistiche</button>
+      <input type="file" id="stat-file" accept=".json,application/json" hidden>
       <button data-a="nuovo">➕ Nuova canzone</button>
       <button class="btn-giallo" data-a="apriStampa">🖨️ Stampa carte</button>
       <a class="btn" href="stampa.html?mazzo=tutti" target="_blank">🃏 Carte extra</a>

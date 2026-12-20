@@ -1,4 +1,5 @@
 // Pagina del giocatore: si collega alla stanza del banco e manda il "buzz".
+import { esc } from './util.js';
 const PREFISSO = 'tormentone-buzz-';
 const $ = (s) => document.querySelector(s);
 let conn = null;
@@ -6,6 +7,7 @@ let peer = null;
 let nome = localStorage.getItem('tormentone.nome') || '';
 let codice = (location.hash.slice(1) || '').toUpperCase();
 let stato = { stato: 'attesa' };
+let esito = null; // "✔ Giusto!" / "✘ Sbagliato" per un paio di secondi (senza game master)
 
 $('#nome').value = nome;
 $('#stanza').value = codice;
@@ -21,8 +23,10 @@ function mostra() {
   else if (s.stato === 'preso' && s.posizione) { vista = 'altro'; msg = `Risponde ${s.primo} · tu sei ${s.posizione}° in coda`; }
   else if (s.stato === 'preso' && !s.escluso) { vista = 'armato'; msg = `Risponde ${s.primo}: prenotati per il turno dopo!`; }
   else if (s.stato === 'preso') { vista = 'altro'; msg = `Risponde ${s.primo}`; }
+  if (!(s.stato === 'preso' && s.tuo)) $('#scelte').hidden = true;
+  $('#pulsante').hidden = !$('#scelte').hidden;
   document.body.dataset.s = vista;
-  $('#msg').textContent = msg;
+  $('#msg').textContent = esito || msg;
   $('#info').textContent = `${nome} · stanza ${codice} · ${s.punti ?? 0} punti`;
 }
 
@@ -32,6 +36,14 @@ function collega() {
     conn = peer.connect(PREFISSO + codice, { reliable: true });
     conn.on('open', () => { conn.send({ tipo: 'ciao', nome }); mostra(); });
     conn.on('data', (m) => {
+      if (m?.tipo === 'scelte') { mostraScelte(m); return; }
+      if (m?.tipo === 'esito') {
+        esito = m.ok ? '✔ Giusto! +1' : '✘ Sbagliato';
+        navigator.vibrate?.(m.ok ? [60, 40, 60] : 300);
+        setTimeout(() => { esito = null; mostra(); }, 2500);
+        mostra();
+        return;
+      }
       if (m?.tipo !== 'stato') return;
       const prima = stato;
       stato = m;
@@ -48,6 +60,23 @@ function collega() {
   });
   mostra();
 }
+
+/** Modalità senza game master: chi si è prenotato sceglie tra le risposte mandate dal banco. */
+function mostraScelte(m) {
+  const box = $('#scelte');
+  box.innerHTML = `<p class="domanda">${esc(m.domanda)}</p>` +
+    m.opzioni.map((o) => `<button class="scelta" data-i="${o.i}">${esc(o.testo)}</button>`).join('');
+  box.hidden = false;
+  navigator.vibrate?.([80, 40, 200]);
+  mostra();
+}
+$('#scelte').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-i]');
+  if (!b || !conn?.open) return;
+  conn.send({ tipo: 'scelta', i: Number(b.dataset.i) });
+  $('#scelte').querySelectorAll('button').forEach((x) => { x.disabled = true; });
+  b.classList.add('scelto');
+});
 
 $('#entra').onsubmit = (e) => {
   e.preventDefault();

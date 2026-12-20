@@ -1,10 +1,14 @@
 // Portale: catalogo canzoni (filtri, modifica, verifica video e anno) + stampa carte.
 import { esc, nuovoId, toast } from '../util.js';
+import { totali, difficoltaReale, tempoMedio, esporta, importa } from '../statistiche.js';
 
 let brani = [];
 let selId = null;
 let fileHandle = null;
 let modificato = false;
+let stat = totali(); // statistiche delle partite per codice carta
+const STELLE = (n) => '★'.repeat(n || 0);
+const diversa = (b) => { const r = difficoltaReale(stat[b.id]); return r != null && r !== (b.difficolta || 2); };
 
 const $ = (s) => document.querySelector(s);
 const decennio = (a) => Math.floor(a / 10) * 10;
@@ -45,7 +49,9 @@ function filtrati() {
     (!lin || (lin === 'it' ? b.lingua === 'it' : b.lingua !== 'it')) &&
     (st !== 'verificare' || b.daVerificare) &&
     (st !== 'senza' || !b.youtubeId) &&
-    (st !== 'doppi' || dop.get(chiave(b)) > 1))
+    (st !== 'doppi' || dop.get(chiave(b)) > 1) &&
+    (st !== 'uscite' || stat[b.id]?.u > 0) &&
+    (st !== 'diverse' || diversa(b)))
     .sort((a, b) => a.anno - b.anno || a.artista.localeCompare(b.artista));
 }
 
@@ -54,12 +60,26 @@ function disegnaTabella() {
   const lista = filtrati();
   const dop = doppioni();
   $('#conteggio').textContent = `${lista.length} di ${brani.length} · ${brani.filter((b) => b.daVerificare).length} da verificare`;
-  $('#tabella').innerHTML = `<thead><tr><th>Codice</th><th>Anno</th><th>Artista</th><th>Titolo</th><th>Tag</th><th>Spezzone</th><th>Video</th></tr></thead><tbody>${
+  $('#tabella').innerHTML = `<thead><tr><th>Codice</th><th>Anno</th><th>Artista</th><th>Titolo</th><th>Tag</th><th>Spezzone</th><th title="Partite col buzzer: uscite · indovinate · risposte sbagliate · tempo medio delle risposte giuste">Partite</th><th title="Stelle (da YouTube) → difficoltà reale dalle partite, con almeno 3 uscite">Difficoltà</th><th>Video</th></tr></thead><tbody>${
     lista.map((b) => `<tr data-id="${b.id}" class="${b.id === selId ? 'sel' : ''}">
       <td class="codice">${b.id}</td><td>${b.anno}</td><td>${esc(b.artista)}</td><td class="lungo">${esc(b.titolo)}${dop.get(chiave(b)) > 1 ? ' <span class="avviso" title="Possibile doppione">⚠</span>' : ''}</td>
       <td>${b.tag.map((t) => `<span class="tag">${esc(t)}</span>`).join('')}</td>
       <td>${b.tipo === 'continua' ? '🎤' : '🎵'} ${b.inizio || 0}–${b.fine || (b.inizio || 0) + 15}"</td>
+      <td>${cellaPartite(stat[b.id])}</td><td>${cellaDifficolta(b)}</td>
       <td>${!b.youtubeId ? '<span class="errore">manca</span>' : b.daVerificare ? '<span class="avviso">da verificare</span>' : '✔'}</td></tr>`).join('')}</tbody>`;
+}
+
+function cellaPartite(c) {
+  if (!c?.u) return '<span class="tenue">–</span>';
+  const t = tempoMedio(c);
+  return `${c.u}× · ✔${c.g} ✘${c.s}${t != null ? ` · ${t.toFixed(1)}s` : ''}`;
+}
+
+function cellaDifficolta(b) {
+  const r = difficoltaReale(stat[b.id]);
+  const stelle = STELLE(b.difficolta || 2);
+  if (r == null) return `${stelle}`;
+  return `${stelle} → <b class="${diversa(b) ? 'avviso' : ''}" title="Difficoltà reale dalle partite">${STELLE(r)}</b>`;
 }
 
 // ---------- editor ----------
@@ -215,6 +235,14 @@ const AZ = {
     avvisa();
   },
   chiudiModale() { $('#modale').innerHTML = ''; },
+  statEsporta() {
+    const a = Object.assign(document.createElement('a'), {
+      href: URL.createObjectURL(new Blob([esporta()], { type: 'application/json' })),
+      download: `tormentone-statistiche-${new Date().toISOString().slice(0, 10)}.json`,
+    });
+    a.click();
+  },
+  statImporta() { $('#stat-file').click(); },
   stampa() {
     const base = $('#s-base').value.trim();
     localStorage.setItem('tormentone.base', base);
@@ -251,7 +279,21 @@ document.addEventListener('input', (e) => {
   }
   if (e.target.closest('.filtri')) disegnaTabella();
 });
-document.addEventListener('change', (e) => {
+document.addEventListener('change', async (e) => {
+  if (e.target.id === 'stat-file') {
+    const f = e.target.files[0];
+    e.target.value = '';
+    if (!f) return;
+    try {
+      const n = importa(await f.text());
+      stat = totali();
+      disegnaTabella();
+      toast(n ? `Statistiche unite: ${n} telefon${n > 1 ? 'i' : 'o'} aggiornat${n > 1 ? 'i' : 'o'}` : 'Niente di nuovo in questo file');
+    } catch (err) {
+      toast(err.message || 'File non valido');
+    }
+    return;
+  }
   if (e.target.closest('.filtri')) disegnaTabella();
   // ricarica l'anteprima quando cambia il video o il secondo di partenza
   if (e.target.matches('[data-campo="youtubeId"], [data-campo="inizio"], [data-campo="fine"], [data-campo="tipo"], [data-campo="lingua"]')) disegnaEditor();

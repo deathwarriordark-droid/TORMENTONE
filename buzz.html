@@ -25,6 +25,10 @@
     @keyframes pulsa { 50% { transform: scale(1.04); } }
     #msg { font-size: 1.3em; font-weight: 800; min-height: 2.6em; }
     [hidden] { display: none !important; }
+    #scelte { display: flex; flex-direction: column; gap: .6em; width: min(92vw, 420px); }
+    #scelte .domanda { font-weight: 800; margin: 0; }
+    #scelte .scelta { padding: 1em; font-size: 1.1em; border-radius: 16px; }
+    #scelte .scelta.scelto { background: var(--viola); opacity: 1; }
     form { display: flex; flex-direction: column; gap: .8em; width: min(90vw, 340px); }
   </style>
 </head>
@@ -37,6 +41,7 @@
   </form>
   <div id="gioco" hidden>
     <p id="msg">Collegamento…</p>
+    <div id="scelte" hidden></div>
     <button id="pulsante">BUZZ</button>
     <p class="tenue" id="info"></p>
   </div>

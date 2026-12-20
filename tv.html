@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120a24">
+  <title>TORMENTONE – Schermo TV</title>
+  <link rel="icon" href="icona.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tema.css">
+  <style>
+    body { min-height: 100vh; font-size: clamp(16px, 1.6vw, 34px); overflow: hidden; }
+    [hidden] { display: none !important; }
+    #entra { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1em; }
+    #entra form { display: flex; gap: .6em; }
+    #entra input { text-transform: uppercase; letter-spacing: .3em; text-align: center; width: 8em; }
+    #tv { display: grid; grid-template-columns: 1fr 22em; grid-template-rows: auto 1fr; gap: 1em 2em; padding: 1.2em 2em; height: 100vh; }
+    .alto { grid-column: 1 / -1; display: flex; align-items: center; gap: 1em; }
+    .alto .logo { font-size: 1.6em; }
+    .spazio { flex: 1; }
+    .pill { background: var(--pannello); border-radius: 999px; padding: .3em 1em; box-shadow: inset 0 0 0 2px var(--bordo); white-space: nowrap; }
+    .centro-tv { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .6em; text-align: center; min-height: 0; }
+    #stato { font-family: var(--f-titolo); font-size: 3.4em; line-height: 1.1; }
+    #stato.armato { color: var(--rosa); animation: pulsa .9s infinite; }
+    #stato.preso { color: var(--verde); }
+    #sotto { font-size: 1.3em; color: var(--tenue); min-height: 1.4em; }
+    @keyframes pulsa { 50% { transform: scale(1.05); } }
+    #timer { font-family: var(--f-titolo); font-size: 4em; color: var(--ciano); }
+    #timer.urgente { color: var(--rosso); }
+    #sol { background: linear-gradient(135deg, var(--giallo), var(--arancio)); color: #241a00; border-radius: var(--raggio); padding: .6em 1.6em; box-shadow: var(--ombra); animation: entra .5s; }
+    #sol .anno { font-family: var(--f-titolo); font-size: 2.6em; line-height: 1; }
+    #sol .titolo { font-size: 2.2em; font-weight: 800; }
+    #sol .artista { font-size: 1.5em; font-weight: 600; }
+    @keyframes entra { from { transform: rotateY(90deg); } }
+    ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .35em; }
+    #coda { width: min(34em, 100%); }
+    #coda li, #classifica li { display: flex; gap: .6em; align-items: center; background: var(--pannello); border-radius: 14px; padding: .35em .9em; }
+    #coda li.risponde { box-shadow: inset 0 0 0 3px var(--verde); }
+    #coda li.fuori { opacity: .4; text-decoration: line-through; }
+    .ms { margin-left: auto; color: var(--giallo); font-variant-numeric: tabular-nums; }
+    .lato { background: var(--bg2); border-radius: var(--raggio); padding: 1em; overflow: hidden; }
+    .lato h2 { color: var(--giallo); font-size: 1.3em; }
+    #classifica li b { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    #classifica .num { font-family: var(--f-titolo); color: var(--ciano); }
+    #classifica li:first-child { box-shadow: inset 0 0 0 3px var(--giallo); }
+  </style>
+</head>
+<body>
+  <section id="entra">
+    <span class="logo" role="img" aria-label="Tormentone">T<span class="o"></span>RMENT<span class="o"></span>NE</span>
+    <h2>Schermo TV</h2>
+    <form><input id="stanza" maxlength="4" placeholder="CODICE" required><button class="btn-pri">Collega</button></form>
+    <p class="tenue">Il codice della stanza è sul telefono del banco, nel pannello del buzzer.</p>
+  </section>
+  <section id="tv" hidden>
+    <div class="alto">
+      <span class="logo" role="img" aria-label="Tormentone">T<span class="o"></span>RMENT<span class="o"></span>NE</span>
+      <span class="pill" id="modo"></span><span class="pill" id="carta" hidden></span>
+      <span class="spazio"></span><span class="tenue" id="info"></span>
+      <button class="btn-piccolo" id="schermo-intero" title="Schermo intero">⛶</button>
+    </div>
+    <main class="centro-tv">
+      <div id="stato">Collegamento…</div>
+      <div id="sotto"></div>
+      <div id="timer" hidden></div>
+      <div id="sol" hidden></div>
+      <ol id="coda"></ol>
+    </main>
+    <aside class="lato"><h2>🏆 Classifica</h2><ol id="classifica"></ol></aside>
+  </section>
+  <script src="vendor/peerjs.min.js"></script>
+  <script type="module" src="js/tv.js"></script>
+</body>
+</html>
