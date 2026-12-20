@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <title>TORMENTONE – Scatola da stampare</title>
+  <!-- scatola.html (versione piena) · scatola.html?eco (poco inchiostro). Fogli A4 orizzontali, scala 100%. -->
+  <link rel="icon" href="icona.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/scatola.css">
+</head>
+<body>
+  <div class="barra no-stampa">
+    <b>Scatola 27×19×7 cm</b>
+    <select id="versione">
+      <option value="piena">🎨 Piena a colori (fondo scuro)</option>
+      <option value="eco">💧 Poco inchiostro (fondo bianco)</option>
+    </select>
+    <button onclick="print()">🖨️ Stampa / Salva PDF</button>
+    <span class="nota">A4 orizzontale · Scala 100% (non «adatta alla pagina») · Margini: nessuno · Grafica di sfondo: sì</span>
+  </div>
+
+  <section class="anteprima no-stampa">
+    <h2>Anteprima della scatola montata</h2>
+    <p>Trascina per girarla. Solo per vederla a schermo: non si stampa.</p>
+    <div class="scena" id="scena"><div class="box3d" id="box3d"></div></div>
+  </section>
+
+  <!-- definizioni SVG condivise (sfumature e bagliore) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <radialGradient id="g-sf" cx=".74" cy=".62" r=".9">
+        <stop offset="0" stop-color="#4b2392"/><stop offset=".45" stop-color="#24124a"/><stop offset="1" stop-color="#120926"/>
+      </radialGradient>
+      <linearGradient id="g-eq" x1="0" y1="1" x2="0" y2="0">
+        <stop offset="0" stop-color="#ff3d8b"/><stop offset="1" stop-color="#ffd23f"/>
+      </linearGradient>
+      <radialGradient id="g-et" cx=".4" cy=".35" r=".75">
+        <stop offset="0" stop-color="#ff7ab0"/><stop offset="1" stop-color="#d4145f"/>
+      </radialGradient>
+      <filter id="bagliore" x="-20%" y="-20%" width="140%" height="140%">
+        <feGaussianBlur stdDeviation="1" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+      <g id="nota1"><ellipse cx="3.2" cy="13" rx="3.2" ry="2.3" transform="rotate(-20 3.2 13)"/><rect x="5.3" y="0" width="1.2" height="12.6"/><path d="M6.5 0c0 3.5 4.6 4.5 3.6 9.5-.4-2.6-2-4-3.6-4.3z"/></g>
+      <g id="nota2"><ellipse cx="3.2" cy="15" rx="3.2" ry="2.3" transform="rotate(-20 3.2 15)"/><ellipse cx="13.2" cy="13" rx="3.2" ry="2.3" transform="rotate(-20 13.2 13)"/><rect x="5.3" y="2.4" width="1.2" height="12.2"/><rect x="15.3" y=".4" width="1.2" height="12.2"/><path d="M5.3 1.4 16.5-.9v2.8L5.3 4.2z"/></g>
+    </defs>
+  </svg>
+
+  <div id="fogli">Preparo la scatola…</div>
+
+  <script src="vendor/qrcode.js"></script>
+  <script type="module">
+    import { qrSvg } from './js/util.js';
+    import { MODI } from './js/modi.js';
+    import { terneMimo, carteMalus, GRAFICA_BASE } from './js/admin/carte.js';
+
+    const SITO = 'https://deathwarriordark-droid.github.io/TORMENTONE/';
+    const p = new URLSearchParams(location.search);
+    const ECO = p.has('eco');
+    document.documentElement.classList.toggle('eco', ECO);
+    const sel = document.getElementById('versione');
+    sel.value = ECO ? 'eco' : 'piena';
+    sel.onchange = () => { location.search = sel.value === 'eco' ? '?eco' : ''; };
+
+    // Misure in mm, decise con Nicolas: scatola 27×19×7 cm, coperchio a tutta altezza, fustella su fogli A4.
+    const C = { L: 270, W: 190, H: 70 }; // coperchio (esterno)
+    const F = { L: 266, W: 186, H: 68 }; // fondo: entra nel coperchio con ~1,5 mm di gioco per lato
+    const AL = 12; // alette di colla
+    const AB = 2;  // abbondanza di colore oltre la linea di taglio
+
+    // ---------- quante carte ci sono (per il retro e i separatori) ----------
+    const json = (n) => fetch(`dati/${n}.json`, { cache: 'no-cache' }).then((r) => r.json());
+    const brani = (await json('brani')).filter((b) => b.youtubeId && !b.ritirata);
+    const N = {
+      musica: brani.length,
+      quiz: (await json('quiz')).length,
+      parole: (await json('parole')).length,
+      mimo: terneMimo(brani).length,
+      imprevisti: (await json('imprevisti')).length,
+      malus: carteMalus(await json('malus'), GRAFICA_BASE).length,
+      modi: Object.keys(MODI).length,
+    };
+    const oltre = Math.floor(N.musica / 10) * 10;
+
+    // ---------- icone (tratto, 24×24) ----------
+    const ICONE = {
+      CLASSICA: '<rect x="3.5" y="5" width="11" height="15.5" rx="2"/><path d="M8.5 3h8.5a2 2 0 0 1 2 2v13.5"/>',
+      INDOVINA: '<path d="M9 18V5l10-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/>',
+      CONTINUA: '<rect x="9" y="2.5" width="6" height="11.5" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5M8 21.5h8"/>',
+      ANNO: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h2M14 14h2M8 17.5h2"/>',
+      ARTISTA: '<circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/>',
+      LINEA: '<path d="M2.5 12h19"/><circle cx="6" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="18" cy="12" r="2"/><path d="M6 5.5v3.5M12 15v3.5M18 5.5v3.5"/>',
+      SQUADRE: '<circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="8" r="3"/><path d="M2 20a6 6 0 0 1 12 0M10.5 20a6 6 0 0 1 12 0"/>',
+      MALUS: '<path d="M12 3 2 20.5h20z"/><path d="M12 10v4.5M12 17.5v.3"/>',
+      GIOCATORI: '<circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="8" r="3"/><path d="M2 20a6 6 0 0 1 12 0M10.5 20a6 6 0 0 1 12 0"/>',
+      ETA: '<circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/>',
+      DURATA: '<circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2.2"/>',
+      QUIZ: '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+      MIMO: '<circle cx="12" cy="12" r="9.5"/><path d="M8 14.5a5 5 0 0 0 8 0M9 9.5h.01M15 9.5h.01"/>',
+      DADO: '<rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M8.5 8.5h.01M15.5 8.5h.01M12 12h.01M8.5 15.5h.01M15.5 15.5h.01"/>',
+      BUSSOLA: '<circle cx="12" cy="12" r="9.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
+      PIU: '<rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M12 8v8M8 12h8"/>',
+    };
+    const ico = (k) => `<svg class="ico" viewBox="0 0 24 24">${ICONE[k]}</svg>`;
+    const logo = () => '<div class="logo-s" role="img" aria-label="TORMENTONE">T<span class="o"></span>RMENT<span class="o"></span>NE</div>';
+    const badge = () => `<div class="badge">${[['GIOCATORI', '3–20 giocatori'], ['ETA', '14+'], ['DURATA', '30–90 min']]
+      .map(([i, t]) => `<span>${ico(i)}${t}</span>`).join('')}</div>`;
+    const SLOGAN = 'Il party game delle canzoni che non ti escono dalla testa'; // come la home del sito
+    const COLORE_MODO = { CLASSICA: 'rosa', INDOVINA: 'ciano', CONTINUA: 'arancio', ANNO: 'giallo', ARTISTA: 'viola', LINEA: 'ciano', SQUADRE: 'verde', MALUS: 'rosso' };
+
+    // ---------- pezzi di illustrazione ----------
+    const r2 = (n) => Math.round(n * 100) / 100;
+    function onda(y, amp, per, fase, x0, x1) {
+      let d = '';
+      for (let x = x0; x <= x1; x += 1.5) {
+        const inv = Math.sin(Math.PI * (x - x0) / (x1 - x0)); // si apre e si chiude
+        d += `${d ? 'L' : 'M'}${r2(x)} ${r2(y + Math.sin((x / per) * 2 * Math.PI + fase) * amp * inv)}`;
+      }
+      return d;
+    }
+    const barre = (x0, base, alt, larg = 5, passo = 7.4) => `<g class="barre">${alt.map((h, i) =>
+      `<rect x="${r2(x0 + i * passo)}" y="${base - h}" width="${larg}" height="${h}" rx="1.2"/>`).join('')}</g>`;
+    const nota = (id, x, y, s, rot, col) => `<use href="#${id}" class="nota" fill="var(--${col})" transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"/>`;
+    const brillo = (x, y, s) => `<path class="brillo" transform="translate(${x} ${y}) scale(${s})" d="M0-3 .7-.7 3 0 .7.7 0 3-.7.7-3 0-.7-.7z"/>`;
+
+    function disco(cx, cy, r) {
+      let solchi = '';
+      for (let k = 26; k < r - 2; k += 2.1) solchi += `<circle r="${r2(k)}"/>`;
+      return `<g transform="translate(${cx} ${cy})">
+        <circle class="disco" r="${r}"/>
+        <g class="solchi">${solchi}</g>
+        <path class="riflesso" d="M0 0L${r2(r * Math.cos(-1.2))} ${r2(r * Math.sin(-1.2))}A${r} ${r} 0 0 1 ${r2(r * Math.cos(-.75))} ${r2(r * Math.sin(-.75))}Z"/>
+        <path class="riflesso" d="M0 0L${r2(r * Math.cos(1.95))} ${r2(r * Math.sin(1.95))}A${r} ${r} 0 0 1 ${r2(r * Math.cos(2.4))} ${r2(r * Math.sin(2.4))}Z"/>
+        <circle class="etichetta" r="23"/>
+        <circle r="20.5" fill="none" stroke="#ffd23f" stroke-width=".5" opacity=".8"/>
+        <text y="-7" text-anchor="middle" font-family="Bungee" font-size="5" fill="#fff">TORMENTONE</text>
+        <text y="12" text-anchor="middle" font-family="Outfit" font-weight="800" font-size="3" fill="#fff" letter-spacing=".4">LATO A · 33 GIRI</text>
+        <circle r="2.2" fill="#120926"/>
+        <circle class="bordo-disco" r="${r + 1.5}"/>
+      </g>`;
+    }
+
+    function illSopra() {
+      let anelli = '';
+      for (let k = 86; k < 260; k += 9) anelli += `<circle cx="214" cy="128" r="${k}"/>`;
+      return `<rect class="sf" width="270" height="190"/>
+        <g class="anelli">${anelli}</g>
+        ${barre(13, 140, [12, 20, 28, 17, 34, 26, 42, 31, 22, 38, 19, 33, 25, 15, 27, 11])}
+        <path class="onda" stroke="var(--rosa)" d="${onda(150, 5, 38, 0, 0, 150)}"/>
+        <path class="onda" stroke="var(--ciano)" d="${onda(150, 3.5, 26, 1.3, 0, 150)}"/>
+        <path class="onda" stroke="var(--giallo)" stroke-width=".5" d="${onda(150, 2.2, 17, 2.4, 0, 150)}"/>
+        ${disco(214, 128, 74)}
+        <circle class="perno" cx="258" cy="40" r="6.5"/>
+        <path class="braccio" d="M258 40 L246 86 L237 97"/>
+        <rect class="testina" x="231" y="94" width="9" height="5" rx="1" transform="rotate(-48 235 97)"/>
+        <g class="bollino" transform="translate(163 64) rotate(-12)">
+          <circle r="16.5"/>
+          <text class="p" y="-6" font-size="3.4">OLTRE</text>
+          <text y="4.2" font-size="9.5">${oltre}</text>
+          <text class="p" y="10" font-size="3.4">CANZONI</text>
+        </g>
+        ${nota('nota2', 232, 10, 1.05, 12, 'giallo')}
+        ${nota('nota1', 140, 88, .9, -14, 'ciano')}
+        ${nota('nota1', 112, 70, .7, 18, 'rosa')}
+        ${nota('nota2', 150, 158, .8, -8, 'verde')}
+        ${nota('nota1', 196, 170, .7, 10, 'giallo')}
+        ${brillo(215, 22, 1.2)}${brillo(184, 14, .8)}${brillo(136, 128, .9)}${brillo(262, 172, 1)}${brillo(122, 176, .7)}`;
+    }
+
+    // ---------- facce ----------
+    const artSopra = () => `<div class="arte scura"><svg class="ill" viewBox="0 0 270 190">${illSopra()}</svg>
+      <div class="s-logo">${logo()}</div>
+      <div class="s-slogan">Il party game delle canzoni<br>che non ti escono dalla testa</div>
+      <div class="s-tag">Ascolta · Indovina · Canta</div>
+      <div class="s-badge">${badge()}</div></div>`;
+
+    const artLatoLogo = () => `<div class="arte scura"><svg class="ill" viewBox="0 0 270 70">
+        ${barre(10, 54, [8, 14, 22, 12, 28, 18, 10], 4, 6)}
+        ${barre(218, 54, [10, 18, 28, 12, 22, 14, 8], 4, 6)}
+        <path class="onda" stroke="var(--rosa)" d="${onda(62, 1.6, 20, 0, 0, 270)}"/>
+        <path class="onda" stroke="var(--ciano)" d="${onda(8, 1.6, 26, 1, 0, 270)}"/>
+        ${nota('nota1', 66, 14, .75, -12, 'giallo')}${nota('nota2', 192, 12, .75, 10, 'ciano')}
+      </svg><div class="l-centro">${logo()}<div class="l-slogan">${SLOGAN}</div></div></div>`;
+
+    const artLatoModi = () => `<div class="arte scura">
+      <div class="m-testa">${logo()}<span>8 modi di giocare</span></div>
+      <div class="m-riga">${Object.entries(MODI).map(([k, m]) =>
+        `<div class="m-modo" style="--c:var(--${COLORE_MODO[k] || 'ciano'})"><div class="m-cerchio">${ico(k)}</div>${m.nome}</div>`).join('')}</div>
+      <div class="m-sotto">Scegli come giocare inquadrando una carta Modalità</div></div>`;
+
+    const artLatoCorto = () => `<div class="arte scura l-corto"><svg class="ill" viewBox="0 0 190 70">
+        <path class="onda" stroke="var(--rosa)" d="${onda(63, 1.6, 20, 0, 0, 190)}"/>
+        <path class="onda" stroke="var(--ciano)" d="${onda(7, 1.6, 26, 1, 0, 190)}"/>
+      </svg><div class="l-centro">${logo()}${badge()}</div></div>`;
+
+    const artFondoLato = (testo) => `<div class="arte chiara"><div class="f-striscia"></div>
+      <div class="f-centro">${logo()}<span>${testo}</span></div></div>`;
+
+    const artRetro = () => `<div class="arte scura">
+      <div class="r-testa">${logo()}<div class="r-slogan">${SLOGAN}</div></div>
+      <div class="r-corpo">
+        <div class="r-col"><h3>Nella scatola</h3><ul>
+          <li><b>${N.musica}</b> carte musicali con QR</li>
+          <li><b>${N.quiz}</b> carte Botta e risposta</li>
+          <li><b>${N.parole}</b> carte Parola al microfono</li>
+          <li><b>${N.mimo}</b> carte Mima o canticchia</li>
+          <li><b>${N.imprevisti}</b> carte Imprevisti</li>
+          <li><b>${N.malus}</b> carte Malus</li>
+          <li><b>${N.modi}</b> carte Modalità</li>
+          <li><b>1</b> tabellone segnapunti 0–50</li>
+          <li><b>6</b> pedine</li>
+          <li><b>8</b> separatori per i mazzi</li>
+          <li><b>1</b> regolamento</li>
+        </ul></div>
+        <div class="r-col"><h3>Come si gioca</h3><ol class="passi">
+          <li style="--c:var(--rosa)"><span class="n">1</span><div><strong>Apri il gioco</strong>Inquadra il QR qui accanto con il telefono del game master e tocca «Leggi le carte».</div></li>
+          <li style="--c:var(--ciano)"><span class="n">2</span><div><strong>Pesca e ascolta</strong>Inquadra il QR di una carta: parte un pezzo del brano, senza titolo.</div></li>
+          <li style="--c:var(--giallo)"><span class="n">3</span><div><strong>Indovina e avanza</strong>Chi risponde giusto per primo prende punti e muove la pedina. Chi arriva a 50 vince!</div></li>
+        </ol></div>
+        <div class="r-col r-qr"><div class="qr-box">${qrSvg(SITO)}</div><b>Inquadra e gioca</b><span>deathwarriordark-droid.github.io<br>/TORMENTONE</span></div>
+      </div>
+      <div class="r-piede">${badge()}<span class="nota">Serve uno smartphone connesso a internet: la musica parte dal telefono del game master.</span></div>
+      <div class="r-legale">Gioco fatto in casa, per uso privato · I brani sono riprodotti da YouTube · Contiene piccole parti: non adatto ai bambini sotto i 3 anni</div></div>`;
+
+    // ---------- fustella: un pezzo = faccia + alette + linee ----------
+    // a = { su, giu, sx, dx }: profondità delle alette (0 = lato da tagliare, con abbondanza di colore)
+    function pezzo(x, y, w, h, arte, a = {}, tinta = '') {
+      const { su = 0, giu = 0, sx = 0, dx = 0 } = a;
+      const ln = [];
+      const taglio = (x1, y1, x2, y2) => ln.push(`<line class="${tinta === 'chiara' ? 'taglio' : 'taglio-arte'}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`);
+      const piega = (x1, y1, x2, y2) => ln.push(`<line class="piega" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`);
+      const aletta = (pts, tx, ty, rot) => ln.push(`<polyline class="taglio" points="${pts}"/>`,
+        `<text class="colla" x="${tx}" y="${ty}" transform="rotate(${rot} ${tx} ${ty})">COLLA</text>`);
+      const segno = (x1, y1, x2, y2) => ln.push(`<line class="crocino" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`);
+      // alette: trapezi a 45° su sopra/sotto, quasi dritte ai lati
+      if (su) { aletta(`${x},${y} ${x + su},${y - su} ${x + w - su},${y - su} ${x + w},${y}`, x + w / 2, y - su / 2, 0); piega(x, y, x + w, y); } else taglio(x, y, x + w, y);
+      if (giu) { aletta(`${x},${y + h} ${x + giu},${y + h + giu} ${x + w - giu},${y + h + giu} ${x + w},${y + h}`, x + w / 2, y + h + giu / 2, 0); piega(x, y + h, x + w, y + h); } else taglio(x, y + h, x + w, y + h);
+      if (sx) { aletta(`${x},${y} ${x - sx},${y + 3} ${x - sx},${y + h - 3} ${x},${y + h}`, x - sx / 2, y + h / 2, -90); piega(x, y, x, y + h); } else taglio(x, y, x, y + h);
+      if (dx) { aletta(`${x + w},${y} ${x + w + dx},${y + 3} ${x + w + dx},${y + h - 3} ${x + w},${y + h}`, x + w + dx / 2, y + h / 2, 90); piega(x + w, y, x + w, y + h); } else taglio(x + w, y, x + w, y + h);
+      // crocini fuori dall'abbondanza, sui lati da tagliare
+      const fuoriX = (t) => (t ? t + 2 : AB + 1), fuoriY = (t) => (t ? t + 2 : AB + 1);
+      if (!su) { segno(x - fuoriX(sx) - 4, y, x - fuoriX(sx), y); segno(x + w + fuoriX(dx), y, x + w + fuoriX(dx) + 4, y); }
+      if (!giu) { segno(x - fuoriX(sx) - 4, y + h, x - fuoriX(sx), y + h); segno(x + w + fuoriX(dx), y + h, x + w + fuoriX(dx) + 4, y + h); }
+      if (!sx) { segno(x, y - fuoriY(su) - 4, x, y - fuoriY(su)); segno(x, y + h + fuoriY(giu), x, y + h + fuoriY(giu) + 4); }
+      if (!dx) { segno(x + w, y - fuoriY(su) - 4, x + w, y - fuoriY(su)); segno(x + w, y + h + fuoriY(giu), x + w, y + h + fuoriY(giu) + 4); }
+      // abbondanza solo sui lati da tagliare
+      const bx = x - (sx ? 0 : AB), by = y - (su ? 0 : AB);
+      const bw = w + (sx ? 0 : AB) + (dx ? 0 : AB), bh = h + (su ? 0 : AB) + (giu ? 0 : AB);
+      const html = `<div class="abb ${tinta}" style="left:${bx}mm;top:${by}mm;width:${bw}mm;height:${bh}mm"></div>
+        <div class="faccia" style="left:${x}mm;top:${y}mm;width:${w}mm;height:${h}mm">${arte}</div>`;
+      return { html, linee: ln.join('') };
+    }
+
+    let numero = 0;
+    const TOT = 8;
+    function foglio(titolo, pezzi, extra = '') {
+      numero++;
+      return `<div class="foglio-s">
+        ${pezzi.map((z) => z.html).join('')}${extra}
+        <svg class="linee" viewBox="0 0 297 210">${pezzi.map((z) => z.linee).join('')}</svg>
+        <div class="intesta"><b>TORMENTONE · scatola ${ECO ? 'poco inchiostro' : 'piena'}</b> foglio ${numero}/${TOT} — ${titolo}
+          <span class="righello"></span><span>taglia ━━ · piega ╌╌</span></div></div>`;
+    }
+    const cx = (w) => (297 - w) / 2;
+
+    // ---------- separatori (92×66 mm: in piedi tra le carte alte 63 mm, la linguetta sporge 3 mm; il fondo dentro è alto ~67 mm) ----------
+    const SEP = [
+      ['MUSICA', ['Carte', 'musicali'], 'rosa', `${N.musica} carte con QR`, 'INDOVINA'],
+      ['QUIZ', ['Botta e', 'risposta'], 'giallo', `${N.quiz} domande lampo`, 'QUIZ'],
+      ['PAROLE', ['Parola al', 'microfono'], 'arancio', `${N.parole} carte`, 'CONTINUA'],
+      ['MIMO', ['Mima o', 'canticchia'], 'verde', `${N.mimo} carte`, 'MIMO'],
+      ['IMPREVISTI', ['Imprevisti'], 'viola', `${N.imprevisti} carte`, 'DADO'],
+      ['MALUS', ['Malus'], 'rosso', `${N.malus} carte`, 'MALUS'],
+      ['MODALITÀ', ['Modalità'], 'ciano', `${N.modi} carte da inquadrare`, 'BUSSOLA'],
+      ['ESPANSIONI', ['Espansioni'], 'bianco', 'spazio per le nuove carte', 'PIU'],
+    ];
+    function separatore([lab, nome, col, desc, icona], i) {
+      const tx = [8, 28, 48][i % 3]; // linguette sfalsate: si leggono tutte
+      const c = `var(--${col})`;
+      const fuori = `M0 6H${tx}L${tx + 2} 0H${tx + 34}L${tx + 36} 6H92V66H0Z`;
+      const dentro = `M1.5 7.5H${tx + 2.2}L${tx + 3.6} 1.5H${tx + 32.4}L${tx + 33.8} 7.5H90.5V64.5H1.5Z`;
+      return `<svg viewBox="0 0 92 66">
+        <path class="dentro" d="${dentro}" stroke="${c}" stroke-width=".8"/>
+        <rect x="${tx + 3.6}" y="1.5" width="28.8" height="6" fill="${c}"/>
+        <text class="t-lab" x="${tx + 18}" y="6" fill="#120a24">${lab}</text>
+        <circle cx="16" cy="30" r="9" fill="none" stroke="${c}" stroke-width=".9"/>
+        <g transform="translate(9.5 23.5) scale(.54)" fill="none" stroke="${c}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ICONE[icona]}</g>
+        ${nome.map((r, k) => `<text class="t-nome" x="30" y="${(nome.length === 1 ? 32.5 : 27) + k * 8}">${r}</text>`).join('')}
+        <text class="t-desc" x="30" y="${nome.length === 1 ? 40 : 46}">${desc}</text>
+        <rect x="1.5" y="57" width="89" height="7.5" fill="${c}" opacity=".9"/>
+        <text class="t-lab" x="46" y="62.2" fill="#120a24" font-size="3">T O R M E N T O N E</text>
+        <path class="taglio" d="${fuori}"/>
+      </svg>`;
+    }
+    const fogliSep = () => {
+      // 4 colonne × 2 righe, ruotati di 90°: 4×66 + 3×5 = 279 mm, 2×92 + 6 = 190 mm
+      const html = SEP.map((s, i) => {
+        const x = cx(279) + (i % 4) * 71, y = 10 + Math.floor(i / 4) * 98;
+        return `<div class="sep" style="left:${x}mm;top:${y + 92}mm">${separatore(s, i)}</div>`;
+      }).join('');
+      return foglio('separatori dei mazzi (8)', [], html);
+    };
+
+    // ---------- istruzioni ----------
+    const istruzioni = () => {
+      numero++;
+      return `<div class="foglio-s"><div class="istr">
+        <div>
+          ${logo()}
+          <h1>La scatola: come montarla</h1>
+          <div>Scatola con coperchio a tutta altezza. Coperchio <b>${C.L / 10}×${C.W / 10}×${C.H / 10} cm</b>, fondo <b>${F.L / 10}×${F.W / 10}×${F.H / 10} cm</b>.
+            Dentro: due file di carte in piedi sul lato lungo, il tabellone piegato in quattro sopra le carte e le pedine nello spazio libero.</div>
+          <h2>Ti serve</h2>
+          <ul><li>8 fogli A4 di cartoncino da 200–250 g (stampa a scala 100%, senza margini)</li>
+            <li>cutter, righello di metallo, penna scarica per segnare le pieghe</li>
+            <li>colla vinilica o biadesivo · per una scatola più rigida: cartoncino sottile (quello di una scatola di cereali, circa 0,4 mm)</li></ul>
+          <h2>Montaggio</h2>
+          <ol>
+            <li>Controlla che il segmento «5 cm» in alto su ogni foglio misuri davvero 5 cm.</li>
+            <li>Taglia sulle linee continue. Sulle facce colorate taglia tra i crocini neri: il colore va oltre la linea di 2 mm apposta.</li>
+            <li>Passa la penna scarica sul tratteggio e piega le alette verso il lato bianco.</li>
+            <li><b>Coperchio:</b> faccia sopra a testa in giù sul tavolo. Incolla i due lati lunghi con l'aletta sotto i bordi lunghi, poi i lati corti: l'aletta in alto sotto il pannello, le alette laterali dentro i lati lunghi.</li>
+            <li><b>Fondo:</b> retro a testa in giù. Incolla i lati con l'aletta in basso sopra il pannello (all'interno) e le alette laterali dei lati corti dentro i lati lunghi.</li>
+            <li>Più rigida: prima di tagliare incolla ogni foglio stampato su cartoncino sottile (circa 0,4 mm). Non usare cartone più spesso: il fondo non entrerebbe più nel coperchio.</li>
+            <li>Separatori: in piedi tra i mazzi, la linguetta in alto. Le linguette sono sfalsate, così si leggono tutte.</li>
+          </ol>
+        </div>
+        <div>
+          <h2>Legenda</h2>
+          <div class="legenda">
+            <div><svg viewBox="0 0 22 4"><line class="taglio" x1="0" y1="2" x2="22" y2="2"/></svg>taglia</div>
+            <div><svg viewBox="0 0 22 4"><line class="piega" x1="0" y1="2" x2="22" y2="2"/></svg>piega (verso il lato bianco)</div>
+            <div><svg viewBox="0 0 22 4"><line class="crocino" x1="7" y1="2" x2="15" y2="2"/><line class="crocino" x1="11" y1="0" x2="11" y2="4"/></svg>crocini: dove tagliare le facce colorate</div>
+            <div><svg viewBox="0 0 22 4"><polyline class="taglio" points="1,4 4,0.5 18,0.5 21,4"/></svg>aletta da incollare (COLLA)</div>
+          </div>
+          <div class="righello-10"></div><div>questo segmento deve misurare <b>10 cm</b></div>
+          <h2>Fogli</h2>
+          <ol><li>queste istruzioni (non serve stamparle)</li><li>coperchio · sopra</li><li>coperchio · lati lunghi</li><li>coperchio · lati corti</li>
+            <li>fondo · retro</li><li>fondo · lati lunghi</li><li>fondo · lati corti</li><li>separatori dei mazzi</li></ol>
+          <h2>Inchiostro</h2>
+          <div>${ECO ? 'Questa è la versione con poco inchiostro: fondo bianco, colori solo su logo, disegni e bordi.'
+            : 'Questa è la versione piena: fogli 2, 3, 4 e 5 a fondo scuro, consumano molto inchiostro. Su carta opaca 200–250 g o in copisteria. Esiste anche la versione con poco inchiostro.'}
+            I lati del fondo restano nascosti dal coperchio e sono sempre chiari.</div>
+        </div></div></div>`;
+    };
+
+    // ---------- impaginazione dei fogli (misure in mm, A4 297×210) ----------
+    const fogli = [
+      istruzioni(),
+      foglio('coperchio · sopra', [pezzo(cx(C.L), (210 - C.W) / 2, C.L, C.W, artSopra())]),
+      foglio('coperchio · lati lunghi (2)', [
+        pezzo(cx(C.L), 24, C.L, C.H, artLatoLogo(), { su: AL }),
+        pezzo(cx(C.L), 24 + C.H + 6 + AL + AB, C.L, C.H, artLatoModi(), { su: AL }),
+      ]),
+      foglio('coperchio · lati corti (2)', [
+        pezzo(cx(C.W), 24, C.W, C.H, artLatoCorto(), { su: AL, sx: AL, dx: AL }),
+        pezzo(cx(C.W), 24 + C.H + 6 + AL + AB, C.W, C.H, artLatoCorto(), { su: AL, sx: AL, dx: AL }),
+      ]),
+      foglio('fondo · retro (sotto la scatola)', [pezzo(cx(F.L), (210 - F.W) / 2, F.L, F.W, artRetro())]),
+      foglio('fondo · lati lunghi (2)', [
+        pezzo(cx(F.L), 16, F.L, F.H, artFondoLato(SLOGAN), { giu: AL }, 'chiara'),
+        pezzo(cx(F.L), 16 + F.H + AL + 6 + AB, F.L, F.H, artFondoLato(SLOGAN), { giu: AL }, 'chiara'),
+      ]),
+      foglio('fondo · lati corti (2)', [
+        pezzo(cx(F.W), 16, F.W, F.H, artFondoLato('Ascolta · Indovina · Canta'), { giu: AL, sx: AL, dx: AL }, 'chiara'),
+        pezzo(cx(F.W), 16 + F.H + AL + 6 + AB, F.W, F.H, artFondoLato('Ascolta · Indovina · Canta'), { giu: AL, sx: AL, dx: AL }, 'chiara'),
+      ]),
+      fogliSep(),
+    ];
+    document.getElementById('fogli').innerHTML = fogli.join('');
+
+    // ---------- anteprima 3D (coperchio chiuso, sotto il retro del fondo) ----------
+    const faccia3 = (w, h, tr, arte) => `<div class="f3" style="width:${w}mm;height:${h}mm;left:${-w / 2}mm;top:${-h / 2}mm;transform:${tr}">${arte}</div>`;
+    const box = document.getElementById('box3d');
+    box.innerHTML = [
+      faccia3(C.L, C.W, `rotateX(90deg) translateZ(${C.H / 2}mm)`, artSopra()),
+      faccia3(C.L, C.H, `translateZ(${C.W / 2}mm)`, artLatoLogo()),
+      faccia3(C.L, C.H, `rotateY(180deg) translateZ(${C.W / 2}mm)`, artLatoModi()),
+      faccia3(C.W, C.H, `rotateY(90deg) translateZ(${C.L / 2}mm)`, artLatoCorto()),
+      faccia3(C.W, C.H, `rotateY(-90deg) translateZ(${C.L / 2}mm)`, artLatoCorto()),
+      faccia3(F.L, F.W, `rotateX(-90deg) translateZ(${C.H / 2}mm)`, artRetro()),
+    ].join('');
+    let rx = -24, ry = -32, gira = true, prima = null;
+    const metti = () => { box.style.setProperty('--rx', `${rx}deg`); box.style.setProperty('--ry', `${ry}deg`); };
+    const scena = document.getElementById('scena');
+    scena.onpointerdown = (e) => { gira = false; prima = [e.clientX, e.clientY]; scena.setPointerCapture(e.pointerId); };
+    scena.onpointermove = (e) => {
+      if (!prima) return;
+      ry += (e.clientX - prima[0]) * .4; rx = Math.max(-89, Math.min(89, rx - (e.clientY - prima[1]) * .4));
+      prima = [e.clientX, e.clientY]; metti();
+    };
+    scena.onpointerup = () => { prima = null; };
+    const giro = () => { if (gira) { ry += .15; metti(); requestAnimationFrame(giro); } };
+    if (!navigator.webdriver) giro(); else metti();
+    await document.fonts.ready;
+  </script>
+</body>
+</html>
