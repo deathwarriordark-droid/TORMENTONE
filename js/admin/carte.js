@@ -146,7 +146,7 @@ const logoColori = () => '<div class="logo-stampa">T<span class="o"></span>RMENT
 const MALUS_SU = [7, 13, 18, 24, 29, 34, 38, 43, 47]; // caselle Malus del percorso
 
 /** Foglio A4 del percorso dei punti (serpentina 0–50) per pedine proprie. Poco inchiostro: fondo bianco, colori solo sui bordi. */
-export function fogliPunteggio() {
+export function fogliPunteggio(base) {
   const COL = 6;
   const MAX = 50;
   const caselle = Array.from({ length: MAX + 1 }, (_, n) => {
@@ -161,5 +161,8 @@ export function fogliPunteggio() {
   return `<div class="foglio punteggio">
     <div class="pt-testa">${logoColori()}<div class="pt-sotto">Segnapunti · ogni punto la pedina avanza di una casella ·
       chi si ferma su <b>⚠️ MALUS</b> pesca una carta Malus e la gioca alla prossima carta musicale</div></div>
-    <div class="pt-griglia">${caselle}</div></div>`;
+    <div class="pt-griglia">${caselle}</div>
+    <div class="pt-modi-tit">🧭 Modalità: il game master inquadra un QR con il lettore per cambiare modo di giocare</div>
+    <div class="pt-modi">${Object.entries(MODI).map(([k, m]) => `<div class="pt-modo">
+      <div class="qr">${qrSvg(`${base}#m/${k}`)}</div><div class="pt-modo-nome">${m.icona} ${esc(m.nome)}</div></div>`).join('')}</div></div>`;
 }

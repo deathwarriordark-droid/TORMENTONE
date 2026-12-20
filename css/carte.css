@@ -124,3 +124,10 @@
 .pt-cas.via, .pt-cas.arrivo { color: #120a24; box-shadow: inset 0 0 0 1.3mm #120a24; }
 .pt-cas.malus { color: #ff4d5e; box-shadow: inset 0 0 0 .7mm #ff4d5e; background: repeating-linear-gradient(45deg, #fff 0 2mm, #fff0f1 2mm 4mm); }
 .pt-cas small { font-family: "Outfit", sans-serif; font-weight: 800; font-size: 2.4mm; letter-spacing: .2mm; }
+.pt-modi-tit { text-align: center; font-size: 3mm; font-weight: 700; }
+.pt-modi { display: grid; grid-template-columns: repeat(8, 1fr); gap: 2mm; }
+.pt-modo { display: flex; flex-direction: column; align-items: center; gap: 1mm; padding: 1.5mm 0; border: .3mm dashed #bbb; border-radius: 2mm; }
+.pt-modo .qr { width: 18mm; height: 18mm; padding: 1mm; background: #fff; box-shadow: none; border-radius: 0; }
+.pt-modo .qr svg rect { fill: #fff; }
+.pt-modo .qr svg path { fill: #000; }
+.pt-modo-nome { font-size: 2.3mm; font-weight: 800; text-align: center; line-height: 1.1; }
