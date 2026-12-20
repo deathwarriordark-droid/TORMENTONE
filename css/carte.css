@@ -109,32 +109,18 @@
 .retro .marchio { background: linear-gradient(90deg, #ffb800, #ff3d8b 50%, #12b8e0); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .m-nessuno .retro .disco-retro { background: radial-gradient(circle, #fff 0 7%, #ff3d8b 8% 30%, #111 31% 33%, transparent 34%), repeating-radial-gradient(circle, #1a1a1a 0 .5mm, #2e2e2e .6mm 1mm); box-shadow: 0 0 0 .5mm #000; }
 
-/* Segnapunti da tavolo: sempre a colori */
-.foglio.punteggio { display: flex; flex-direction: column; gap: 5mm; padding: 10mm; color: #fff; font-family: "Outfit", system-ui, sans-serif;
-  background: radial-gradient(120mm 90mm at 10% 0%, rgba(166, 107, 255, .55), transparent 70%), radial-gradient(120mm 90mm at 100% 100%, rgba(255, 61, 139, .45), transparent 70%), #120a24; }
+/* Segnapunti da tavolo: fondo bianco, colore solo su logo, bordi e numeri (poco inchiostro) */
+.foglio.punteggio { display: flex; flex-direction: column; gap: 5mm; padding: 10mm; color: #120a24; background: #fff; font-family: "Outfit", system-ui, sans-serif; }
 .pt-testa { text-align: center; }
 .pt-sotto { font-size: 3.4mm; opacity: .85; margin-top: 1mm; }
 .logo-stampa { display: inline-flex; align-items: center; font-family: "Bungee", sans-serif; font-size: 15mm; line-height: 1;
-  background: linear-gradient(90deg, #ffd23f, #ff3d8b 45%, #22e4ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  background: linear-gradient(90deg, #ffb800, #ff3d8b 45%, #12b8e0); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .logo-stampa .o { display: inline-block; width: .8em; height: .8em; margin: 0 .03em; border-radius: 50%;
-  background: radial-gradient(circle, #ff3d8b 0 18%, #111 19% 22%, transparent 23%), repeating-radial-gradient(circle, #1a1a1a 0 .4mm, #2e2e2e .5mm .9mm);
-  box-shadow: 0 0 0 .4mm #000, 0 0 3mm rgba(34, 228, 255, .7); }
+  background: radial-gradient(circle, #ff3d8b 0 18%, #111 19% 22%, transparent 23%), repeating-radial-gradient(circle, #1a1a1a 0 .4mm, #2e2e2e .5mm .9mm); }
 .pt-griglia { flex: 1; display: grid; grid-template-columns: repeat(6, 1fr); grid-template-rows: repeat(9, 1fr); gap: 2.2mm; }
-.pt-cas { border-radius: 3mm; display: grid; place-items: center; font-family: "Bungee", sans-serif; font-size: 6mm; color: #120a24;
-  background: color-mix(in srgb, var(--c) 70%, #fff); box-shadow: inset 0 0 0 .8mm var(--c); }
-.pt-cas.cinque { background: var(--c); }
-.pt-cas.dieci { background: #fff; color: #ff3d8b; box-shadow: inset 0 0 0 1.4mm #ff3d8b; font-size: 8mm; }
-.pt-cas.via { background: linear-gradient(135deg, #3dff9a, #22e4ff); font-size: 6.5mm; }
-.pt-cas.arrivo { background: linear-gradient(135deg, #ffd23f, #ff8a3d); font-size: 6mm; }
-.pedine { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 58mm; gap: 6mm; align-content: start; }
-.pedina { display: grid; grid-template-rows: 1fr 1fr; outline: .3mm dashed #ccc; border-radius: 2mm; overflow: hidden; }
-.pedina .faccia { background: var(--c); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.5mm; color: #120a24; }
-.pedina .faccia.giu { transform: rotate(180deg); border-bottom: .4mm dotted #120a24; } /* linea di piegatura */
-.disco-ped { width: 12mm; height: 12mm; border-radius: 50%; background: radial-gradient(circle, #fff 0 12%, var(--c) 13% 32%, #111 33% 36%, transparent 37%), repeating-radial-gradient(circle, #1a1a1a 0 .4mm, #2e2e2e .5mm .9mm); }
-.nome-ped { font-size: 2.6mm; opacity: .7; border-bottom: .3mm solid #120a24; width: 70%; text-align: center; }
-/* QR delle modalità in fondo al percorso (stessi "#m/NOME" delle carte modalità) */
-.pt-modi { display: grid; grid-template-columns: repeat(8, 1fr); gap: 2mm; }
-.pt-modo { background: #fff; color: #120a24; border-radius: 2.5mm; box-shadow: inset 0 0 0 .7mm var(--c); padding: 2mm; text-align: center; font-size: 2.1mm; line-height: 1.1; }
-.pt-modo .qr { width: 100%; height: auto; aspect-ratio: 1; padding: 0; border-radius: 0; box-shadow: none; background: #fff; margin-bottom: 1mm; }
-.pt-modo .qr svg rect { fill: #fff; }
-.pt-modo .qr svg path { fill: #000; }
+.pt-cas { border-radius: 3mm; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: "Bungee", sans-serif; font-size: 6mm;
+  color: var(--c); background: #fff; box-shadow: inset 0 0 0 .7mm var(--c); }
+.pt-cas.dieci { box-shadow: inset 0 0 0 1.3mm var(--c); font-size: 8mm; }
+.pt-cas.via, .pt-cas.arrivo { color: #120a24; box-shadow: inset 0 0 0 1.3mm #120a24; }
+.pt-cas.malus { color: #ff4d5e; box-shadow: inset 0 0 0 .7mm #ff4d5e; background: repeating-linear-gradient(45deg, #fff 0 2mm, #fff0f1 2mm 4mm); }
+.pt-cas small { font-family: "Outfit", sans-serif; font-weight: 800; font-size: 2.4mm; letter-spacing: .2mm; }

@@ -139,33 +139,27 @@ export function terneMimo(brani, quante = 45) {
   return out;
 }
 
-// ---------- segnapunti da tavolo: percorso 0–50 e pedine (sempre a colori) ----------
-const COLORI_PEDINE = ['#ff3d8b', '#ffd23f', '#22e4ff', '#3dff9a', '#a66bff', '#ff8a3d', '#ffffff', '#ff4d5e'];
+// ---------- tabellone segnapunti: percorso 0–50 con caselle Malus (le pedine le fa Nicolas in 3D) ----------
+const COLORI_PEDINE = ['#e6006e', '#d98a00', '#0098c7', '#13a35a', '#7b3fe4', '#e85d00'];
 const logoColori = () => '<div class="logo-stampa">T<span class="o"></span>RMENT<span class="o"></span>NE</div>';
 
-/** Due fogli A4: il percorso dei punti (serpentina 0–50) e 16 pedine "a cavaliere" da ritagliare e piegare. */
-export function fogliPunteggio(base) {
+const MALUS_SU = [7, 13, 18, 24, 29, 34, 38, 43, 47]; // caselle Malus del percorso
+
+/** Foglio A4 del percorso dei punti (serpentina 0–50) per pedine proprie. Poco inchiostro: fondo bianco, colori solo sui bordi. */
+export function fogliPunteggio() {
   const COL = 6;
   const MAX = 50;
   const caselle = Array.from({ length: MAX + 1 }, (_, n) => {
     const r = Math.floor(n / COL);
     const c = n % COL;
     const col = r % 2 === 0 ? c + 1 : COL - c; // serpentina
-    const cls = n === 0 ? 'via' : n === MAX ? 'arrivo' : n % 10 === 0 ? 'dieci' : n % 5 === 0 ? 'cinque' : '';
-    const testo = n === 0 ? 'VIA' : n === MAX ? '🏆 50' : n;
+    const malus = MALUS_SU.includes(n);
+    const cls = n === 0 ? 'via' : n === MAX ? 'arrivo' : malus ? 'malus' : n % 10 === 0 ? 'dieci' : '';
+    const testo = n === 0 ? 'VIA' : n === MAX ? '🏆 50' : malus ? `${n}<small>⚠️ MALUS</small>` : n;
     return `<div class="pt-cas ${cls}" style="grid-row:${r + 1};grid-column:${col};--c:${COLORI_PEDINE[n % 6]}">${testo}</div>`;
   }).join('');
-  const percorso = `<div class="foglio punteggio">
-    <div class="pt-testa">${logoColori()}<div class="pt-sotto">Segnapunti · ogni pedina avanza di una casella per punto</div></div>
-    <div class="pt-griglia">${caselle}</div>
-    <div class="pt-sotto">Modalità: il game master inquadra un QR con il lettore</div>
-    <div class="pt-modi">${Object.entries(MODI).map(([k, m], i) => `<div class="pt-modo" style="--c:${COLORI_PEDINE[i % 6]}">
-      <div class="qr">${qrSvg(`${base}#m/${k}`)}</div><b>${m.icona} ${esc(m.nome)}</b></div>`).join('')}</div></div>`;
-  const pedine = COLORI_PEDINE.flatMap((c) => [c, c]).map((c) => `<div class="pedina" style="--c:${c}">
-      <div class="faccia giu"><span class="disco-ped"></span><span class="nome-ped">nome</span></div>
-      <div class="faccia"><span class="disco-ped"></span><span class="nome-ped">nome</span></div></div>`).join('');
-  const foglioPedine = `<div class="foglio punteggio pedine-foglio">
-    <div class="pt-testa">${logoColori()}<div class="pt-sotto">Pedine: ritaglia sul tratteggio, piega a metà sulla linea a puntini e scrivi il nome del giocatore o della squadra su entrambe le facce</div></div>
-    <div class="pedine">${pedine}</div></div>`;
-  return percorso + foglioPedine;
+  return `<div class="foglio punteggio">
+    <div class="pt-testa">${logoColori()}<div class="pt-sotto">Segnapunti · ogni punto la pedina avanza di una casella ·
+      chi si ferma su <b>⚠️ MALUS</b> pesca una carta Malus e la gioca alla prossima carta musicale</div></div>
+    <div class="pt-griglia">${caselle}</div></div>`;
 }
