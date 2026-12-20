@@ -3,17 +3,19 @@
 <head>
   <meta charset="utf-8">
   <title>TORMENTONE – Scatola da stampare</title>
-  <!-- scatola.html (versione piena) · scatola.html?eco (poco inchiostro). Fogli A4 orizzontali, scala 100%. -->
+  <!-- scatola.html (versione piena) · scatola.html?eco (poco inchiostro) · scatola.html?3d (solo i fogli per la scatola stampata in 3D). Fogli A4 orizzontali, scala 100%. -->
   <link rel="icon" href="icona.svg" type="image/svg+xml">
   <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/scatola.css">
 </head>
 <body>
   <div class="barra no-stampa">
-    <b>Scatola 27×19×7 cm</b>
+    <b id="titolo">Scatola 27×19×7 cm</b>
     <select id="versione">
       <option value="piena">🎨 Piena a colori (fondo scuro)</option>
       <option value="eco">💧 Poco inchiostro (fondo bianco)</option>
+      <option value="3d">🧊 Scatola 3D: fogli da incollare</option>
+      <option value="3d-eco">🧊 Scatola 3D: fogli, poco inchiostro</option>
     </select>
     <button onclick="print()">🖨️ Stampa / Salva PDF</button>
     <span class="nota">A4 orizzontale · Scala 100% (non «adatta alla pagina») · Margini: nessuno · Grafica di sfondo: sì</span>
@@ -58,8 +60,15 @@
     const ECO = p.has('eco');
     document.documentElement.classList.toggle('eco', ECO);
     const sel = document.getElementById('versione');
-    sel.value = ECO ? 'eco' : 'piena';
-    sel.onchange = () => { location.search = sel.value === 'eco' ? '?eco' : ''; };
+    // ?3d: solo i fogli di carta normale per le tasche della scatola stampata in 3D (3d/scatola/)
+    const TRE = p.has('3d');
+    document.documentElement.classList.toggle('tre', TRE);
+    sel.value = (TRE ? '3d' : '') + (TRE && ECO ? '-' : '') + (ECO ? 'eco' : '') || 'piena';
+    sel.onchange = () => { location.search = { piena: '', eco: '?eco', '3d': '?3d', '3d-eco': '?3d&eco' }[sel.value]; };
+    if (TRE) {
+      document.getElementById('titolo').textContent = 'Scatola 3D · fogli per le tasche';
+      document.querySelector('.anteprima').hidden = true; // l'anteprima è quella di cartone
+    }
 
     // Misure in mm, decise con Nicolas: scatola 27×19×7 cm, coperchio a tutta altezza, fustella su fogli A4.
     const C = { L: 270, W: 190, H: 70 }; // coperchio (esterno)
@@ -182,8 +191,8 @@
       </svg><div class="l-centro">${logo()}<div class="l-slogan">${SLOGAN}</div></div></div>`;
 
     const artLatoModi = () => `<div class="arte scura">
-      <div class="m-testa">${logo()}<span>8 modi di giocare</span></div>
-      <div class="m-riga">${Object.entries(MODI).map(([k, m]) =>
+      <div class="m-testa">${logo()}<span>${Object.keys(MODI).length} modi di giocare</span></div>
+      <div class="m-riga${Object.keys(MODI).length > 8 ? ' fitta' : ''}" style="--n:${Object.keys(MODI).length}">${Object.entries(MODI).map(([k, m]) =>
         `<div class="m-modo" style="--c:var(--${COLORE_MODO[k] || 'ciano'})"><div class="m-cerchio">${ico(k)}</div>${m.nome}</div>`).join('')}</div>
       <div class="m-sotto">Scegli come giocare inquadrando una carta Modalità</div></div>`;
 
@@ -251,13 +260,13 @@
     }
 
     let numero = 0;
-    const TOT = 8;
+    const TOT = TRE ? 2 : 8;
     function foglio(titolo, pezzi, extra = '') {
       numero++;
       return `<div class="foglio-s">
         ${pezzi.map((z) => z.html).join('')}${extra}
         <svg class="linee" viewBox="0 0 297 210">${pezzi.map((z) => z.linee).join('')}</svg>
-        <div class="intesta"><b>TORMENTONE · scatola ${ECO ? 'poco inchiostro' : 'piena'}</b> foglio ${numero}/${TOT} — ${titolo}
+        <div class="intesta"><b>TORMENTONE · scatola ${TRE ? '3D · ' : ''}${ECO ? 'poco inchiostro' : 'piena'}</b> foglio ${numero}/${TOT} — ${titolo}
           <span class="righello"></span><span>taglia ━━ · piega ╌╌</span></div></div>`;
     }
     const cx = (w) => (297 - w) / 2;
@@ -344,7 +353,15 @@
     };
 
     // ---------- impaginazione dei fogli (misure in mm, A4 297×210) ----------
-    const fogli = [
+    // tasche del coperchio 3D (P in 3d/scatola/modello_scatola.py): lati 240×64, dentro 238×184; il foglio è 1 mm più piccolo
+    const fogli3d = () => [
+      foglio('lati lunghi del coperchio 3D (2) · carta normale, colla stick', [
+        pezzo(cx(239), 26, 239, 63, artLatoLogo()),
+        pezzo(cx(239), 26 + 63 + 20, 239, 63, artLatoModi()),
+      ]),
+      foglio('dentro il coperchio 3D · carta normale, colla stick', [pezzo(cx(237), (210 - 183) / 2, 237, 183, artRetro())]),
+    ];
+    const fogli = TRE ? fogli3d() : [
       istruzioni(),
       foglio('coperchio · sopra', [pezzo(cx(C.L), (210 - C.W) / 2, C.L, C.W, artSopra())]),
       foglio('coperchio · lati lunghi (2)', [

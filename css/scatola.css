@@ -115,10 +115,12 @@ body { margin: 0; background: #6c6c6c; font-family: "Outfit", system-ui, sans-se
 .m-testa { position: absolute; left: 0; right: 0; top: 5mm; display: flex; justify-content: center; align-items: center; gap: 4mm; }
 .m-testa .logo-s { font-size: 7mm; }
 .m-testa span { font-family: "Bungee", sans-serif; font-size: 4mm; color: var(--ciano); }
-.m-riga { position: absolute; left: 6mm; right: 6mm; top: 17mm; bottom: 9mm; display: grid; grid-template-columns: repeat(8, 1fr); align-items: start; }
+.m-riga { position: absolute; left: 6mm; right: 6mm; top: 17mm; bottom: 9mm; display: grid; grid-template-columns: repeat(var(--n, 8), 1fr); align-items: start; }
 .m-modo { display: flex; flex-direction: column; align-items: center; gap: 2.6mm; text-align: center; font-weight: 800; font-size: 3.6mm; line-height: 1.1; }
 .m-cerchio { width: 22mm; height: 22mm; border-radius: 50%; display: grid; place-items: center; color: var(--c); font-size: 12mm;
   border: .7mm solid var(--c); background: var(--vetro); box-shadow: 0 0 2.5mm color-mix(in srgb, var(--c) calc(60% * var(--bagliore)), transparent); }
+.m-riga.fitta .m-modo { font-size: 2.9mm; gap: 2mm; }
+.m-riga.fitta .m-cerchio { width: 15mm; height: 15mm; font-size: 8.5mm; }
 .m-sotto { position: absolute; left: 0; right: 0; bottom: 4mm; text-align: center; font-size: 3mm; color: var(--tx2); }
 
 /* ---------- fondo: lati (restano sotto il coperchio: sempre chiari) ---------- */
@@ -132,6 +134,7 @@ body { margin: 0; background: #6c6c6c; font-family: "Outfit", system-ui, sans-se
 .r-testa .logo-s { font-size: 11mm; }
 .r-slogan { font-weight: 800; font-size: 5mm; text-align: right; }
 .r-corpo { position: absolute; left: 12mm; right: 12mm; top: 35mm; display: grid; grid-template-columns: 80mm 1fr 60mm; gap: 8mm; }
+.tre .r-corpo { grid-template-columns: 68mm 1fr 50mm; gap: 6mm; } /* foglio dentro il coperchio 3D: 237 mm invece di 266 */
 .r-col h3 { margin: 0 0 4mm; font-family: "Bungee", sans-serif; font-weight: 400; font-size: 6mm; color: var(--giallo); }
 .r-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2.4mm; font-size: 4.4mm; line-height: 1.15; }
 .r-col li { display: flex; gap: 2mm; align-items: baseline; }
