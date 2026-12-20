@@ -1,0 +1,5 @@
+[
+ {"id": "anni80", "nome": "Anni '80", "icona": "📼", "colore": "#e6006e", "regola": {"decennio": 1980}},
+ {"id": "estate", "nome": "Tormentoni d'estate", "icona": "🏖️", "colore": "#e68a00", "regola": {"tag": "estate"}},
+ {"id": "sanremo", "nome": "Fiori di Sanremo", "icona": "🌹", "colore": "#13a35a", "regola": {"tag": "sanremo"}}
+]

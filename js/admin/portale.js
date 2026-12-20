@@ -1,7 +1,12 @@
 // Portale: catalogo canzoni (filtri, modifica, verifica video e anno) + stampa carte.
 import { esc, nuovoId, toast } from '../util.js';
+import { inEspansione, caricaEspansioni } from '../espansioni.js';
 
 let brani = [];
+let espansioni = []; // dati/espansioni.json: mazzi espansione (filtro sul catalogo o elenco di codici)
+let espSel = '';
+let espHandle = null;
+let espModificate = false;
 let selId = null;
 let fileHandle = null;
 let modificato = false;
@@ -15,7 +20,32 @@ function segnaModificato(v = true) {
   modificato = v;
   $('#stato-file').innerHTML = v ? '<span class="avviso">● modifiche non salvate</span>' : (fileHandle ? `📄 ${esc(fileHandle.name)}` : 'dati/brani.json');
 }
-window.addEventListener('beforeunload', (e) => { if (modificato) e.preventDefault(); });
+window.addEventListener('beforeunload', (e) => { if (modificato || espModificate) e.preventDefault(); });
+
+// ---------- espansioni ----------
+const espScelta = () => espansioni.find((e) => e.id === espSel);
+const membri = (e) => brani.filter((b) => inEspansione(b, e));
+
+function riempiEsp() {
+  $('#f-esp').innerHTML = '<option value="">🧩 Nessuna espansione</option>' + espansioni.map((e) =>
+    `<option value="${esc(e.id)}" ${e.id === espSel ? 'selected' : ''}>${esc(e.icona)} ${esc(e.nome)} (${membri(e).length})</option>`).join('') +
+    '<option value="+">➕ Nuova espansione…</option>';
+  $('#b-salva-esp').innerHTML = espModificate ? '💾 Salva espansioni <span class="avviso">●</span>' : '💾 Salva espansioni';
+}
+
+function espCambiata() {
+  espModificate = true;
+  riempiEsp();
+  disegnaTabella();
+}
+
+/** Sigla dell'espansione (va nell'indirizzo della stampa): dal nome, senza doppioni. */
+function siglaLibera(nome, e) {
+  const s = nome.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '').slice(0, 20) || 'espansione';
+  let id = s;
+  for (let n = 2; espansioni.some((x) => x !== e && x.id === id); n++) id = s + n;
+  return id;
+}
 
 // ---------- filtri ----------
 function riempiFiltri() {
@@ -45,7 +75,8 @@ function filtrati() {
     (!lin || (lin === 'it' ? b.lingua === 'it' : b.lingua !== 'it')) &&
     (st !== 'verificare' || b.daVerificare) &&
     (st !== 'senza' || !b.youtubeId) &&
-    (st !== 'doppi' || dop.get(chiave(b)) > 1))
+    (st !== 'doppi' || dop.get(chiave(b)) > 1) &&
+    (st !== 'esp' || (espScelta() && inEspansione(b, espScelta()))))
     .sort((a, b) => a.anno - b.anno || a.artista.localeCompare(b.artista));
 }
 
@@ -53,9 +84,12 @@ function filtrati() {
 function disegnaTabella() {
   const lista = filtrati();
   const dop = doppioni();
-  $('#conteggio').textContent = `${lista.length} di ${brani.length} · ${brani.filter((b) => b.daVerificare).length} da verificare`;
-  $('#tabella').innerHTML = `<thead><tr><th>Codice</th><th>Anno</th><th>Artista</th><th>Titolo</th><th>Tag</th><th>Spezzone</th><th>Video</th></tr></thead><tbody>${
-    lista.map((b) => `<tr data-id="${b.id}" class="${b.id === selId ? 'sel' : ''}">
+  const e = espScelta();
+  // con un'espansione scelta: colonna 🧩 per mettere o togliere le carte (solo se è un elenco)
+  const cella = (b) => (!e ? '' : `<td><input type="checkbox" data-membro="${b.id}" ${inEspansione(b, e) ? 'checked' : ''} ${e.regola.codici ? '' : 'disabled title="Espansione a filtro: in 🧩 Espansione passa a Elenco per scegliere le carte una a una"'}></td>`);
+  $('#conteggio').textContent = `${lista.length} di ${brani.length} · ${brani.filter((b) => b.daVerificare).length} da verificare${e ? ` · ${e.icona} ${membri(e).length} nell'espansione` : ''}`;
+  $('#tabella').innerHTML = `<thead><tr>${e ? `<th title="${esc(e.nome)}">${esc(e.icona)}</th>` : ''}<th>Codice</th><th>Anno</th><th>Artista</th><th>Titolo</th><th>Tag</th><th>Spezzone</th><th>Video</th></tr></thead><tbody>${
+    lista.map((b) => `<tr data-id="${b.id}" class="${b.id === selId ? 'sel' : ''}">${cella(b)}
       <td class="codice">${b.id}</td><td>${b.anno}</td><td>${esc(b.artista)}</td><td class="lungo">${esc(b.titolo)}${dop.get(chiave(b)) > 1 ? ' <span class="avviso" title="Possibile doppione">⚠</span>' : ''}</td>
       <td>${b.tag.map((t) => `<span class="tag">${esc(t)}</span>`).join('')}</td>
       <td>${b.tipo === 'continua' ? '🎤' : '🎵'} ${b.inizio || 0}–${b.fine || (b.inizio || 0) + 15}"</td>
@@ -107,6 +141,73 @@ function disegna() { disegnaTabella(); disegnaEditor(); }
 
 // ---------- azioni ----------
 const AZ = {
+  espModifica() {
+    const e = espScelta();
+    if (!e) { toast('Scegli un\'espansione o creane una nuova'); return; }
+    const r = e.regola;
+    const tag = [...new Set(brani.flatMap((b) => b.tag))].sort();
+    const dec = [...new Set(brani.map((b) => decennio(b.anno)))].sort();
+    const filtro = `<div class="riga">
+      <select data-esp-campo="tag"><option value="">Qualsiasi tag</option>${tag.map((t) => `<option ${r.tag === t ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>
+      <select data-esp-campo="decennio"><option value="">Qualsiasi decennio</option>${dec.map((d) => `<option value="${d}" ${Number(r.decennio) === d ? 'selected' : ''}>Anni ${d}</option>`).join('')}</select>
+      <select data-esp-campo="lingua"><option value="">Qualsiasi lingua</option><option value="it" ${r.lingua === 'it' ? 'selected' : ''}>Italiane</option><option value="estero" ${r.lingua === 'estero' ? 'selected' : ''}>Straniere</option></select></div>`;
+    const elenco = `<p class="tenue">Spunta le carte nella colonna ${esc(e.icona)} della tabella, oppure:</p>
+      <div class="riga"><button class="btn-piccolo" data-a="espAggiungi">➕ Aggiungi le filtrate ora</button><button class="btn-piccolo" data-a="espTogli">➖ Togli le filtrate ora</button></div>`;
+    $('#modale').innerHTML = `<div class="finestra pannello colonna">
+      <h2>🧩 Mazzo espansione</h2>
+      <label class="colonna">Nome<input data-esp-campo="nome" value="${esc(e.nome)}"></label>
+      <div class="riga"><label class="colonna">Icona<input data-esp-campo="icona" value="${esc(e.icona)}" style="width:5em"></label>
+        <label class="colonna">Colore del retro<input type="color" data-esp-campo="colore" value="${esc(e.colore)}" style="width:5em;height:2.8em;padding:.2em"></label></div>
+      <label class="riga"><input type="radio" name="esp-regola" value="filtro" ${r.codici ? '' : 'checked'}> Filtro sul catalogo (le canzoni nuove entrano da sole)</label>
+      <label class="riga"><input type="radio" name="esp-regola" value="elenco" ${r.codici ? 'checked' : ''}> Elenco di carte scelte a mano</label>
+      ${r.codici ? elenco : filtro}
+      <p><b>${membri(e).length} carte</b> · i codici restano quelli: una canzone può stare in più mazzi.</p>
+      <div class="riga"><button class="btn-no btn-piccolo" data-a="espElimina">🗑 Elimina</button><span class="spazio"></span>
+        <button class="btn-giallo" data-a="espStampa">🖨️ Stampa il mazzo</button><button class="btn-pri" data-a="chiudiModale">Fatto</button></div>
+    </div>`;
+  },
+  espAggiungi() {
+    const c = espScelta().regola.codici;
+    filtrati().forEach((b) => { if (!c.includes(b.id)) c.push(b.id); });
+    espCambiata();
+    AZ.espModifica();
+  },
+  espTogli() {
+    const via = new Set(filtrati().map((b) => b.id));
+    const r = espScelta().regola;
+    r.codici = r.codici.filter((id) => !via.has(id));
+    espCambiata();
+    AZ.espModifica();
+  },
+  espElimina() {
+    const e = espScelta();
+    if (!e || !confirm(`Eliminare l'espansione "${e.nome}"? Le carte restano nel catalogo.`)) return;
+    espansioni = espansioni.filter((x) => x !== e);
+    espSel = '';
+    $('#modale').innerHTML = '';
+    espCambiata();
+  },
+  espStampa() { AZ.apriStampa(null, true); },
+  async salvaEsp() {
+    const testo = JSON.stringify(espansioni, (k, v) => (k === 'nuova' ? undefined : v), 1);
+    try {
+      if (!espHandle && window.showSaveFilePicker) {
+        espHandle = await window.showSaveFilePicker({ suggestedName: 'espansioni.json', types: [{ description: 'Espansioni', accept: { 'application/json': ['.json'] } }] });
+      }
+      if (espHandle) {
+        const w = await espHandle.createWritable();
+        await w.write(testo);
+        await w.close();
+      } else {
+        const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([testo], { type: 'application/json' })), download: 'espansioni.json' });
+        a.click();
+      }
+      espansioni.forEach((e) => delete e.nuova);
+      espModificate = false;
+      riempiEsp();
+      toast('Espansioni salvate ✔');
+    } catch { /* annullato */ }
+  },
   async apri() {
     if (!window.showOpenFilePicker) return toast('Usa Chrome o Edge per aprire e salvare direttamente il file');
     try {
@@ -193,14 +294,15 @@ const AZ = {
     segnaModificato();
     disegna();
   },
-  apriStampa() {
+  apriStampa(_, espStampa = false) {
     const filtrate = filtrati().filter((b) => b.youtubeId && !b.ritirata);
     const tutte = brani.filter((b) => b.youtubeId && !b.ritirata);
     const base = localStorage.getItem('tormentone.base') || location.href.replace(/admin\.html.*$/, 'index.html');
     $('#modale').innerHTML = `<div class="finestra pannello colonna">
       <h2>Stampa carte musicali</h2>
-      <label class="riga"><input type="radio" name="quali" value="tutte" checked> Tutte (${tutte.length})</label>
+      <label class="riga"><input type="radio" name="quali" value="tutte" ${espStampa ? '' : 'checked'}> Tutte (${tutte.length})</label>
       <label class="riga"><input type="radio" name="quali" value="filtrate"> Solo quelle filtrate ora (${filtrate.length})</label>
+      ${espScelta() ? `<label class="riga"><input type="radio" name="quali" value="esp" ${espStampa ? 'checked' : ''}> Mazzo espansione ${esc(espScelta().icona)} ${esc(espScelta().nome)} (${membri(espScelta()).filter((b) => b.youtubeId && !b.ritirata).length}), con il suo retro</label>` : ''}
       <label class="colonna">Indirizzo del gioco (finisce nel QR, non cambiarlo più dopo aver stampato)<input id="s-base" value="${esc(base)}"></label>
       <p id="s-avviso" class="avviso"></p>
       <label class="riga"><input type="checkbox" id="s-eco"> Risparmia inchiostro (sfondo bianco)</label>
@@ -217,9 +319,11 @@ const AZ = {
   chiudiModale() { $('#modale').innerHTML = ''; },
   stampa() {
     const base = $('#s-base').value.trim();
+    const quali = document.querySelector('input[name="quali"]:checked').value;
+    if (quali === 'esp' && espModificate) { toast('Prima salva le espansioni sopra dati/espansioni.json'); return; }
     localStorage.setItem('tormentone.base', base);
-    const p = new URLSearchParams({ mazzo: 'musica', base });
-    if (document.querySelector('input[name="quali"]:checked').value === 'filtrate') {
+    const p = new URLSearchParams({ mazzo: quali === 'esp' ? `esp-${espSel}` : 'musica', base });
+    if (quali === 'filtrate') {
       p.set('ids', filtrati().filter((b) => b.youtubeId && !b.ritirata).map((b) => b.id).join(','));
     }
     if ($('#s-eco').checked) p.set('eco', '');
@@ -229,6 +333,13 @@ const AZ = {
 };
 
 document.addEventListener('click', (e) => {
+  const m = e.target.closest('[data-membro]');
+  if (m) { // carta dentro/fuori dall'espansione (elenco)
+    const r = espScelta().regola;
+    r.codici = m.checked ? [...r.codici, m.dataset.membro] : r.codici.filter((id) => id !== m.dataset.membro);
+    espCambiata();
+    return;
+  }
   const riga = e.target.closest('tr[data-id]');
   if (riga) { selId = riga.dataset.id; disegna(); return; }
   const el = e.target.closest('[data-a]');
@@ -236,6 +347,19 @@ document.addEventListener('click', (e) => {
 });
 
 document.addEventListener('input', (e) => {
+  const ec = e.target.closest('[data-esp-campo]');
+  if (ec) {
+    const esp = espScelta();
+    const k = ec.dataset.espCampo;
+    if (k === 'nome' || k === 'icona' || k === 'colore') {
+      esp[k] = ec.value;
+      if (k === 'nome' && esp.nuova) espSel = esp.id = siglaLibera(ec.value, esp);
+    } else if (ec.value) esp.regola[k] = k === 'decennio' ? Number(ec.value) : ec.value;
+    else delete esp.regola[k];
+    espCambiata();
+    if (ec.tagName === 'SELECT') AZ.espModifica(); // aggiorna il conteggio
+    return;
+  }
   const el = e.target.closest('[data-campo]');
   if (el) {
     const b = brani.find((x) => x.id === selId);
@@ -252,6 +376,24 @@ document.addEventListener('input', (e) => {
   if (e.target.closest('.filtri')) disegnaTabella();
 });
 document.addEventListener('change', (e) => {
+  if (e.target.id === 'f-esp') {
+    if (e.target.value === '+') {
+      const nuova = { id: '', nome: 'Nuova espansione', icona: '🎶', colore: '#7b3fe4', regola: { codici: [] }, nuova: true };
+      nuova.id = siglaLibera(nuova.nome, nuova);
+      espansioni.push(nuova);
+      espSel = nuova.id;
+      espCambiata();
+      AZ.espModifica();
+    } else { espSel = e.target.value; disegnaTabella(); }
+    return;
+  }
+  if (e.target.name === 'esp-regola') { // filtro ↔ elenco: l'elenco parte dalle carte che il filtro prendeva
+    const esp = espScelta();
+    esp.regola = e.target.value === 'elenco' ? { codici: membri(esp).map((b) => b.id) } : {};
+    espCambiata();
+    AZ.espModifica();
+    return;
+  }
   if (e.target.closest('.filtri')) disegnaTabella();
   // ricarica l'anteprima quando cambia il video o il secondo di partenza
   if (e.target.matches('[data-campo="youtubeId"], [data-campo="inizio"], [data-campo="fine"], [data-campo="tipo"], [data-campo="lingua"]')) disegnaEditor();
@@ -264,7 +406,9 @@ document.addEventListener('change', (e) => {
     document.body.innerHTML = '<p style="padding:2em">Apri il portale da un server locale: <code>python -m http.server</code> nella cartella del gioco.</p>';
     return;
   }
+  espansioni = await caricaEspansioni();
   riempiFiltri();
+  riempiEsp();
   segnaModificato(false);
   disegna();
 })();
