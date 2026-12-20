@@ -11,7 +11,7 @@ export const TEMI = {
   pop: { nome: 'Pop', font: 'Bungee', sfondo1: '#ffd23f', sfondo2: '#ff8a3d', angolo: 135, motivo: 'puntini', testo: '#120a24', titoloGradiente: false, titoloColore: '#120a24', accentoIndovina: '#ff3d8b', accentoContinua: '#6a00f4', accentoExtra: '#0077b6', qrColore: '#120a24', qrFondo: '#ffffff' },
   anni80: { nome: 'Anni \'80', font: 'Monoton', sfondo1: '#ff3d8b', sfondo2: '#1b0b3a', angolo: 180, motivo: 'griglia', testo: '#ffffff', titoloGradiente: true, titoloColore: '#22e4ff', accentoIndovina: '#22e4ff', accentoContinua: '#ffd23f', accentoExtra: '#3dff9a', qrColore: '#1b0b3a', qrFondo: '#ffffff' },
   festival: { nome: 'Festival', font: 'Pacifico', sfondo1: '#0b3d2e', sfondo2: '#04170f', angolo: 160, motivo: 'stelle', testo: '#fff7e0', titoloGradiente: false, titoloColore: '#f6c453', accentoIndovina: '#c1121f', accentoContinua: '#b5838d', accentoExtra: '#e9d8a6', qrColore: '#04170f', qrFondo: '#fff7e0' },
-  minimal: { nome: 'Risparmia inchiostro', font: 'Bebas Neue', sfondo1: '#ffffff', sfondo2: '#ffffff', angolo: 180, motivo: 'nessuno', testo: '#111111', titoloGradiente: false, titoloColore: '#111111', accentoIndovina: '#111111', accentoContinua: '#111111', accentoExtra: '#111111', qrColore: '#000000', qrFondo: '#ffffff' },
+  minimal: { nome: 'Risparmia inchiostro', bordo: false, font: 'Bebas Neue', sfondo1: '#ffffff', sfondo2: '#ffffff', angolo: 180, motivo: 'nessuno', testo: '#111111', titoloGradiente: false, titoloColore: '#111111', accentoIndovina: '#111111', accentoContinua: '#111111', accentoExtra: '#111111', qrColore: '#000000', qrFondo: '#ffffff' },
 };
 
 export const GRAFICA_BASE = {
@@ -50,23 +50,30 @@ const classiFoglio = (g) => `foglio m-${g.motivo} ${g.titoloGradiente ? 'tit-gra
 const marchio = (g) => `<div class="marchio">${esc(g.titolo)}</div>`;
 const STELLE = { 1: '★', 2: '★★', 3: '★★★' };
 
+/** Retro di una carta: il nome del gioco e la modalità (mai la soluzione). */
+const retro = (g, etichetta, classe = '') => `<div class="carta retro ${classe}">
+  <div class="disco-retro"></div>${marchio(g)}<div class="modo">${etichetta}</div></div>`;
+
 // ---------- carte musicali ----------
 export function cartaMusica(b, base, g) {
   const continua = b.tipo === 'continua';
-  return `<div class="carta fronte ${continua ? 'continua' : ''}">
-    ${marchio(g)}
-    <div class="modo">${continua ? '🎤 CONTINUA IL TESTO' : '🎵 INDOVINA LA CANZONE'}</div>
+  const etichetta = continua ? '🎤 CONTINUA IL TESTO' : '🎵 INDOVINA LA CANZONE';
+  const f = `<div class="carta fronte ${continua ? 'continua' : ''}">
+    <div class="modo">${etichetta}</div>
     <div class="qr">${qrSvg(urlCarta(base, b.id))}</div>
     <div class="piede-carta">
       ${g.mostraCodice ? `<div class="cod">${b.id}</div>` : ''}
       <div class="hint">${esc(g.sottotitolo)}${g.mostraStelle ? ` · <span class="stelle">${STELLE[b.difficolta] || '★★'}</span>` : ''}</div>
     </div>
   </div>`;
+  return { f, r: retro(g, etichetta, continua ? 'continua' : '') };
 }
 
 // ---------- carte extra ----------
-const extra = (g, etichetta, corpo, piede = '') => `<div class="carta fronte extra">
-  ${marchio(g)}<div class="modo">${etichetta}</div><div class="corpo">${corpo}</div>${piede}</div>`;
+const extra = (g, etichetta, corpo, piede = '') => ({
+  f: `<div class="carta fronte extra"><div class="modo">${etichetta}</div><div class="corpo">${corpo}</div>${piede}</div>`,
+  r: retro(g, etichetta, 'extra'),
+});
 
 export const cartaQuiz = (q, g) => extra(g, '⚡ BOTTA E RISPOSTA',
   `<div class="domanda">${esc(q.d)}</div>`, `<div class="risposta">Risposta: <b>${esc(q.r)}</b></div>`);
@@ -82,11 +89,11 @@ export const cartaImprevisto = (i, g) => extra(g, '🎲 IMPREVISTO',
   `<div class="imp-titolo">${esc(i.titolo)}</div><div class="spiega">${esc(i.testo)}</div>`);
 
 /** Carte Malus: dati/malus.json, ogni voce stampata "copie" volte. */
-export const carteMalus = (lista, g) => lista.flatMap((m) => Array.from({ length: m.copie || 1 }, () =>
-  `<div class="carta fronte extra malus">${marchio(g)}<div class="modo">⚠️ MALUS</div>
+export const carteMalus = (lista, g) => lista.flatMap((m) => Array.from({ length: m.copie || 1 }, () => ({ r: retro(g, '⚠️ MALUS', 'extra malus'), f:
+  `<div class="carta fronte extra malus"><div class="modo">⚠️ MALUS</div>
     <div class="corpo"><div class="imp-titolo">${esc(m.titolo)}</div><div class="spiega">${esc(m.chiede)}</div>
       <div class="esiti"><div>✔ Tutto giusto<b>${esc(m.giusto)}</b></div><div>✘ Sbagli anche una cosa<b>${esc(m.sbagliato)}</b></div></div></div>
-    <div class="hint">Tienila davanti a te finché non rispondi</div></div>`));
+    <div class="hint">Tienila davanti a te finché non rispondi</div></div>` })));
 
 /** Tabellone delle modalità: 2 fogli A4 da affiancare, 4 caselle con QR "#m/NOME" per foglio. */
 export function fogliTabellone(base, g) {
@@ -102,12 +109,22 @@ export function fogliTabellone(base, g) {
     <div class="tab-griglia">${c.join('')}</div></div>`).join('');
 }
 
-/** Impagina le carte (già in HTML) in fogli A4 da 9. */
-export function fogli(carte, g) {
+/**
+ * Impagina le carte in fogli A4 da 9. Ogni carta è { f: fronte, r: retro } (o solo HTML del fronte).
+ * Dopo ogni foglio di fronti viene il foglio dei retri, specchiato riga per riga:
+ * stampando fronte-retro sul lato lungo ogni retro finisce dietro la sua carta.
+ */
+export function fogli(carte, g, { conRetro = true } = {}) {
+  const vuota = '<div class="carta vuota"></div>';
+  const apri = (extraClasse = '') => `<div class="${classiFoglio(g)} ${extraClasse}" style="${stileFoglio(g)}">`;
   let h = '';
   for (let i = 0; i < carte.length; i += PER_FOGLIO) {
-    const celle = Array.from({ length: PER_FOGLIO }, (_, k) => carte[i + k] ?? '<div class="carta vuota"></div>');
-    h += `<div class="${classiFoglio(g)}" style="${stileFoglio(g)}">${celle.join('')}</div>`;
+    const celle = Array.from({ length: PER_FOGLIO }, (_, k) => carte[i + k]);
+    h += `${apri()}${celle.map((c) => (c ? c.f ?? c : vuota)).join('')}</div>`;
+    if (conRetro && celle.some((c) => c?.r)) {
+      const specchiate = [0, 1, 2].flatMap((riga) => [2, 1, 0].map((col) => celle[riga * 3 + col]));
+      h += `${apri('retri')}${specchiate.map((c) => c?.r ?? vuota).join('')}</div>`;
+    }
   }
   return h;
 }

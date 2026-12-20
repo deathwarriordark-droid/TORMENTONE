@@ -88,3 +88,24 @@
 .cas-nome { font-family: "Bungee", sans-serif; font-size: 5.4mm; color: var(--tit-col); line-height: 1.1; }
 .cas-chiede { font-size: 4mm; font-weight: 800; line-height: 1.2; }
 .cas-punti { font-size: 3.2mm; opacity: .85; line-height: 1.25; }
+
+/* Retro delle carte: nome del gioco e modalità (mai la soluzione) */
+.retro {
+  --acc: var(--acc-ind);
+  color: var(--testo);
+  background: linear-gradient(calc(var(--ang) + 180deg), var(--sf1), var(--sf2));
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4mm; text-align: center; padding: 6mm;
+}
+.retro.continua { --acc: var(--acc-con); }
+.retro.extra { --acc: var(--acc-ext); }
+.retro.malus { --acc: var(--acc-ind); }
+.con-bordo .retro { box-shadow: inset 0 0 0 1.4mm var(--acc); }
+.retro .marchio { font-size: 7.5mm; }
+.retro .modo { font-size: 3mm; }
+.retro .disco-retro { width: 22mm; height: 22mm; border-radius: 50%; background: radial-gradient(circle, var(--sf2) 0 7%, var(--acc) 8% 30%, #111 31% 33%, transparent 34%), repeating-radial-gradient(circle, #1a1a1a 0 .5mm, #2e2e2e .6mm 1mm); box-shadow: 0 0 0 .5mm #000; }
+/* Risparmia inchiostro: niente bordi neri, solo le linee tratteggiate di taglio */
+.m-nessuno .qr { box-shadow: none; }
+.m-nessuno .disco-retro { background: radial-gradient(circle, #fff 0 7%, transparent 8% 30%, #111 31% 33%, transparent 34%), repeating-radial-gradient(circle, transparent 0 .9mm, #bbb 1mm 1.1mm); box-shadow: 0 0 0 .3mm #999; }
+.m-nessuno .modo { border: 0; padding: 0; }
+.m-nessuno .casella { box-shadow: none; border: .3mm dashed #999; }
+.m-nessuno .modo, .m-nessuno .cas-nome { filter: grayscale(1); }
