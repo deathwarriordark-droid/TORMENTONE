@@ -1,4 +1,4 @@
-// Modalità del lettore carte, scelte scansionando le caselle del tabellone (QR "#m/NOME").
+// Modalità del lettore carte, scelte scansionando le carte modalità (QR "#m/NOME").
 // I nomi nei QR sono stampati: non cambiarli mai (come i codici delle carte).
 // tipo: forza la consegna (null = segue la carta) · buzzer: si arma a ogni carta · timer: secondi per rispondere.
 export const MODI = {
@@ -28,7 +28,7 @@ export const MODI = {
     punti: 'Tutto giusto: 3 pt · sbagli anche una cosa: −2' },
 };
 
-/** Estrae il nome della modalità da un QR del tabellone ("…#m/ANNO"). */
+/** Estrae il nome della modalità da un QR di una carta modalità ("…#m/ANNO"). */
 export function modoDaTesto(t) {
   const m = String(t).trim().toUpperCase().match(/#M\/([A-Z]+)$/);
   return m && MODI[m[1]] ? m[1] : null;

@@ -76,18 +76,15 @@
 .malus .esiti { width: 100%; display: grid; gap: 1.2mm; font-size: 2.7mm; text-align: left; }
 .malus .esiti div { display: flex; justify-content: space-between; gap: 2mm; border-bottom: .25mm dashed currentColor; padding-bottom: .8mm; }
 
-/* Tabellone delle modalità: 2 fogli A4 da affiancare */
-.foglio.tabellone { display: flex; flex-direction: column; gap: 6mm; padding: 12mm; color: var(--testo); background: linear-gradient(var(--ang), var(--sf1), var(--sf2)); font-family: "Outfit", system-ui, sans-serif; }
-.tab-testa { display: flex; align-items: baseline; gap: 4mm; flex-wrap: wrap; }
-.tab-testa .marchio { font-size: 9mm; }
-.tab-testa span { font-size: 3.4mm; opacity: .85; }
-.tab-griglia { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 6mm; }
-.casella { --acc: var(--acc-ind); border-radius: 5mm; box-shadow: inset 0 0 0 1.4mm var(--acc); padding: 6mm 5mm; display: flex; flex-direction: column; align-items: center; justify-content: space-between; text-align: center; gap: 2mm; }
-.casella:nth-child(even) { --acc: var(--acc-con); }
-.casella .qr { width: 52mm; height: 52mm; }
-.cas-nome { font-family: "Bungee", sans-serif; font-size: 5.4mm; color: var(--tit-col); line-height: 1.1; }
-.cas-chiede { font-size: 4mm; font-weight: 800; line-height: 1.2; }
-.cas-punti { font-size: 3.2mm; opacity: .85; line-height: 1.25; }
+/* Carte modalità: colorate ma su sfondo bianco */
+.fronte.modo-carta { background: #fff; color: #1a1030; padding: 4mm 3.5mm 3mm; }
+.modo-carta::before, .modo-carta::after { display: none; }
+.modo-carta .qr { width: 36mm; height: 36mm; padding: 1.8mm; background: #fff; }
+.modo-carta .qr svg rect { fill: #fff; }
+.modo-carta .qr svg path { fill: #000; }
+.mc-nome { font-family: "Bungee", sans-serif; font-size: 4.4mm; line-height: 1.1; color: var(--acc); }
+.mc-chiede { font-size: 3mm; font-weight: 800; line-height: 1.2; }
+.mc-punti { font-size: 2.5mm; line-height: 1.25; opacity: .8; }
 
 /* Retro delle carte: nome del gioco e modalità (mai la soluzione) */
 .retro {
@@ -107,8 +104,31 @@
 .m-nessuno .qr { box-shadow: none; }
 .m-nessuno .disco-retro { background: radial-gradient(circle, #fff 0 7%, transparent 8% 30%, #111 31% 33%, transparent 34%), repeating-radial-gradient(circle, transparent 0 .9mm, #bbb 1mm 1.1mm); box-shadow: 0 0 0 .3mm #999; }
 .m-nessuno .modo { border: 0; padding: 0; }
-.m-nessuno .casella { box-shadow: none; border: .3mm dashed #999; }
-.m-nessuno .modo, .m-nessuno .cas-nome { filter: grayscale(1); }
+.m-nessuno .modo, .m-nessuno .mc-nome { filter: grayscale(1); }
 /* Il logo sul retro resta sempre colorato, anche in risparmio inchiostro */
 .retro .marchio { background: linear-gradient(90deg, #ffb800, #ff3d8b 50%, #12b8e0); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .m-nessuno .retro .disco-retro { background: radial-gradient(circle, #fff 0 7%, #ff3d8b 8% 30%, #111 31% 33%, transparent 34%), repeating-radial-gradient(circle, #1a1a1a 0 .5mm, #2e2e2e .6mm 1mm); box-shadow: 0 0 0 .5mm #000; }
+
+/* Segnapunti da tavolo: sempre a colori */
+.foglio.punteggio { display: flex; flex-direction: column; gap: 5mm; padding: 10mm; color: #fff; font-family: "Outfit", system-ui, sans-serif;
+  background: radial-gradient(120mm 90mm at 10% 0%, rgba(166, 107, 255, .55), transparent 70%), radial-gradient(120mm 90mm at 100% 100%, rgba(255, 61, 139, .45), transparent 70%), #120a24; }
+.pt-testa { text-align: center; }
+.pt-sotto { font-size: 3.4mm; opacity: .85; margin-top: 1mm; }
+.logo-stampa { display: inline-flex; align-items: center; font-family: "Bungee", sans-serif; font-size: 15mm; line-height: 1;
+  background: linear-gradient(90deg, #ffd23f, #ff3d8b 45%, #22e4ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.logo-stampa .o { display: inline-block; width: .8em; height: .8em; margin: 0 .03em; border-radius: 50%;
+  background: radial-gradient(circle, #ff3d8b 0 18%, #111 19% 22%, transparent 23%), repeating-radial-gradient(circle, #1a1a1a 0 .4mm, #2e2e2e .5mm .9mm);
+  box-shadow: 0 0 0 .4mm #000, 0 0 3mm rgba(34, 228, 255, .7); }
+.pt-griglia { flex: 1; display: grid; grid-template-columns: repeat(6, 1fr); grid-template-rows: repeat(9, 1fr); gap: 2.2mm; }
+.pt-cas { border-radius: 3mm; display: grid; place-items: center; font-family: "Bungee", sans-serif; font-size: 6mm; color: #120a24;
+  background: color-mix(in srgb, var(--c) 70%, #fff); box-shadow: inset 0 0 0 .8mm var(--c); }
+.pt-cas.cinque { background: var(--c); }
+.pt-cas.dieci { background: #fff; color: #ff3d8b; box-shadow: inset 0 0 0 1.4mm #ff3d8b; font-size: 8mm; }
+.pt-cas.via { background: linear-gradient(135deg, #3dff9a, #22e4ff); font-size: 6.5mm; }
+.pt-cas.arrivo { background: linear-gradient(135deg, #ffd23f, #ff8a3d); font-size: 6mm; }
+.pedine { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 58mm; gap: 6mm; align-content: start; }
+.pedina { display: grid; grid-template-rows: 1fr 1fr; outline: .3mm dashed #ccc; border-radius: 2mm; overflow: hidden; }
+.pedina .faccia { background: var(--c); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.5mm; color: #120a24; }
+.pedina .faccia.giu { transform: rotate(180deg); border-bottom: .4mm dotted #120a24; } /* linea di piegatura */
+.disco-ped { width: 12mm; height: 12mm; border-radius: 50%; background: radial-gradient(circle, #fff 0 12%, var(--c) 13% 32%, #111 33% 36%, transparent 37%), repeating-radial-gradient(circle, #1a1a1a 0 .4mm, #2e2e2e .5mm .9mm); }
+.nome-ped { font-size: 2.6mm; opacity: .7; border-bottom: .3mm solid #120a24; width: 70%; text-align: center; }

@@ -105,7 +105,7 @@ export function spegniCamera() {
 export const cameraAccesa = () => !!flussoL?.active;
 
 /**
- * Collega la fotocamera a un <video> della pagina e cerca un QR del gioco (carta o casella del tabellone).
+ * Collega la fotocamera a un <video> della pagina e cerca un QR del gioco (carta musicale o carta modalità).
  * onTesto riceve il testo del QR: se restituisce true la ricerca continua (stesso QR ignorato), altrimenti si ferma.
  */
 export async function cercaCarta(video, onTesto) {

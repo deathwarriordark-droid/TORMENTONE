@@ -105,7 +105,7 @@ function leggiHash() {
     render();
     return;
   }
-  const k = modoDaTesto(location.hash); // casella del tabellone inquadrata con la fotocamera del telefono
+  const k = modoDaTesto(location.hash); // carta modalità inquadrata con la fotocamera del telefono
   if (k) {
     history.replaceState(null, '', location.pathname + location.search);
     schermo = 'lettore';

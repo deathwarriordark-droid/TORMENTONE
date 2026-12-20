@@ -64,7 +64,7 @@ export function apriCarta(id) {
   render();
 }
 
-/** Una casella del tabellone (QR "#m/NOME"): cambia modalità finché non se ne inquadra un'altra. */
+/** Una carta modalità (QR "#m/NOME"): cambia modalità finché non se ne inquadra un'altra. */
 export function scegliModo(k) {
   if (!MODI[k] || k === L.modo) return;
   L.modo = k;
@@ -74,7 +74,7 @@ export function scegliModo(k) {
   render();
 }
 
-/** Testo letto dallo scanner: carta o casella del tabellone. true = continua a cercare. */
+/** Testo letto dallo scanner: carta musicale o carta modalità. true = continua a cercare. */
 function letto(testo) {
   const k = modoDaTesto(testo);
   if (k) { scegliModo(k); return true; }
@@ -161,7 +161,7 @@ function vLettore() {
   }
   if (L.fase === 'scan' || !b) {
     const cam = L.camera
-      ? '<video id="cam" class="scanner-video" playsinline muted></video><p class="centro tenue">Inquadra la prossima carta (o una casella del tabellone)</p>'
+      ? '<video id="cam" class="scanner-video" playsinline muted></video><p class="centro tenue">Inquadra la prossima carta (o una carta modalità)</p>'
       : '<p class="centro tenue">Fotocamera non disponibile: scrivi il codice sotto il QR.</p>';
     return `<div class="schermo">${testata('📷 Scansiona')}
       ${cam}

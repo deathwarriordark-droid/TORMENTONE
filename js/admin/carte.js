@@ -95,19 +95,15 @@ export const carteMalus = (lista, g) => lista.flatMap((m) => Array.from({ length
       <div class="esiti"><div>✔ Tutto giusto<b>${esc(m.giusto)}</b></div><div>✘ Sbagli anche una cosa<b>${esc(m.sbagliato)}</b></div></div></div>
     <div class="hint">Tienila davanti a te finché non rispondi</div></div>` })));
 
-/** Tabellone delle modalità: 2 fogli A4 da affiancare, 4 caselle con QR "#m/NOME" per foglio. */
-export function fogliTabellone(base, g) {
-  const caselle = Object.entries(MODI).map(([k, m]) => `<div class="casella">
-    <div class="cas-nome">${m.icona} ${esc(m.nome)}</div>
+/** Carte modalità: sfondo bianco, un colore per carta, QR "#m/NOME" letto dal lettore. */
+const COLORI_MODO = ['var(--acc-ind)', 'var(--acc-con)', 'var(--acc-ext)'];
+export const carteModi = (base, g) => Object.entries(MODI).map(([k, m], i) => ({ r: retro(g, '🧭 MODALITÀ', 'extra'), f:
+  `<div class="carta fronte modo-carta" style="--acc:${COLORI_MODO[i % 3]}"><div class="modo">🧭 MODALITÀ</div>
+    <div class="mc-nome">${m.icona} ${esc(m.nome)}</div>
     <div class="qr">${qrSvg(`${base}#m/${k}`)}</div>
-    <div class="cas-chiede">${esc(m.chiede)}</div>
-    <div class="cas-punti">${esc(m.punti)}</div>
-    ${g.mostraCodice ? `<div class="cod">M/${k}</div>` : ''}</div>`);
-  const meta = Math.ceil(caselle.length / 2);
-  return [caselle.slice(0, meta), caselle.slice(meta)].map((c, i) => `<div class="${classiFoglio(g)} tabellone" style="${stileFoglio(g)}">
-    <div class="tab-testa">${marchio(g)}<span>Tabellone delle modalità · ${i + 1}/2 · il game master inquadra una casella, poi le carte</span></div>
-    <div class="tab-griglia">${c.join('')}</div></div>`).join('');
-}
+    <div class="mc-chiede">${esc(m.chiede)}</div>
+    <div class="mc-punti">${esc(m.punti)}</div>
+    ${g.mostraCodice ? `<div class="cod">M/${k}</div>` : ''}</div>` }));
 
 /**
  * Impagina le carte in fogli A4 da 9. Ogni carta è { f: fronte, r: retro } (o solo HTML del fronte).
@@ -141,4 +137,32 @@ export function terneMimo(brani, quante = 45) {
   const out = [];
   for (let i = 0; i + 2 < note.length && out.length < quante; i += 3) out.push(note.slice(i, i + 3));
   return out;
+}
+
+// ---------- segnapunti da tavolo: percorso 0–50 e pedine (sempre a colori) ----------
+const COLORI_PEDINE = ['#ff3d8b', '#ffd23f', '#22e4ff', '#3dff9a', '#a66bff', '#ff8a3d', '#ffffff', '#ff4d5e'];
+const logoColori = () => '<div class="logo-stampa">T<span class="o"></span>RMENT<span class="o"></span>NE</div>';
+
+/** Due fogli A4: il percorso dei punti (serpentina 0–50) e 16 pedine "a cavaliere" da ritagliare e piegare. */
+export function fogliPunteggio() {
+  const COL = 6;
+  const MAX = 50;
+  const caselle = Array.from({ length: MAX + 1 }, (_, n) => {
+    const r = Math.floor(n / COL);
+    const c = n % COL;
+    const col = r % 2 === 0 ? c + 1 : COL - c; // serpentina
+    const cls = n === 0 ? 'via' : n === MAX ? 'arrivo' : n % 10 === 0 ? 'dieci' : n % 5 === 0 ? 'cinque' : '';
+    const testo = n === 0 ? 'VIA' : n === MAX ? '🏆 50' : n;
+    return `<div class="pt-cas ${cls}" style="grid-row:${r + 1};grid-column:${col};--c:${COLORI_PEDINE[n % 6]}">${testo}</div>`;
+  }).join('');
+  const percorso = `<div class="foglio punteggio">
+    <div class="pt-testa">${logoColori()}<div class="pt-sotto">Segnapunti · ogni pedina avanza di una casella per punto</div></div>
+    <div class="pt-griglia">${caselle}</div></div>`;
+  const pedine = COLORI_PEDINE.flatMap((c) => [c, c]).map((c) => `<div class="pedina" style="--c:${c}">
+      <div class="faccia giu"><span class="disco-ped"></span><span class="nome-ped">nome</span></div>
+      <div class="faccia"><span class="disco-ped"></span><span class="nome-ped">nome</span></div></div>`).join('');
+  const foglioPedine = `<div class="foglio punteggio pedine-foglio">
+    <div class="pt-testa">${logoColori()}<div class="pt-sotto">Pedine: ritaglia sul tratteggio, piega a metà sulla linea a puntini e scrivi il nome del giocatore o della squadra su entrambe le facce</div></div>
+    <div class="pedine">${pedine}</div></div>`;
+  return percorso + foglioPedine;
 }
