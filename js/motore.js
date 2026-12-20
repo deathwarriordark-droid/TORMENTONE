@@ -253,6 +253,7 @@ function vHome() {
       <button class="btn-pri btn-grande" data-a="vai" data-s="lettore">🃏 Leggi le carte</button>
       <button class="btn-grande" data-a="vai" data-s="buzzer">🔔 Buzzer</button>
       <div class="riga centro"><button data-a="vai" data-s="timer">⏱ Timer</button><button data-a="vai" data-s="punti">🏆 Segnapunti</button></div>
+      <a class="btn" href="#m/TRIVIA">💿 Trivia · Il Vinile</a>
       <a class="btn" href="regolamento.html">📖 Regolamento</a>
       <a class="btn" href="admin.html">🗂️ Portale: catalogo e stampa</a>
     </div>

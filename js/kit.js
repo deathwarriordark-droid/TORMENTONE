@@ -91,6 +91,35 @@ const rigaModo = () => `<div class="riga centro modo-attivo">Modalità: <b ${mod
   ${L.modo === 'CLASSICA' ? '' : '<button class="btn-piccolo" data-a="modoClassica">↺ Classica</button>'}
   <button class="btn-piccolo toggle ${L.senzaGM ? 'on' : ''}" data-a="senzaGM" title="Chi si prenota sceglie tra 4 risposte sul suo telefono">🤖 Senza game master</button></div>`;
 
+// ---------- Trivia "Il Vinile": turno, tiri e gettoni (le squadre sono i nomi del segnapunti) ----------
+export const CAT_TRIVIA = [['ind', '🎵', 'Indovina'], ['con', '🎤', 'Continua'], ['bot', '⚡', 'Botta e risposta'], ['mim', '🎭', 'Mima']];
+export const TR = { turno: 0, tiro: 1, gettoni: {} }; // gettoni: { squadra: ['ind', …] }
+try { Object.assign(TR, JSON.parse(localStorage.getItem('tormentone.trivia')) || {}); } catch { /* stato rovinato: si riparte */ }
+const salvaTrivia = () => localStorage.setItem('tormentone.trivia', JSON.stringify(TR));
+const squadre = () => Object.keys(BZ.punti);
+export const diTurno = () => { const s = squadre(); return s.length ? s[TR.turno % s.length] : null; };
+function passaTurno() { TR.turno = (TR.turno + 1) % Math.max(1, squadre().length); TR.tiro = 1; salvaTrivia(); }
+
+function pannelloTrivia() {
+  if (!squadre().length) {
+    return `<div class="pannello colonna centro"><p><b>💿 Trivia</b>: aggiungete le squadre nel segnapunti, o collegatele col buzzer.</p>
+      <button class="btn-piccolo" data-a="vai" data-s="punti">🏆 Segnapunti</button></div>`;
+  }
+  const chi = diTurno();
+  const manca = CAT_TRIVIA.filter(([c]) => !(TR.gettoni[chi] || []).includes(c)).map(([, i]) => i).join(' ');
+  const righe = squadre().map((n) => `<li class="${n === chi ? 'di-turno' : ''}"><b>${esc(n)}</b><span class="spazio"></span>
+    ${CAT_TRIVIA.map(([c, i, nome]) => `<button class="gettone ${(TR.gettoni[n] || []).includes(c) ? 'on' : ''}" data-a="triviaGettone" data-n="${esc(n)}" data-id="${c}" title="Gettone ${nome}">${i}</button>`).join('')}</li>`).join('');
+  return `<div class="pannello colonna trivia">
+    <div class="gm-titolo">💿 Turno di ${esc(chi)} · tiro ${TR.tiro} di 3</div>
+    <div class="riga centro"><button class="btn-no" data-a="triviaSbagliato">✘ Sbagliato: passa</button>
+      <button class="btn-ok" data-a="triviaGiusto">✔ Giusto: ${TR.tiro < 3 ? 'tira ancora' : 'fine turno'}</button></div>
+    <p class="centro small">${manca
+      ? `💿 Sul Disco d'oro la risposta giusta vale il gettone di quella categoria: toccatelo qui sotto. A ${esc(chi)} mancano ${manca}`
+      : `🏆 ${esc(chi)} ha tutti i gettoni: torna al Palco per la finale, 3 carte con le categorie scelte dagli avversari, ne bastano 2`}</p>
+    <ol class="classifica punti">${righe}</ol>
+    <div class="riga centro"><button class="btn-piccolo" data-a="triviaNuova">↺ Nuova partita Trivia</button></div></div>`;
+}
+
 // ---------- buzzer: eventi ----------
 onBuzzer((ev) => {
   if (ev === 'preso') { audio.pausa(); suoni.buzzer(); }
@@ -163,6 +192,7 @@ function vLettore() {
       <h3 class="centro">Difficoltà dello spezzone</h3>${sceltaLivello()}
       <p class="centro tenue small">Facile: il ritornello · Medio: lo spezzone scelto · Difficile: 6 secondi</p>
       ${rigaModo()}
+      ${modo().trivia ? pannelloTrivia() : ''}
       ${BZ.aperto ? pannelloBuzzer() : '<div class="riga centro"><button class="btn-piccolo" data-a="buzzApri">🔔 Collega i telefoni (buzzer)</button></div>'}
       ${barra('<button class="btn-pri btn-grande" data-a="iniziaLettore">▶ Inizia a giocare</button>')}</div>`;
   }
@@ -174,11 +204,12 @@ function vLettore() {
       ${cam}
       <form class="riga centro" data-form="codice"><input class="codice-input" maxlength="30" placeholder="CODICE" autocomplete="off" autocapitalize="characters"><button class="btn-pri">OK</button></form>
       ${sceltaLivello()}${rigaModo()}
+      ${modo().trivia ? pannelloTrivia() : ''}
       ${BZ.aperto ? pannelloBuzzer() : ''}</div>`;
   }
   const m = modo();
   const continua = (m.tipo ?? b.tipo) === 'continua';
-  const chiede = m.chiede ?? (continua ? 'Continua il testo: quando la musica si ferma, cantate come prosegue' : 'Indovina titolo e artista'); // mazzo espansione: segue la carta
+  const chiede = (m.trivia ? null : m.chiede) ?? (continua ? 'Continua il testo: quando la musica si ferma, cantate come prosegue' : 'Indovina titolo e artista'); // mazzo espansione e Trivia: segue la carta
   const consegna = L.modo !== 'CLASSICA'
     ? `<div class="consegna ${continua ? 'continua' : ''}" ${m.colore ? `style="--rc:${esc(m.colore)}"` : ''}>${m.icona} ${esc(m.nome)}<small>${esc(chiede)}</small></div>
        <p class="centro small">${esc(m.punti)}</p>`
@@ -196,6 +227,7 @@ function vLettore() {
   const avvia = L.attivo ? '' : '<p class="centro tenue">Tocca ▶ per ascoltare. Per le prossime carte usa "Scansiona": partiranno da sole.</p>';
   return `<div class="schermo" style="--rc:${continua ? 'var(--arancio)' : 'var(--rosa)'}">${testata(`🃏 Carta ${esc(L.id)}`, continua ? 'var(--arancio)' : 'var(--rosa)')}
     ${consegna}${info}${pannelloModo(m, b, L)}${suonaInModo(m, b, L) ? disco({ cambia: 'lettoreProssima' }) + avvia : ''}${timer}${sol}
+    ${m.trivia ? pannelloTrivia() : ''}
     ${BZ.aperto ? pannelloBuzzer() : '<div class="riga centro"><button class="btn-piccolo" data-a="buzzApri">🔔 Collega i telefoni (buzzer)</button></div>'}
     ${barra('<button class="btn-pri btn-grande" data-a="lettoreProssima">📷 Prossima carta</button>')}</div>`;
 }
@@ -301,6 +333,14 @@ export const AZ_KIT = {
   modoClassica() { scegliModo('CLASSICA'); },
   lampoAncora() { const b = branoLettore(); if (b) { L.passo = Math.min(L.passo + 1, modo().lampo.length - 1); suonaCarta(b); } },
   mutoMostra() { L.mostra = !L.mostra; },
+  triviaGiusto() { if (TR.tiro < 3) { TR.tiro++; salvaTrivia(); } else passaTurno(); suoni.giusto(); },
+  triviaSbagliato() { passaTurno(); suoni.sbagliato(); },
+  triviaGettone(d) {
+    const g = (TR.gettoni[d.n] ??= []);
+    if (g.includes(d.id)) g.splice(g.indexOf(d.id), 1); else { g.push(d.id); suoni.giusto(); }
+    salvaTrivia();
+  },
+  triviaNuova() { if (confirm('Nuova partita Trivia? Turno e gettoni ripartono da zero.')) { Object.assign(TR, { turno: 0, tiro: 1, gettoni: {} }); salvaTrivia(); } },
   suonaUgualmente() { // carta fuori dal mazzo espansione: il GM la gioca lo stesso
     const b = branoLettore();
     if (!b) return;

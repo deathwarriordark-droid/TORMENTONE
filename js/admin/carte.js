@@ -258,8 +258,8 @@ export function fogliTrivia(base) {
   const destra = `
     <div class="tv-blocco tv-testo" style="left:102mm;top:8mm;width:100mm"><b>Come si vince:</b> conquista i 4 gettoni sui 💿 Dischi d'oro, torna al 🏆 Palco e supera la finale:
       3 carte con le categorie scelte dagli avversari, ne bastano 2 giuste.</div>
-    <div class="tv-blocco tv-lettore" style="left:108mm;top:256mm;width:94mm"><div class="qr">${qrSvg(`${base}#m/CLASSICA`)}</div>
-      <div><b>Lettore carte</b> in modalità 🃏 Classica: inquadra prima di iniziare. Pile separate: carte 🎵 e carte 🎤.</div></div>`;
+    <div class="tv-blocco tv-lettore" style="left:108mm;top:256mm;width:94mm"><div class="qr">${qrSvg(`${base}#m/TRIVIA`)}</div>
+      <div><b>Lettore carte</b> in modalità 💿 Trivia: inquadra prima di iniziare, tiene turno, tiri e gettoni. Pile separate: carte 🎵 e carte 🎤.</div></div>`;
   return `<div class="foglio trivia">${svg(0)}${sinistra}</div>
     <div class="foglio trivia">${svg(190)}${destra}<div class="tv-taglio"><span>✂ taglia qui · foglio 2 di 2</span></div></div>`;
 }

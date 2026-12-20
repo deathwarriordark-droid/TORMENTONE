@@ -243,3 +243,7 @@ details summary { cursor: pointer; text-align: center; color: var(--tenue); padd
 .livelli .toggle { min-width: 6.5em; }
 .small { font-size: .85em; }
 .scanner-video { max-height: 52vh; }
+/* Trivia "Il Vinile": turno e gettoni nel lettore */
+.trivia li.di-turno { box-shadow: inset 0 0 0 2px var(--ciano); }
+.gettone { padding: .2em .35em; min-width: 0; filter: grayscale(1); opacity: .35; box-shadow: none; }
+.gettone.on { filter: none; opacity: 1; background: rgba(255, 210, 63, .25); }

@@ -6,7 +6,7 @@ import { D } from './dati.js';
 import { esc, mescola, toast, coriandoli } from './util.js';
 import * as audio from './audio.js';
 import { suoni } from './suoni.js';
-import { L, T, restoTimer, modo, branoLettore, SCHERMI, AZ_KIT } from './kit.js';
+import { L, T, restoTimer, modo, branoLettore, SCHERMI, AZ_KIT, TR, diTurno } from './kit.js';
 import { B as BZ, onBuzzer, impostaFonteTv, inviaA, giusto, sbagliato, disarma, giocatori, azzeraPunti } from './buzzer.js';
 import { esporta as esportaStatistiche } from './statistiche.js';
 
@@ -22,6 +22,7 @@ impostaFonteTv(() => {
     timer: { durata: T.durata, resto, corre: !!T.fine, visibile: !!T.fine || resto < T.durata * 1000 },
     // la soluzione parte verso lo schermo solo dopo "Rivela" (o dopo la risposta, senza game master)
     soluzione: b && L.rivelato ? { titolo: b.titolo, artista: b.artista, anno: b.anno } : null,
+    trivia: m.trivia ? { turno: diTurno(), tiro: TR.tiro, gettoni: TR.gettoni } : null, // turno e gettoni del tabellone "Il Vinile"
   };
 });
 

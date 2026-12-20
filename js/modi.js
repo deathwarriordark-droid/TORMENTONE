@@ -42,6 +42,10 @@ export const MODI = {
   MUTO: { icona: '🤫', nome: 'Muto (labiale)', tipo: 'muto', buzzer: true, timer: null, muto: true,
     chiede: 'Niente audio: il game master canta lo spezzone senza voce, indovinate dal labiale',
     punti: 'Titolo + artista 2 pt · solo uno 1 pt · poi Rivela e ascolto' },
+  // trivia: il lettore tiene turno, tiri e gettoni del tabellone "Il Vinile" (kit.js); ⚔️ Sfida per tutti: il GM riapre il buzzer
+  TRIVIA: { icona: '💿', nome: 'Trivia · Il Vinile', tipo: null, buzzer: false, timer: null, trivia: true,
+    chiede: 'Segue la carta: 🎵 indovina o 🎤 continua · risponde solo la squadra di turno',
+    punti: 'Giusto: tiri ancora (max 3 tiri) · sul 💿 Disco d\'oro vale il gettone' },
 };
 
 // Modalità mazzo: una per ogni espansione (dati/espansioni.json), QR "#m/ESP-<ID>" (id in maiuscolo).

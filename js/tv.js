@@ -10,6 +10,7 @@ let conn = null;
 let st = null; // ultimo stato ricevuto dal banco
 let fineTimer = null;
 
+const GETTONI = [['ind', '🎵'], ['con', '🎤'], ['bot', '⚡'], ['mim', '🎭']]; // come CAT_TRIVIA in kit.js
 const sec = (ms) => (ms / 1000).toFixed(2).replace('.', ',') + ' s';
 
 function disegna() {
@@ -40,8 +41,15 @@ function disegna() {
   $('#coda').innerHTML = st.coda.map((c, i) => `<li class="${c.nome === st.primo ? 'risponde' : ''} ${esclusi.has(c.nome) ? 'fuori' : ''}">
     <b>${i + 1}°</b> ${esc(c.nome)}<span class="ms">${i ? '+' + sec(c.ms - primoMs) : sec(c.ms)}</span></li>`).join('');
 
+  const tr = st.trivia; // Trivia "Il Vinile": al posto dei punti, i gettoni di ogni squadra e chi è di turno
+  if (tr && st.stato === 'attesa' && !st.carta) { $('#stato').textContent = `💿 Turno di ${tr.turno ?? '…'}`; $('#sotto').textContent = `tiro ${tr.tiro} di 3`; }
+  $('#tit-classifica').textContent = tr ? '💿 Gettoni' : '🏆 Classifica';
+  $('#classifica').classList.toggle('trivia', !!tr);
   const cl = Object.entries(st.punti || {}).sort((a, b) => b[1] - a[1]).slice(0, 10);
-  $('#classifica').innerHTML = cl.map(([n, p], i) => `<li><span>${i + 1}.</span><b>${esc(n)}</b><span class="num">${p}</span></li>`).join('')
+  $('#classifica').innerHTML = (tr
+    ? Object.keys(st.punti || {}).map((n) => `<li class="${n === tr.turno ? 'turno' : ''}"><b>${esc(n)}</b><span class="gettoni">${GETTONI.map(([c, i]) =>
+      `<i class="${(tr.gettoni[n] || []).includes(c) ? 'on' : ''}">${i}</i>`).join('')}</span></li>`).join('')
+    : cl.map(([n, p], i) => `<li><span>${i + 1}.</span><b>${esc(n)}</b><span class="num">${p}</span></li>`).join(''))
     || '<li class="tenue">Ancora nessuno</li>';
   tick();
 }

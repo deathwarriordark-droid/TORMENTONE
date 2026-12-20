@@ -43,6 +43,10 @@
     #classifica li b { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     #classifica .num { font-family: var(--f-titolo); color: var(--ciano); }
     #classifica li:first-child { box-shadow: inset 0 0 0 3px var(--giallo); }
+    #classifica.trivia li:first-child { box-shadow: none; }
+    #classifica li.turno { box-shadow: inset 0 0 0 3px var(--ciano); }
+    #classifica .gettoni i { font-style: normal; opacity: .2; filter: grayscale(1); }
+    #classifica .gettoni i.on { opacity: 1; filter: none; }
   </style>
 </head>
 <body>
@@ -66,7 +70,7 @@
       <div id="sol" hidden></div>
       <ol id="coda"></ol>
     </main>
-    <aside class="lato"><h2>🏆 Classifica</h2><ol id="classifica"></ol></aside>
+    <aside class="lato"><h2 id="tit-classifica">🏆 Classifica</h2><ol id="classifica"></ol></aside>
   </section>
   <script src="vendor/peerjs.min.js"></script>
   <script type="module" src="js/tv.js"></script>
