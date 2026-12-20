@@ -5,7 +5,8 @@ let pronto = false;
 let inCoda = null;
 let guardia = null;
 let ascoltatore = () => {};
-let corrente = null; // { videoId, inizio }
+let corrente = null; // { videoId, inizio, fine }
+let aFine = false; // la pausa l'abbiamo data noi a fine spezzone
 
 export let statoAudio = 'vuoto';
 
@@ -33,12 +34,12 @@ export function initAudio() {
       events: {
         onReady: () => {
           pronto = true;
-          if (inCoda) { const c = inCoda; inCoda = null; suona(c.videoId, c.inizio); }
+          if (inCoda) { const c = inCoda; inCoda = null; suona(c.videoId, c.inizio, c.fine); }
         },
         onStateChange: (e) => {
           nascondiTitolo();
           if (e.data === 1) { clearTimeout(guardia); imposta('suona'); }
-          else if (e.data === 2) imposta('pausa');
+          else if (e.data === 2) { imposta(aFine ? 'fine' : 'pausa'); aFine = false; }
           else if (e.data === 0) imposta('fine');
         },
         onError: () => { clearTimeout(guardia); imposta('errore'); },
@@ -51,9 +52,17 @@ export function initAudio() {
   document.head.append(s);
 }
 
+// Ferma lo spezzone quando arriva a "fine"
+setInterval(() => {
+  if (statoAudio === 'suona' && corrente?.fine && player?.getCurrentTime?.() >= corrente.fine) {
+    aFine = true;
+    player.pauseVideo();
+  }
+}, 150);
+
 /** Va chiamata dentro un tocco dell'utente (i telefoni bloccano l'audio automatico). */
-export function suona(videoId, inizio = 0) {
-  corrente = { videoId, inizio };
+export function suona(videoId, inizio = 0, fine = null) {
+  corrente = { videoId, inizio, fine };
   imposta('carica');
   if (!pronto) { inCoda = corrente; return; }
   player.loadVideoById({ videoId, startSeconds: inizio });

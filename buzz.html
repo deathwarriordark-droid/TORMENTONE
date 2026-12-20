@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#120a24">
+  <title>TORMENTONE – Buzzer</title>
+  <link rel="icon" href="icona.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tema.css">
+  <style>
+    body { min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2em; padding: 1em; text-align: center; user-select: none; -webkit-user-select: none; }
+    .logo { font-size: 2.2rem; }
+    #pulsante {
+      width: min(78vw, 340px); aspect-ratio: 1; border-radius: 50%; border: 0;
+      font-family: var(--f-titolo); font-size: 2.2em; color: #fff;
+      background: radial-gradient(circle at 35% 30%, #6b5a8f, #3a2766 70%);
+      box-shadow: 0 14px 0 #1d1238, 0 20px 40px rgba(0,0,0,.5);
+      transition: transform .05s;
+    }
+    #pulsante:active { transform: translateY(10px); box-shadow: 0 4px 0 #1d1238; }
+    body[data-s="armato"] #pulsante { background: radial-gradient(circle at 35% 30%, #ff7bb0, var(--rosa) 60%, #b0004a); box-shadow: 0 14px 0 #7a0033, 0 0 60px var(--rosa); animation: pulsa .8s infinite; }
+    body[data-s="mio"] #pulsante { background: radial-gradient(circle at 35% 30%, #a6ffd0, var(--verde) 60%, #0a8a45); box-shadow: 0 14px 0 #06532a, 0 0 80px var(--verde); color: #06240f; }
+    body[data-s="altro"] #pulsante, body[data-s="escluso"] #pulsante { opacity: .55; }
+    @keyframes pulsa { 50% { transform: scale(1.04); } }
+    #msg { font-size: 1.3em; font-weight: 800; min-height: 2.6em; }
+    [hidden] { display: none !important; }
+    form { display: flex; flex-direction: column; gap: .8em; width: min(90vw, 340px); }
+  </style>
+</head>
+<body data-s="attesa">
+  <span class="logo" role="img" aria-label="Tormentone">T<span class="o"></span>RMENT<span class="o"></span>NE</span>
+  <form id="entra">
+    <input id="nome" maxlength="16" placeholder="Il tuo nome" autocomplete="nickname" required>
+    <input id="stanza" maxlength="4" placeholder="Codice stanza" style="text-transform:uppercase;letter-spacing:.3em;text-align:center" required>
+    <button class="btn-pri btn-grande">Entra</button>
+  </form>
+  <div id="gioco" hidden>
+    <p id="msg">Collegamento…</p>
+    <button id="pulsante">BUZZ</button>
+    <p class="tenue" id="info"></p>
+  </div>
+  <script src="vendor/peerjs.min.js"></script>
+  <script type="module" src="js/buzz.js"></script>
+</body>
+</html>

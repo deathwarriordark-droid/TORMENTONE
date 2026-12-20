@@ -9,8 +9,11 @@
    "swing"
   ],
   "youtubeId": "ARRKNB07Ixc",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 11,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 25,
+  "nota": "strofa d'apertura, si ferma un attimo prima del ritornello celebre"
  },
  {
   "id": "BEKB9",
@@ -22,8 +25,11 @@
    "swing"
   ],
   "youtubeId": "cXx8PdQY07w",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 21,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 36,
+  "nota": "strofa narrativa, si ferma prima che torni il titolo"
  },
  {
   "id": "MDNX2",
@@ -35,8 +41,11 @@
    "sanremo"
   ],
   "youtubeId": "6jWsIpAbo-8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 22,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 37,
+  "nota": "fine strofa, stop prima del grido del ritornello"
  },
  {
   "id": "N7K2S",
@@ -48,8 +57,11 @@
    "estate"
   ],
   "youtubeId": "ti9h_gIwPtA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 4,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 20,
+  "nota": "strofa iniziale, si ferma prima del ritornello col titolo"
  },
  {
   "id": "B97ZS",
@@ -61,8 +73,11 @@
    "amore"
   ],
   "youtubeId": "x8YkoHWVb-Q",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 25,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 40,
+  "nota": "seconda parte di strofa, evita le righe col titolo"
  },
  {
   "id": "HKUA9",
@@ -72,8 +87,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "6njmjJhCXdo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 58,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 73,
+  "nota": "strofa parlata, si ferma prima del ritornello col titolo"
  },
  {
   "id": "7H495",
@@ -85,8 +103,11 @@
    "amore"
   ],
   "youtubeId": "LuYc_UaDlWs",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 39,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 54,
+  "nota": "strofa centrale, stop prima che ritorni il titolo"
  },
  {
   "id": "SZKX9",
@@ -98,8 +119,11 @@
    "cantautori"
   ],
   "youtubeId": "grDlxUTKQt8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 76,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 91,
+  "nota": "prima strofa cantata, salta il lungo intro orchestrale"
  },
  {
   "id": "9YU62",
@@ -111,8 +135,11 @@
    "rock"
   ],
   "youtubeId": "9ufQQ3r79EE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 3,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 17,
+  "nota": "intro gridata e attacco, stop prima del ritornello famoso"
  },
  {
   "id": "3AH48",
@@ -125,8 +152,11 @@
    "amore"
   ],
   "youtubeId": "r13gL81HfO0",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 18,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 31,
+  "nota": "strofa tra due richiami del titolo"
  },
  {
   "id": "3QYR6",
@@ -139,8 +169,11 @@
    "amore"
   ],
   "youtubeId": "qHp8tObcI_U",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 72,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 87,
+  "nota": "seconda strofa, si ferma prima del ritornello col titolo"
  },
  {
   "id": "XAT3X",
@@ -150,8 +183,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "7eLBR4xQt_4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 3,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 17,
+  "nota": "strofa d'attacco, stop prima della frase del titolo"
  },
  {
   "id": "DA8C6",
@@ -164,8 +200,11 @@
    "cantautori"
   ],
   "youtubeId": "QIysl6qdiQI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 24,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 39,
+  "nota": "strofa dopo il primo ritornello, tempi stimati (+5 s)"
  },
  {
   "id": "GU2KK",
@@ -177,8 +216,11 @@
    "estate"
   ],
   "youtubeId": "ecpmD_rnBwI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 29,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 44,
+  "nota": "strofa dopo il ritornello, senza il titolo"
  },
  {
   "id": "GS9TG",
@@ -190,8 +232,11 @@
    "estate"
   ],
   "youtubeId": "UyXzD6pzxys",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 14,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 29,
+  "nota": "testo mancante: spezzone attorno al punto più riascoltato"
  },
  {
   "id": "XX55B",
@@ -201,8 +246,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "V2Y-sLgmJtY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 7,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 21,
+  "nota": "strofa iniziale, stop prima della frase del ritornello"
  },
  {
   "id": "V57UG",
@@ -212,8 +260,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "YXO9drOjWnM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 16,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 31,
+  "nota": "strofa che segue l'apertura, niente titolo"
  },
  {
   "id": "ABG29",
@@ -225,8 +276,11 @@
    "amore"
   ],
   "youtubeId": "ipJVXLzP264",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 15,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 28,
+  "nota": "strofa d'apertura, stop prima del verso col titolo"
  },
  {
   "id": "F6JDW",
@@ -239,8 +293,11 @@
    "amore"
   ],
   "youtubeId": "P-nOXIDsVoM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 20,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 35,
+  "nota": "strofa centrale, lontana dalla frase del titolo"
  },
  {
   "id": "EZK7D",
@@ -252,8 +309,11 @@
    "sanremo"
   ],
   "youtubeId": "ISuVYX6RYXQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 64,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 77,
+  "nota": "fine strofa, stop prima del ritornello celebre"
  },
  {
   "id": "5KX7D",
@@ -265,8 +325,11 @@
    "cantautori"
   ],
   "youtubeId": "-Y3_m_85rKs",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 21,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 36,
+  "nota": "strofa narrativa, dopo l'attacco col nome"
  },
  {
   "id": "M63SW",
@@ -278,8 +341,11 @@
    "cantautori"
   ],
   "youtubeId": "agMfil25l0A",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 33,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 48,
+  "nota": "pre-ritornello, si ferma prima del titolo"
  },
  {
   "id": "798S2",
@@ -291,8 +357,11 @@
    "cartoni"
   ],
   "youtubeId": "kgC2D-bvUKE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 33,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 43,
+  "nota": "strofa raccontata, stop prima del ritornello famoso"
  },
  {
   "id": "D26YG",
@@ -304,8 +373,11 @@
    "sanremo"
   ],
   "youtubeId": "aA5LsKBU7Ic",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 14,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 29,
+  "nota": "strofa iniziale, si ferma prima del ritornello"
  },
  {
   "id": "5K7PT",
@@ -317,8 +389,11 @@
    "sanremo"
   ],
   "youtubeId": "VtWLUYFWb7M",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 57,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 72,
+  "nota": "strofa dopo il titolo, tempi stimati (+28 s)"
  },
  {
   "id": "JB5TB",
@@ -328,8 +403,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "pTJSn8Mijbw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 34,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 49,
+  "nota": "versione corta: spezzone attorno al picco di ascolto"
  },
  {
   "id": "GT9BY",
@@ -341,8 +419,11 @@
    "rock"
   ],
   "youtubeId": "RiBW9KjOS6M",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 32,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 47,
+  "nota": "strofa iniziale dopo l'intro, tempi stimati (+22 s)"
  },
  {
   "id": "BRXHS",
@@ -352,8 +433,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "st_mJwP_D_8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 14,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 27,
+  "nota": "strofa, stop prima del ritornello da cantare"
  },
  {
   "id": "FQKQY",
@@ -365,8 +449,11 @@
    "cantautori"
   ],
   "youtubeId": "JrFjFOjxYyA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 5,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 18,
+  "nota": "attacco, stop prima della frase più citata"
  },
  {
   "id": "3QKRN",
@@ -378,8 +465,11 @@
    "cantautori"
   ],
   "youtubeId": "EEH7bSeSL84",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 34,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 48,
+  "nota": "seconda strofa, si ferma prima del titolo"
  },
  {
   "id": "XGD3B",
@@ -391,8 +481,11 @@
    "cantautori"
   ],
   "youtubeId": "2tkEi1aSOYg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 18,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 31,
+  "nota": "strofa elenco, si ferma prima del botta e risposta"
  },
  {
   "id": "HKXG4",
@@ -404,8 +497,11 @@
    "estate"
   ],
   "youtubeId": "VLbi8UAWqNA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 18,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 32,
+  "nota": "fine strofa, stop prima del ritornello celeberrimo"
  },
  {
   "id": "Y4HNV",
@@ -417,8 +513,11 @@
    "amore"
   ],
   "youtubeId": "1nYUj9aGslc",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 22,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 37,
+  "nota": "strofa iniziale, lontana dal titolo"
  },
  {
   "id": "7Y5RM",
@@ -428,8 +527,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "kTLWnmSrkbQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 34,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 49,
+  "nota": "pre-ritornello sul picco, senza il titolo"
  },
  {
   "id": "GV49D",
@@ -439,8 +541,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "taR4_XzACqE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 18,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 33,
+  "nota": "strofa che porta al ritornello, stop prima del titolo"
  },
  {
   "id": "56SSU",
@@ -450,8 +555,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "MB8QQ8TOjI4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 23,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 38,
+  "nota": "strofa tra i richiami del titolo"
  },
  {
   "id": "8E3Q4",
@@ -463,8 +571,11 @@
    "sanremo"
   ],
   "youtubeId": "9pUULLdjtwI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 18,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 32,
+  "nota": "strofa, stop prima del ritornello col titolo"
  },
  {
   "id": "M8FAC",
@@ -476,8 +587,11 @@
    "amore"
   ],
   "youtubeId": "FwUdYe0ksqM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 27,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 42,
+  "nota": "strofa centrale, lontana dal titolo"
  },
  {
   "id": "Q9RTH",
@@ -489,8 +603,11 @@
    "cantautori"
   ],
   "youtubeId": "Q6JW3KKeGKQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 30,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 44,
+  "nota": "pre-ritornello, stop prima del ritornello celebre"
  },
  {
   "id": "FRZ2M",
@@ -502,8 +619,11 @@
    "cantautori"
   ],
   "youtubeId": "mfm1eLsfz8c",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 41,
+  "nota": "strofa dopo il primo titolo, prima del secondo"
  },
  {
   "id": "F2DCZ",
@@ -516,8 +636,11 @@
    "amore"
   ],
   "youtubeId": "VRvKMkdve3M",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 101,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 114,
+  "nota": "pre-ritornello, stop prima della frase più famosa"
  },
  {
   "id": "ZBAB6",
@@ -529,8 +652,11 @@
    "amore"
   ],
   "youtubeId": "GNVdo_vWdjw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 15,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 30,
+  "nota": "strofa iniziale, tempi stimati (video più corto)"
  },
  {
   "id": "FV59P",
@@ -542,8 +668,11 @@
    "amore"
   ],
   "youtubeId": "z4nhDtkzhRg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 70,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 85,
+  "nota": "pre-ritornello, si ferma prima del ritornello"
  },
  {
   "id": "YPVWY",
@@ -555,8 +684,11 @@
    "cantautori"
   ],
   "youtubeId": "X_kuqsezS24",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 101,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 116,
+  "nota": "strofa narrativa, tempi incerti (+70 s)"
  },
  {
   "id": "R5NH2",
@@ -568,8 +700,11 @@
    "cantautori"
   ],
   "youtubeId": "BQenI6bvPjw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 21,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 36,
+  "nota": "dialogo a due voci della strofa"
  },
  {
   "id": "NUMKC",
@@ -581,8 +716,11 @@
    "cantautori"
   ],
   "youtubeId": "XcxWKT41A0g",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 85,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 98,
+  "nota": "fine strofa, stop prima del ritornello celeberrimo"
  },
  {
   "id": "N4X6F",
@@ -595,8 +733,11 @@
    "sanremo"
   ],
   "youtubeId": "L8q7IHvF0A4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 57,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 72,
+  "nota": "seconda strofa narrativa, titolo mai cantato"
  },
  {
   "id": "N95KM",
@@ -608,8 +749,11 @@
    "dance"
   ],
   "youtubeId": "_AVda7B1HMs",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 14,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 29,
+  "nota": "strofa iniziale, si ferma prima del nome del ballo"
  },
  {
   "id": "XCUJ3",
@@ -621,8 +765,11 @@
    "amore"
   ],
   "youtubeId": "9E8IDLAVxpA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 53,
+  "nota": "strofa centrale, evita l'attacco col titolo"
  },
  {
   "id": "WZN84",
@@ -632,8 +779,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "LfyxQecu5WI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 33,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 46,
+  "nota": "fine strofa, stop prima del ritornello col titolo"
  },
  {
   "id": "4AB4J",
@@ -645,8 +795,11 @@
    "cantautori"
   ],
   "youtubeId": "xHciCj8pi8s",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 57,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 70,
+  "nota": "fine prima strofa, stop prima del ritornello col titolo"
  },
  {
   "id": "HY828",
@@ -658,8 +811,11 @@
    "cantautori"
   ],
   "youtubeId": "UtUHEsPfjjE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 46,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 61,
+  "nota": "seconda strofa, lontana dal titolo"
  },
  {
   "id": "TR54C",
@@ -671,8 +827,11 @@
    "cantautori"
   ],
   "youtubeId": "2N4gmDskPFo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 81,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 95,
+  "nota": "strofa, stop prima della domanda più famosa"
  },
  {
   "id": "UAC2H",
@@ -684,8 +843,11 @@
    "amore"
   ],
   "youtubeId": "XB4a66X2QVE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 70,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 85,
+  "nota": "strofa dei ricordi d'estate, prima del ritornello"
  },
  {
   "id": "VQ2S4",
@@ -697,8 +859,11 @@
    "cantautori"
   ],
   "youtubeId": "YZLnGNrsCYg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 53,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 68,
+  "nota": "seconda strofa, tempi stimati (video più corto)"
  },
  {
   "id": "BGSWN",
@@ -710,8 +875,11 @@
    "cantautori"
   ],
   "youtubeId": "4E-1rkj60Z0",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 41,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 56,
+  "nota": "strofa centrale, evita le righe col titolo"
  },
  {
   "id": "FBVU5",
@@ -723,8 +891,11 @@
    "cantautori"
   ],
   "youtubeId": "wd9r0xTGhyo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 44,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 59,
+  "nota": "seconda strofa narrativa, prima del titolo"
  },
  {
   "id": "SQ5QE",
@@ -736,8 +907,11 @@
    "amore"
   ],
   "youtubeId": "0f2OIs5cRWU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 56,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 70,
+  "nota": "pre-ritornello, stop prima del ritornello col titolo"
  },
  {
   "id": "XP4M9",
@@ -749,8 +923,11 @@
    "amore"
   ],
   "youtubeId": "NbOiYJofNSw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 63,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 78,
+  "nota": "testo mancante: spezzone attorno al picco di ascolto"
  },
  {
   "id": "XN4Q3",
@@ -762,8 +939,11 @@
    "sanremo"
   ],
   "youtubeId": "6lZql998YHk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 41,
+  "nota": "strofa dopo l'attacco, senza il titolo"
  },
  {
   "id": "VSVX9",
@@ -775,8 +955,11 @@
    "rock"
   ],
   "youtubeId": "k3Tb16i6lek",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 65,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 79,
+  "nota": "fine strofa, stop prima del ritornello celebre"
  },
  {
   "id": "78D4V",
@@ -786,8 +969,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "bQDY3HFkh_Y",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 21,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 36,
+  "nota": "strofa in finto inglese sul picco, senza il ritornello"
  },
  {
   "id": "8NGS5",
@@ -799,8 +985,11 @@
    "rock"
   ],
   "youtubeId": "OzbDUbu1lMM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 27,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 42,
+  "nota": "seconda parte di strofa, prima del tema strumentale"
  },
  {
   "id": "ETM77",
@@ -812,8 +1001,11 @@
    "amore"
   ],
   "youtubeId": "TinPjOiiBfU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 34,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 49,
+  "nota": "strofa che porta al ritornello, si ferma prima"
  },
  {
   "id": "BJYMK",
@@ -825,8 +1017,11 @@
    "amore"
   ],
   "youtubeId": "nVPQym8EoOM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 50,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 63,
+  "nota": "pre-ritornello, stop prima del verso col titolo"
  },
  {
   "id": "5BMHF",
@@ -839,8 +1034,11 @@
    "amore"
   ],
   "youtubeId": "G7EVwcT141I",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 44,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 59,
+  "nota": "strofa centrale tra due richiami del titolo"
  },
  {
   "id": "7CASW",
@@ -852,8 +1050,11 @@
    "amore"
   ],
   "youtubeId": "rhOth5H6Wnw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 64,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 79,
+  "nota": "strofa della festa, lontana dal titolo"
  },
  {
   "id": "BGW4N",
@@ -865,8 +1066,11 @@
    "amore"
   ],
   "youtubeId": "-UOWgrcrxtw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 116,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 130,
+  "nota": "fine strofa e richiamo, stop prima del ritornello"
  },
  {
   "id": "2X5SH",
@@ -878,8 +1082,11 @@
    "amore"
   ],
   "youtubeId": "4Ajev-GrEWA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 41,
+  "nota": "strofa iniziale, prima del verso col titolo"
  },
  {
   "id": "5R9TN",
@@ -891,8 +1098,11 @@
    "amore"
   ],
   "youtubeId": "Rpv32GUxvcg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 64,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 79,
+  "nota": "strofa parlata-cantata, lontana dal ritornello"
  },
  {
   "id": "5N9NT",
@@ -904,8 +1114,11 @@
    "dance"
   ],
   "youtubeId": "nD8Gb8VkhME",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 44,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 59,
+  "nota": "strofa dopo l'attacco, senza il titolo"
  },
  {
   "id": "8RYG4",
@@ -917,8 +1130,11 @@
    "cantautori"
   ],
   "youtubeId": "Ydo-yfPze30",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 52,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 67,
+  "nota": "strofa che porta al ritornello, si ferma prima"
  },
  {
   "id": "RWWFU",
@@ -930,8 +1146,11 @@
    "amore"
   ],
   "youtubeId": "vXjy4C3I9Ik",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 85,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 98,
+  "nota": "fine strofa, stop prima del ritornello col titolo"
  },
  {
   "id": "6UMHB",
@@ -943,8 +1162,11 @@
    "cantautori"
   ],
   "youtubeId": "rfaihaFlcSg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 52,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 65,
+  "nota": "elenco della strofa, stop prima del ritornello"
  },
  {
   "id": "49PHV",
@@ -956,8 +1178,11 @@
    "cantautori"
   ],
   "youtubeId": "cVSioCwCTtg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 36,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 51,
+  "nota": "dialogo della strofa, dopo i richiami del titolo"
  },
  {
   "id": "6PRMA",
@@ -969,8 +1194,11 @@
    "amore"
   ],
   "youtubeId": "Se1sh5uA0qA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 66,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 81,
+  "nota": "strofa centrale, prima che arrivi il nome"
  },
  {
   "id": "5CYTS",
@@ -982,8 +1210,11 @@
    "dance"
   ],
   "youtubeId": "YnBs1MuGSAA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 33,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 47,
+  "nota": "strofa tra due ritornelli, senza il titolo"
  },
  {
   "id": "UCMDW",
@@ -995,8 +1226,11 @@
    "cantautori"
   ],
   "youtubeId": "S_GQKAbudcc",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 43,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 56,
+  "nota": "filastrocca cumulativa, stop prima del nuovo anello"
  },
  {
   "id": "S6JC6",
@@ -1008,8 +1242,11 @@
    "amore"
   ],
   "youtubeId": "KllNazB2QKI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 42,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 57,
+  "nota": "strofa sul picco, si ferma prima del titolo"
  },
  {
   "id": "TG9YB",
@@ -1021,8 +1258,11 @@
    "amore"
   ],
   "youtubeId": "AAFzwt9NolU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 43,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 58,
+  "nota": "strofa tra i ritornelli, si ferma prima del titolo"
  },
  {
   "id": "6MDN6",
@@ -1034,8 +1274,11 @@
    "dance"
   ],
   "youtubeId": "Kqbm4I8iOm8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 54,
+  "nota": "pre-ritornello, stop prima del ritornello celebre"
  },
  {
   "id": "PZK8M",
@@ -1047,8 +1290,11 @@
    "amore"
   ],
   "youtubeId": "tBUM4blegAo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 24,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 39,
+  "nota": "strofa, si ferma prima del ritorno del titolo"
  },
  {
   "id": "8URQQ",
@@ -1060,8 +1306,11 @@
    "cantautori"
   ],
   "youtubeId": "DcS8uIyDPM8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 50,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 65,
+  "nota": "chiusura di strofa e ponte, senza il titolo"
  },
  {
   "id": "VQKJA",
@@ -1073,8 +1322,11 @@
    "rock"
   ],
   "youtubeId": "YoBuv7HR-Fw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 131,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 145,
+  "nota": "ritornello finale, stop prima della ripresa iniziale"
  },
  {
   "id": "7WFU6",
@@ -1084,8 +1336,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "ehjdXSjH8u4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 46,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 61,
+  "nota": "seconda strofa, lontana dal titolo"
  },
  {
   "id": "JGPUH",
@@ -1097,8 +1352,11 @@
    "cantautori"
   ],
   "youtubeId": "-3KtATaeA9M",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 42,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 57,
+  "nota": "strofa che porta al ritornello, si ferma prima"
  },
  {
   "id": "7BNJV",
@@ -1110,8 +1368,11 @@
    "cantautori"
   ],
   "youtubeId": "IZpRfYsAtX8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 97,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 110,
+  "nota": "corsa del racconto, stop prima del grido più famoso"
  },
  {
   "id": "RUYVP",
@@ -1121,8 +1382,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "s-rulfPyxuM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 52,
+  "nota": "fine strofa, stop prima della frase del titolo"
  },
  {
   "id": "3PWH8",
@@ -1134,8 +1398,11 @@
    "amore"
   ],
   "youtubeId": "x39KPRT1BH8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 41,
+  "nota": "strofa veloce, titolo breve inevitabile"
  },
  {
   "id": "GDXH9",
@@ -1147,8 +1414,11 @@
    "dance"
   ],
   "youtubeId": "S6vM1RTzpKE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 33,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 47,
+  "nota": "strofa, stop prima del verso più cantato"
  },
  {
   "id": "EBBE3",
@@ -1161,8 +1431,11 @@
    "sanremo"
   ],
   "youtubeId": "laIH5AQqeH0",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 41,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 56,
+  "nota": "ponte senza nome, tempi stimati (video più corto)"
  },
  {
   "id": "HDHAG",
@@ -1174,8 +1447,11 @@
    "cantautori"
   ],
   "youtubeId": "C-G0QmbQNO4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 24,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 39,
+  "nota": "strofa descrittiva, dopo il richiamo iniziale"
  },
  {
   "id": "59CRP",
@@ -1185,8 +1461,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "DSPALyteu2E",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 64,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 79,
+  "nota": "testo non allineato: spezzone a circa un terzo"
  },
  {
   "id": "M4SXR",
@@ -1198,8 +1477,11 @@
    "sanremo"
   ],
   "youtubeId": "odqCkzNRvH8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 52,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 67,
+  "nota": "pre-ritornello, si ferma prima del titolo"
  },
  {
   "id": "7GVCH",
@@ -1211,8 +1493,11 @@
    "amore"
   ],
   "youtubeId": "vb4X_0Td3OA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 60,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 75,
+  "nota": "strofa che porta al ritornello, stop prima"
  },
  {
   "id": "2ZA4F",
@@ -1222,8 +1507,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "8Zs7VWqNGHg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 41,
+  "nota": "strofa dopo il primo grido, senza il nome"
  },
  {
   "id": "5A6FW",
@@ -1235,8 +1523,11 @@
    "cantautori"
   ],
   "youtubeId": "tg422H1gKYg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 48,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 63,
+  "nota": "strofa della lettera, lontana dal titolo"
  },
  {
   "id": "NF7K7",
@@ -1248,8 +1539,11 @@
    "rock"
   ],
   "youtubeId": "Er2tKUSv1CY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 70,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 84,
+  "nota": "assolo e ripresa, stop prima del verso famoso"
  },
  {
   "id": "24QHS",
@@ -1261,8 +1555,11 @@
    "rock"
   ],
   "youtubeId": "Roz0iiKovgs",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 25,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 40,
+  "nota": "strofa iniziale, prima del ritornello"
  },
  {
   "id": "KNEFR",
@@ -1274,8 +1571,11 @@
    "cantautori"
   ],
   "youtubeId": "LshNsazbd6A",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 52,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 67,
+  "nota": "strofa dopo il ritornello, senza il titolo"
  },
  {
   "id": "2V7VW",
@@ -1287,8 +1587,11 @@
    "estate"
   ],
   "youtubeId": "kZSmbObUzZA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 29,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 42,
+  "nota": "fine strofa, stop prima del ritornello celeberrimo"
  },
  {
   "id": "Q73JD",
@@ -1298,8 +1601,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "ecgqUQbrT_g",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 18,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 33,
+  "nota": "strofa tra due richiami del titolo"
  },
  {
   "id": "D7WDC",
@@ -1309,8 +1615,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "5Nzg8Rl4HHE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 30,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 44,
+  "nota": "elenco della strofa, stop prima del ritornello"
  },
  {
   "id": "5TJNM",
@@ -1322,8 +1631,11 @@
    "cantautori"
   ],
   "youtubeId": "5pFEKVhmjnY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 37,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 52,
+  "nota": "seconda strofa, evita l'attacco e il titolo"
  },
  {
   "id": "UAGYA",
@@ -1335,8 +1647,11 @@
    "cantautori"
   ],
   "youtubeId": "KNyL3jBj1yA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 89,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 104,
+  "nota": "strofa che porta al nome, si ferma prima"
  },
  {
   "id": "P5DWA",
@@ -1348,8 +1663,11 @@
    "sanremo"
   ],
   "youtubeId": "TiCMc4CW0dc",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 46,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 61,
+  "nota": "strofa centrale, lontana dal ritornello"
  },
  {
   "id": "H2GA2",
@@ -1362,8 +1680,11 @@
    "amore"
   ],
   "youtubeId": "8gwRQEPCBdY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 56,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 71,
+  "nota": "ponte dopo i ritornelli, tempi stimati (+7 s)"
  },
  {
   "id": "XEQQY",
@@ -1373,8 +1694,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "xo75gy9E3nE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 39,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 54,
+  "nota": "strofa veloce, si ferma prima del ritornello"
  },
  {
   "id": "YUD48",
@@ -1384,8 +1708,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "XzlJ50ENRYU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 12,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 26,
+  "nota": "strofa tra due richiami del titolo"
  },
  {
   "id": "DJX55",
@@ -1397,8 +1724,11 @@
    "estate"
   ],
   "youtubeId": "SZnFbeTZNpk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 20,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 34,
+  "nota": "strofa di navigazione, stop prima del ritornello"
  },
  {
   "id": "AS56G",
@@ -1410,8 +1740,11 @@
    "amore"
   ],
   "youtubeId": "cehNktJV9cE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 70,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 84,
+  "nota": "pre-ritornello, stop prima della frase del titolo"
  },
  {
   "id": "NB3DU",
@@ -1423,8 +1756,11 @@
    "cantautori"
   ],
   "youtubeId": "0XW9XN_vDaA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 48,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 62,
+  "nota": "fine dell'elenco, stop prima del ritornello celebre"
  },
  {
   "id": "WTWSN",
@@ -1436,8 +1772,11 @@
    "cantautori"
   ],
   "youtubeId": "ngqFGOoBgj4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 30,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 45,
+  "nota": "strofa dei ricordi, senza il ritornello"
  },
  {
   "id": "NPNCF",
@@ -1449,8 +1788,11 @@
    "cantautori"
   ],
   "youtubeId": "HebI4nw8iU4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 103,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 118,
+  "nota": "strofa finale prima del ritornello, tempi +5 s"
  },
  {
   "id": "ZWP3J",
@@ -1463,8 +1805,11 @@
    "amore"
   ],
   "youtubeId": "Nn1IeHL5DHY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 34,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 48,
+  "nota": "strofa veloce, stop prima del ritornello da cantare"
  },
  {
   "id": "988AU",
@@ -1474,8 +1819,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "en2CSm20cjQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 116,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 129,
+  "nota": "pre-ritornello, stop prima della frase del titolo"
  },
  {
   "id": "C3RNN",
@@ -1485,8 +1833,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "1shjAdYxaA0",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 73,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 88,
+  "nota": "pre-ritornello, si ferma prima del titolo"
  },
  {
   "id": "ZGR23",
@@ -1498,8 +1849,11 @@
    "sanremo"
   ],
   "youtubeId": "7F-Wap3q4gc",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 21,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 33,
+  "nota": "strofa breve tra i richiami del nome"
  },
  {
   "id": "TKAMR",
@@ -1511,8 +1865,11 @@
    "rock"
   ],
   "youtubeId": "LK_Lqx8G208",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 91,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 104,
+  "nota": "chitarra e strofa, stop prima del ritornello"
  },
  {
   "id": "48A8Z",
@@ -1524,8 +1881,11 @@
    "cantautori"
   ],
   "youtubeId": "lUP_fex2RaA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 13,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 27,
+  "nota": "strofa d'attacco, stop prima del verso in inglese"
  },
  {
   "id": "Q7S7X",
@@ -1537,8 +1897,11 @@
    "dance"
   ],
   "youtubeId": "MZmsR3xeK2E",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 80,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 95,
+  "nota": "strofa centrale, evita il ritornello col titolo"
  },
  {
   "id": "TU68H",
@@ -1550,8 +1913,11 @@
    "sanremo"
   ],
   "youtubeId": "xUj-lfx6vbo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 24,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 39,
+  "nota": "elenco della strofa, titolo ovunque; tempi stimati"
  },
  {
   "id": "4NYJJ",
@@ -1561,8 +1927,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "X3nqLQoewB0",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 21,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 35,
+  "nota": "fine strofa, stop prima del ritornello col nome"
  },
  {
   "id": "5QU9Y",
@@ -1574,8 +1943,11 @@
    "rock"
   ],
   "youtubeId": "oXh2eveEhFI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 61,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 75,
+  "nota": "pre-ritornello, stop prima della frase del titolo"
  },
  {
   "id": "AHGFK",
@@ -1588,8 +1960,11 @@
    "sanremo"
   ],
   "youtubeId": "IkBTGj0tG00",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 53,
+  "nota": "strofa dopo l'attacco, senza il titolo"
  },
  {
   "id": "J9GJ6",
@@ -1601,8 +1976,11 @@
    "rock"
   ],
   "youtubeId": "z8JMXaQxI6U",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 186,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 201,
+  "nota": "chiusura senza il titolo, ripetuto in ogni strofa"
  },
  {
   "id": "NWYEH",
@@ -1614,8 +1992,11 @@
    "cantautori"
   ],
   "youtubeId": "M_20M1kzVSQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 53,
+  "nota": "strofa della gita, tempi stimati (+17 s)"
  },
  {
   "id": "8DSW4",
@@ -1625,8 +2006,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "ACgdDjWnGI8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 35,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 50,
+  "nota": "strofa dopo l'attacco col titolo"
  },
  {
   "id": "8TSQU",
@@ -1638,8 +2022,11 @@
    "sanremo"
   ],
   "youtubeId": "TYtdYslLY9I",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 17,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 32,
+  "nota": "prima strofa, dopo l'attacco col titolo"
  },
  {
   "id": "KUCFP",
@@ -1652,8 +2039,11 @@
    "sanremo"
   ],
   "youtubeId": "ERqE31Kb83U",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 51,
+  "nota": "fine strofa, stop prima del ritornello celebre"
  },
  {
   "id": "RJQ34",
@@ -1666,8 +2056,11 @@
    "amore"
   ],
   "youtubeId": "JiW3_PwkhAM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 14,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 29,
+  "nota": "strofa tra due richiami del titolo"
  },
  {
   "id": "EQEYX",
@@ -1679,8 +2072,11 @@
    "sanremo"
   ],
   "youtubeId": "AJMFc6TnT6A",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 23,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 38,
+  "nota": "strofa d'apertura, lontana dal titolo"
  },
  {
   "id": "5A7K3",
@@ -1693,8 +2089,11 @@
    "dance"
   ],
   "youtubeId": "sTsVJ1PsnMs",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 44,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 59,
+  "nota": "strofa tra i ritornelli, senza il titolo"
  },
  {
   "id": "KS5T6",
@@ -1706,8 +2105,11 @@
    "cantautori"
   ],
   "youtubeId": "MVcaHiCnR-w",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 80,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 94,
+  "nota": "fine strofa, stop prima del ritornello celebre"
  },
  {
   "id": "ACTPG",
@@ -1719,8 +2121,11 @@
    "cantautori"
   ],
   "youtubeId": "kVxs-ngkCUU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 43,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 57,
+  "nota": "pre-ritornello, stop prima della frase del titolo"
  },
  {
   "id": "5P3TQ",
@@ -1730,8 +2135,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "e2Ifxnb-d1A",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 20,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 35,
+  "nota": "strofa iniziale, si ferma prima del ritornello"
  },
  {
   "id": "BUT9Q",
@@ -1744,8 +2152,11 @@
    "italo"
   ],
   "youtubeId": "Dtrgwqei7ww",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 53,
+  "nota": "strofa in inglese, si ferma prima del titolo"
  },
  {
   "id": "EHD5Z",
@@ -1759,8 +2170,11 @@
    "estate"
   ],
   "youtubeId": "1BYCeQeuTxE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 63,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 78,
+  "nota": "ritornello senza le parole del titolo"
  },
  {
   "id": "2MJ9U",
@@ -1772,8 +2186,11 @@
    "cantautori"
   ],
   "youtubeId": "xNqYuHLhOHg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 131,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 144,
+  "nota": "fine strofa, stop prima del ritornello col titolo"
  },
  {
   "id": "SNXNY",
@@ -1786,8 +2203,11 @@
    "amore"
   ],
   "youtubeId": "9PZGRJrLerI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 57,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 71,
+  "nota": "pre-ritornello, stop prima della frase del titolo"
  },
  {
   "id": "YKQWC",
@@ -1799,8 +2219,11 @@
    "sanremo"
   ],
   "youtubeId": "K-eB0544pNI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 52,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 67,
+  "nota": "seconda strofa, si ferma prima del ritornello"
  },
  {
   "id": "PPB4H",
@@ -1813,8 +2236,11 @@
    "italo"
   ],
   "youtubeId": "1_TQjEn6cpQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 42,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 57,
+  "nota": "strofa iniziale, tempi stimati (+15 s)"
  },
  {
   "id": "TJ3BU",
@@ -1826,8 +2252,11 @@
    "rock"
   ],
   "youtubeId": "3UAyNUnpPnI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 60,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 75,
+  "nota": "seconda strofa, prima del ritornello"
  },
  {
   "id": "8R9MU",
@@ -1839,8 +2268,11 @@
    "sanremo"
   ],
   "youtubeId": "wlBI03w0Sxk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 45,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 58,
+  "nota": "fine strofa, stop prima del ritornello celebre"
  },
  {
   "id": "6AGWA",
@@ -1852,8 +2284,11 @@
    "rock"
   ],
   "youtubeId": "NzF1Vf5Ro9E",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 51,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 66,
+  "nota": "strofa tra due richiami del titolo"
  },
  {
   "id": "3MUPY",
@@ -1866,8 +2301,11 @@
    "amore"
   ],
   "youtubeId": "GA8l0-N6Ds4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 10,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 25,
+  "nota": "strofa, tempi molto incerti (video più corto)"
  },
  {
   "id": "3SUMF",
@@ -1880,8 +2318,11 @@
    "dance"
   ],
   "youtubeId": "ojs5omx9wqU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 31,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 46,
+  "nota": "seconda strofa, si ferma prima del ritornello"
  },
  {
   "id": "J7V8A",
@@ -1891,8 +2332,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "c780J3LlulI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 55,
+  "nota": "strofa tra due richiami del titolo"
  },
  {
   "id": "8P4XA",
@@ -1902,8 +2346,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "gKo9naVHg2Q",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 30,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 44,
+  "nota": "strofa motivazionale, stop prima del titolo"
  },
  {
   "id": "FJ4ZB",
@@ -1913,8 +2360,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "zZGnWfB7yv8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 10,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 25,
+  "nota": "strofa iniziale, tempi stimati (video più corto)"
  },
  {
   "id": "AQW7B",
@@ -1926,8 +2376,11 @@
    "cartoni"
   ],
   "youtubeId": "dcl0ZLosOew",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 40,
+  "nota": "fine strofa, stop prima del ritornello col titolo"
  },
  {
   "id": "75SG7",
@@ -1939,8 +2392,11 @@
    "cartoni"
   ],
   "youtubeId": "PA7vKnKWkn0",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 70,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 82,
+  "nota": "seconda strofa narrativa, si ferma prima del ritornello"
  },
  {
   "id": "ZZ4V6",
@@ -1953,8 +2409,11 @@
    "amore"
   ],
   "youtubeId": "JqtSuL3H2xs",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 43,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 58,
+  "nota": "strofa iniziale, tempi stimati (+20 s)"
  },
  {
   "id": "YHHX4",
@@ -1967,8 +2426,11 @@
    "amore"
   ],
   "youtubeId": "Wx3R0vUDG68",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 83,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 97,
+  "nota": "fine strofa, stop prima del verso col titolo"
  },
  {
   "id": "UKC42",
@@ -1980,8 +2442,11 @@
    "rock"
   ],
   "youtubeId": "xoco58gF8h0",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 45,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 60,
+  "nota": "strofa dopo i ritornelli, senza il titolo"
  },
  {
   "id": "349T6",
@@ -1993,8 +2458,11 @@
    "amore"
   ],
   "youtubeId": "9ai8qDgdkdY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 12,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 27,
+  "nota": "strofa d'apertura, si ferma prima del titolo"
  },
  {
   "id": "483P7",
@@ -2007,8 +2475,11 @@
    "italo"
   ],
   "youtubeId": "aoKWE97_W0g",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 75,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 90,
+  "nota": "strofa in inglese, si ferma prima del ritornello"
  },
  {
   "id": "TEVBX",
@@ -2020,8 +2491,11 @@
    "rock"
   ],
   "youtubeId": "bP7yDn8Rw8U",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 50,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 64,
+  "nota": "pre-ritornello, stop prima della frase del titolo"
  },
  {
   "id": "ZZXS9",
@@ -2033,8 +2507,11 @@
    "sanremo"
   ],
   "youtubeId": "piBuZKMgkDA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 91,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 105,
+  "nota": "ritornello, stop prima della sua frase più nota"
  },
  {
   "id": "2534S",
@@ -2046,8 +2523,11 @@
    "sanremo"
   ],
   "youtubeId": "qd26426Rfsg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 117,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 132,
+  "nota": "testo mancante: spezzone attorno al picco di ascolto"
  },
  {
   "id": "ZRG2Y",
@@ -2060,8 +2540,11 @@
    "amore"
   ],
   "youtubeId": "nz1JK_k_YFo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 64,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 79,
+  "nota": "strofa dei ricordi, prima del nome"
  },
  {
   "id": "BTS5U",
@@ -2073,8 +2556,11 @@
    "estate"
   ],
   "youtubeId": "XOK0eC6U-gg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 54,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 69,
+  "nota": "seconda strofa, si ferma prima del titolo"
  },
  {
   "id": "863H9",
@@ -2088,8 +2574,11 @@
    "estate"
   ],
   "youtubeId": "Pe73xU9A08E",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 45,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 60,
+  "nota": "strofa e pre-ritornello, senza il grido iniziale"
  },
  {
   "id": "N7RH5",
@@ -2102,8 +2591,11 @@
    "amore"
   ],
   "youtubeId": "Iw0cD44AhsA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 28,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 42,
+  "nota": "fine strofa, stop prima del ritornello celebre"
  },
  {
   "id": "G5EC8",
@@ -2115,8 +2607,11 @@
    "sanremo"
   ],
   "youtubeId": "5fKqzNHh0g4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 139,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 154,
+  "nota": "ritornello senza titolo, tempi incerti (+63 s)"
  },
  {
   "id": "ZK644",
@@ -2129,8 +2624,11 @@
    "dance"
   ],
   "youtubeId": "tHwUJQYZK-U",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 130,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 145,
+  "nota": "strofa rap, tempi molto incerti (+102 s)"
  },
  {
   "id": "538AK",
@@ -2142,8 +2640,11 @@
    "amore"
   ],
   "youtubeId": "wJNepnExmfg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 52,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 67,
+  "nota": "prima strofa dopo il lungo intro"
  },
  {
   "id": "Z4Q92",
@@ -2153,8 +2654,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "VBoFrzFIAEg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 48,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 62,
+  "nota": "fine strofa, stop prima della domanda del titolo"
  },
  {
   "id": "BH749",
@@ -2167,8 +2671,11 @@
    "amore"
   ],
   "youtubeId": "L6aFHD4xnQg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 75,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 88,
+  "nota": "fine strofa, stop prima del ritornello celebre"
  },
  {
   "id": "B62E9",
@@ -2181,8 +2688,11 @@
    "amore"
   ],
   "youtubeId": "lqdbHvfb8TE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 28,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 43,
+  "nota": "strofa tra due richiami del titolo"
  },
  {
   "id": "5XPF9",
@@ -2194,8 +2704,11 @@
    "sanremo"
   ],
   "youtubeId": "lI1kdwCjhzI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 62,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 76,
+  "nota": "fine strofa, stop prima dell'invocazione famosa"
  },
  {
   "id": "3T6M5",
@@ -2208,8 +2721,11 @@
    "rock"
   ],
   "youtubeId": "N2ANAqO1TLs",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 68,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 82,
+  "nota": "fine strofa, stop prima del ritornello celeberrimo"
  },
  {
   "id": "GMSVM",
@@ -2219,8 +2735,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "kFfhBX7ET-4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 90,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 105,
+  "nota": "strofa della favola, tempi incerti (+36 s)"
  },
  {
   "id": "YDUZM",
@@ -2232,8 +2751,11 @@
    "amore"
   ],
   "youtubeId": "BLFljkP8obQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 57,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 72,
+  "nota": "seconda parte di strofa, senza il titolo"
  },
  {
   "id": "MR2NY",
@@ -2245,8 +2767,11 @@
    "rock"
   ],
   "youtubeId": "NLZo5GtTmyM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 34,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 48,
+  "nota": "strofa, stop prima del ritornello col titolo"
  },
  {
   "id": "EJ4BP",
@@ -2259,8 +2784,11 @@
    "amore"
   ],
   "youtubeId": "159R8w4OniU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 71,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 86,
+  "nota": "strofa iniziale, tempi stimati (+45 s)"
  },
  {
   "id": "DZJUS",
@@ -2272,8 +2800,11 @@
    "rock"
   ],
   "youtubeId": "Uz_ATwymyis",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 41,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 56,
+  "nota": "strofa del racconto, lontana dal titolo"
  },
  {
   "id": "FU66Y",
@@ -2285,8 +2816,11 @@
    "sanremo"
   ],
   "youtubeId": "zzkFt51u8fw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 41,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 55,
+  "nota": "strofa, stop prima del verso col titolo"
  },
  {
   "id": "NBANH",
@@ -2299,8 +2833,11 @@
    "amore"
   ],
   "youtubeId": "4E4quX7EIWg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 30,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 45,
+  "nota": "dialogo della strofa, tempi stimati (+12 s)"
  },
  {
   "id": "BCWHY",
@@ -2313,8 +2850,11 @@
    "amore"
   ],
   "youtubeId": "fM1jdrP0Y5g",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 85,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 100,
+  "nota": "fine strofa, si ferma prima del ritornello"
  },
  {
   "id": "4P7FA",
@@ -2326,8 +2866,11 @@
    "cantautori"
   ],
   "youtubeId": "LXGcsstqKHw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 61,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 76,
+  "nota": "seconda strofa, dopo il richiamo del titolo"
  },
  {
   "id": "SD8AX",
@@ -2340,8 +2883,11 @@
    "amore"
   ],
   "youtubeId": "7y6wGkeCnRc",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 44,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 56,
+  "nota": "strofa tra due ritornelli col titolo"
  },
  {
   "id": "9KUVY",
@@ -2353,8 +2899,11 @@
    "rock"
   ],
   "youtubeId": "FVvkZJuiM1s",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 30,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 45,
+  "nota": "strofa centrale, lontana dal titolo"
  },
  {
   "id": "FKFP2",
@@ -2366,8 +2915,11 @@
    "sanremo"
   ],
   "youtubeId": "0CnS_qTpf_k",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 41,
+  "nota": "strofa iniziale, si ferma prima del ritornello"
  },
  {
   "id": "975VU",
@@ -2379,8 +2931,11 @@
    "rock"
   ],
   "youtubeId": "rl1PU-skys8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 33,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 47,
+  "nota": "racconto della strofa, stop prima del ritornello"
  },
  {
   "id": "TUVP4",
@@ -2392,8 +2947,11 @@
    "rap"
   ],
   "youtubeId": "knnLLx1PkWY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 66,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 80,
+  "nota": "pre-ritornello, stop prima della frase del titolo"
  },
  {
   "id": "6JWK9",
@@ -2405,8 +2963,11 @@
    "estate"
   ],
   "youtubeId": "9MIydifzj8w",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 66,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 81,
+  "nota": "seconda strofa di viaggio, prima del ritornello"
  },
  {
   "id": "FHC8D",
@@ -2418,8 +2979,11 @@
    "sanremo"
   ],
   "youtubeId": "3TrB4XtWjwg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 63,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 77,
+  "nota": "fine strofa, stop prima del ritornello col titolo"
  },
  {
   "id": "UGH3Z",
@@ -2429,8 +2993,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "M7-hJZVlTh8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 41,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 56,
+  "nota": "strofa parlata, si ferma prima del ritornello"
  },
  {
   "id": "UY7VX",
@@ -2442,8 +3009,11 @@
    "estate"
   ],
   "youtubeId": "vt38bHyfmK0",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 53,
+  "nota": "strofa sul picco, prima del ritornello"
  },
  {
   "id": "5X2AQ",
@@ -2455,8 +3025,11 @@
    "amore"
   ],
   "youtubeId": "ThGCZN1HPbE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 77,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 91,
+  "nota": "pre-ritornello, stop prima della domanda del titolo"
  },
  {
   "id": "6VBGT",
@@ -2468,8 +3041,11 @@
    "amore"
   ],
   "youtubeId": "lGyWfgOiLOU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 45,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 60,
+  "nota": "strofa dell'appuntamento, prima del ritornello"
  },
  {
   "id": "3QDPZ",
@@ -2482,8 +3058,11 @@
    "amore"
   ],
   "youtubeId": "FpOEN93LX-E",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 41,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 56,
+  "nota": "strofa centrale, lontana dal ritornello"
  },
  {
   "id": "KJWJW",
@@ -2495,8 +3074,11 @@
    "amore"
   ],
   "youtubeId": "XZa4wanmUKU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 41,
+  "nota": "strofa iniziale, si ferma prima del ritornello"
  },
  {
   "id": "VF3A7",
@@ -2506,8 +3088,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "RmIOjqKbo9I",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 37,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 52,
+  "nota": "prima strofa, lontana dal titolo"
  },
  {
   "id": "HMTQQ",
@@ -2520,8 +3105,11 @@
    "rock"
   ],
   "youtubeId": "vSSCP3ShDZI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 30,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 45,
+  "nota": "pre-ritornello, si ferma prima del titolo"
  },
  {
   "id": "YVCQS",
@@ -2531,8 +3119,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "05bZLLcDCQI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 23,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 38,
+  "nota": "coda del ritornello, senza le parole del titolo"
  },
  {
   "id": "NN86F",
@@ -2545,8 +3136,11 @@
    "amore"
   ],
   "youtubeId": "s5LAMxM4OV0",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 60,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 74,
+  "nota": "seconda strofa, stop prima del ritornello"
  },
  {
   "id": "ZYB7F",
@@ -2559,8 +3153,11 @@
    "amore"
   ],
   "youtubeId": "aSNZuhkMf4I",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 41,
+  "nota": "strofa tra i ritornelli, senza il titolo"
  },
  {
   "id": "KACBE",
@@ -2572,8 +3169,11 @@
    "rap"
   ],
   "youtubeId": "PC9tgxm9BMM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 55,
+  "nota": "strofa veloce dopo il ritornello, senza titolo"
  },
  {
   "id": "WVH6Z",
@@ -2586,8 +3186,11 @@
    "amore"
   ],
   "youtubeId": "4MgKG87M0sc",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 55,
+  "nota": "strofa rap della serenata, tempi stimati (-21 s)"
  },
  {
   "id": "H3DFN",
@@ -2599,8 +3202,11 @@
    "cartoni"
   ],
   "youtubeId": "MFyMDeUGEoM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 53,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 68,
+  "nota": "strofa centrale, tempi stimati (+5 s)"
  },
  {
   "id": "DX333",
@@ -2612,8 +3218,11 @@
    "amore"
   ],
   "youtubeId": "EoXWcRXTWxE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 70,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 85,
+  "nota": "seconda strofa, prima del ritornello"
  },
  {
   "id": "F5JMS",
@@ -2623,8 +3232,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "4l3ZAmP-vtw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 21,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 35,
+  "nota": "strofa d'attacco, stop prima del ritornello celebre"
  },
  {
   "id": "VTVJZ",
@@ -2636,8 +3248,11 @@
    "dance"
   ],
   "youtubeId": "hWtW0yTNps4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 59,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 73,
+  "nota": "pre-ritornello, stop prima della frase del titolo"
  },
  {
   "id": "8VZ2V",
@@ -2649,8 +3264,11 @@
    "rock"
   ],
   "youtubeId": "sURek0ZaupE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 89,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 102,
+  "nota": "fine strofa, stop prima del verso più citato"
  },
  {
   "id": "VCUWN",
@@ -2662,8 +3280,11 @@
    "rap"
   ],
   "youtubeId": "3ZY3bm93Wk4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 48,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 63,
+  "nota": "strofa rap tra i ritornelli, senza il titolo"
  },
  {
   "id": "Z84J8",
@@ -2676,8 +3297,11 @@
    "amore"
   ],
   "youtubeId": "vDaT9RvgHpY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 55,
+  "nota": "strofa centrale, lontana dal titolo"
  },
  {
   "id": "VQPUJ",
@@ -2690,8 +3314,11 @@
    "amore"
   ],
   "youtubeId": "nVUHHW1tJYA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 36,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 51,
+  "nota": "strofa centrale, tempi stimati (-9 s)"
  },
  {
   "id": "UQDYR",
@@ -2703,8 +3330,11 @@
    "amore"
   ],
   "youtubeId": "Kop3cUVd2qQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 27,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 42,
+  "nota": "prima strofa, prima del ritornello"
  },
  {
   "id": "YURYD",
@@ -2714,8 +3344,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "xAkjRHoqtTg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 79,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 93,
+  "nota": "pre-ritornello, stop prima del ritornello col titolo"
  },
  {
   "id": "FXSPA",
@@ -2725,8 +3358,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "VU01YTSs2h8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 120,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 133,
+  "nota": "strofa finale, stop prima della ripresa iniziale"
  },
  {
   "id": "5ZU8X",
@@ -2738,8 +3374,11 @@
    "sanremo"
   ],
   "youtubeId": "Xu9bGdudN-o",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 42,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 56,
+  "nota": "elenco satirico, stop prima del ritornello"
  },
  {
   "id": "TD6C8",
@@ -2751,8 +3390,11 @@
    "rap"
   ],
   "youtubeId": "WOhYgqGjwIs",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 54,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 69,
+  "nota": "strofa soul, si ferma prima del ritornello"
  },
  {
   "id": "ZTQYK",
@@ -2764,8 +3406,11 @@
    "rap"
   ],
   "youtubeId": "DGcQ99stvTw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 83,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 98,
+  "nota": "strofa rap dei ricordi, evita il ritornello"
  },
  {
   "id": "MRCXB",
@@ -2777,8 +3422,11 @@
    "rock"
   ],
   "youtubeId": "B_0aXJZd77Y",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 54,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 69,
+  "nota": "strofa senza il nome, prima del ritornello"
  },
  {
   "id": "TJTSE",
@@ -2790,8 +3438,11 @@
    "rock"
   ],
   "youtubeId": "MR-7uQqElzk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 32,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 47,
+  "nota": "strofa iniziale, lontana dal titolo"
  },
  {
   "id": "AC2KR",
@@ -2803,8 +3454,11 @@
    "amore"
   ],
   "youtubeId": "eTOKcxIujgE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 88,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 101,
+  "nota": "pre-ritornello, stop prima della frase del titolo"
  },
  {
   "id": "AJF9N",
@@ -2817,8 +3471,11 @@
    "cantautori"
   ],
   "youtubeId": "EFG4heP2qbI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 53,
+  "nota": "strofa e pre-ritornello, senza il titolo"
  },
  {
   "id": "HWR2S",
@@ -2831,8 +3488,11 @@
    "amore"
   ],
   "youtubeId": "cLJp-YJeuzc",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 64,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 78,
+  "nota": "fine strofa, stop prima del verso più famoso"
  },
  {
   "id": "AGTY8",
@@ -2845,8 +3505,11 @@
    "amore"
   ],
   "youtubeId": "zs5G5qPudzo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 19,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 34,
+  "nota": "strofa tra due richiami del nome"
  },
  {
   "id": "T2E8U",
@@ -2858,8 +3521,11 @@
    "amore"
   ],
   "youtubeId": "O2RccC7UCnY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 25,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 39,
+  "nota": "strofa d'attacco, stop prima del ritornello"
  },
  {
   "id": "H3YSN",
@@ -2872,8 +3538,11 @@
    "cantautori"
   ],
   "youtubeId": "TLYyp-poQOI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 48,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 63,
+  "nota": "pre-ritornello, si ferma prima del titolo"
  },
  {
   "id": "RZJUN",
@@ -2885,8 +3554,11 @@
    "cantautori"
   ],
   "youtubeId": "JJd05xURxTQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 37,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 52,
+  "nota": "seconda parte di strofa, prima del ritornello"
  },
  {
   "id": "6XSCJ",
@@ -2900,8 +3572,11 @@
    "estate"
   ],
   "youtubeId": "YL6uLbC83Nc",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 35,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 50,
+  "nota": "strofa in inglese, lontana dal ritornello"
  },
  {
   "id": "JDM8H",
@@ -2913,8 +3588,11 @@
    "estate"
   ],
   "youtubeId": "JDR6pEGI3uo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 60,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 75,
+  "nota": "strofa della notte al mare, tempi stimati (+33 s)"
  },
  {
   "id": "UGA6Y",
@@ -2926,8 +3604,11 @@
    "cantautori"
   ],
   "youtubeId": "LaK71JhaTGU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 46,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 59,
+  "nota": "elenco del ritornello, stop prima del verso chiave"
  },
  {
   "id": "JXACJ",
@@ -2939,8 +3620,11 @@
    "amore"
   ],
   "youtubeId": "2sAWDP2oKz8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 28,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 43,
+  "nota": "strofa tra due richiami del nome"
  },
  {
   "id": "XB9NX",
@@ -2952,8 +3636,11 @@
    "amore"
   ],
   "youtubeId": "WXQFTnhvhdY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 72,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 86,
+  "nota": "duetto, stop prima del ritornello col titolo"
  },
  {
   "id": "4AXF5",
@@ -2966,8 +3653,11 @@
    "italo"
   ],
   "youtubeId": "kyzIQKuSqBs",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 19,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 33,
+  "nota": "strofa parlata, stop prima del ritornello celebre"
  },
  {
   "id": "TWW4D",
@@ -2979,8 +3669,11 @@
    "estate"
   ],
   "youtubeId": "n2FFJ_ltaiU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 23,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 36,
+  "nota": "strofa d'apertura, stop prima del ritornello"
  },
  {
   "id": "RM2AX",
@@ -2992,8 +3685,11 @@
    "rock"
   ],
   "youtubeId": "-mpuBskq8Ds",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 65,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 80,
+  "nota": "seconda strofa, lontana dal ritornello"
  },
  {
   "id": "FJ82U",
@@ -3005,8 +3701,11 @@
    "amore"
   ],
   "youtubeId": "y0U01durltY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 60,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 75,
+  "nota": "strofa centrale, prima del ritornello"
  },
  {
   "id": "4T42J",
@@ -3019,8 +3718,11 @@
    "italo"
   ],
   "youtubeId": "w15oWDh02K4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 56,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 71,
+  "nota": "prima strofa cantata, evita il riff iniziale"
  },
  {
   "id": "CKNVM",
@@ -3033,8 +3735,11 @@
    "rock"
   ],
   "youtubeId": "Z82IulrBRzA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 53,
+  "nota": "strofa dopo il primo richiamo del titolo"
  },
  {
   "id": "8UA7C",
@@ -3047,8 +3752,11 @@
    "dance"
   ],
   "youtubeId": "Wzr0Tb81XtE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 52,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 66,
+  "nota": "pre-ritornello, stop prima del ritornello col titolo"
  },
  {
   "id": "9VEF5",
@@ -3060,8 +3768,11 @@
    "amore"
   ],
   "youtubeId": "gl17x1L_8Kc",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 29,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 44,
+  "nota": "strofa tra due ritornelli col titolo"
  },
  {
   "id": "J92ZW",
@@ -3073,8 +3784,11 @@
    "sanremo"
   ],
   "youtubeId": "tPwqOWK6EFw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 59,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 74,
+  "nota": "strofa che porta al ritornello, si ferma prima"
  },
  {
   "id": "RTBYN",
@@ -3084,8 +3798,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "EnGjr_czU1E",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 44,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 59,
+  "nota": "strofa tra i ritornelli, senza il titolo"
  },
  {
   "id": "36YUY",
@@ -3095,8 +3812,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "yMnDNgtQLKw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 72,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 87,
+  "nota": "seconda strofa, si ferma prima del ritornello"
  },
  {
   "id": "ZCN98",
@@ -3108,8 +3828,11 @@
    "amore"
   ],
   "youtubeId": "b57OZKhGg90",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 37,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 52,
+  "nota": "strofa centrale, senza il titolo"
  },
  {
   "id": "BMSGJ",
@@ -3121,8 +3844,11 @@
    "estate"
   ],
   "youtubeId": "Gvh0jzJm2Go",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 35,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 50,
+  "nota": "strofa, lontana dal ritornello col titolo"
  },
  {
   "id": "WKUWE",
@@ -3135,8 +3861,11 @@
    "cantautori"
   ],
   "youtubeId": "SH_xyi_EdMc",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 46,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 61,
+  "nota": "strofa dopo il ritornello, senza il titolo"
  },
  {
   "id": "828AX",
@@ -3148,8 +3877,11 @@
    "rap"
   ],
   "youtubeId": "V7WSrlSIF8k",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 46,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 61,
+  "nota": "strofa rap, si ferma prima del ritornello"
  },
  {
   "id": "HJW8C",
@@ -3161,8 +3893,11 @@
    "rap"
   ],
   "youtubeId": "cxrdlAbinyk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 47,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 62,
+  "nota": "strofa narrativa, senza il nome"
  },
  {
   "id": "4JQ8B",
@@ -3174,8 +3909,11 @@
    "sanremo"
   ],
   "youtubeId": "X2YC8lz4urA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 46,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 61,
+  "nota": "strofa tra due richiami del titolo"
  },
  {
   "id": "3G468",
@@ -3187,8 +3925,11 @@
    "amore"
   ],
   "youtubeId": "Ga9sIlmVh50",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 49,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 63,
+  "nota": "strofa, stop prima del ritornello col titolo"
  },
  {
   "id": "8F46Y",
@@ -3200,8 +3941,11 @@
    "amore"
   ],
   "youtubeId": "lIZo65qUNTU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 34,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 49,
+  "nota": "strofa iniziale, lontana dal titolo"
  },
  {
   "id": "E83MK",
@@ -3213,8 +3957,11 @@
    "rock"
   ],
   "youtubeId": "gvhycbsyX8k",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 9,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 24,
+  "nota": "strofa d'apertura, si ferma prima del titolo"
  },
  {
   "id": "K8UGJ",
@@ -3226,8 +3973,11 @@
    "rap"
   ],
   "youtubeId": "jx8GhXm-HcA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 52,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 67,
+  "nota": "strofa rap a scioglilingua, senza il ritornello"
  },
  {
   "id": "SATMD",
@@ -3239,8 +3989,11 @@
    "rock"
   ],
   "youtubeId": "StRtFh01XUo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 51,
+  "nota": "ritornello a domanda, stop prima della risposta"
  },
  {
   "id": "WTFS9",
@@ -3252,8 +4005,11 @@
    "amore"
   ],
   "youtubeId": "68WxxmFXzG0",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 31,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 46,
+  "nota": "pre-ritornello, si ferma prima del titolo"
  },
  {
   "id": "XYXE5",
@@ -3265,8 +4021,11 @@
    "amore"
   ],
   "youtubeId": "pN5ypa6nuog",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 25,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 39,
+  "nota": "fine strofa, stop prima del ritornello col titolo"
  },
  {
   "id": "2HBST",
@@ -3279,8 +4038,11 @@
    "rock"
   ],
   "youtubeId": "0CUVNTf1Lrk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 72,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 87,
+  "nota": "seconda strofa, lontana dal titolo"
  },
  {
   "id": "28JUU",
@@ -3293,8 +4055,11 @@
    "rock"
   ],
   "youtubeId": "QJGjZdjXaq8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 41,
+  "nota": "strofa che porta al ritornello, si ferma prima"
  },
  {
   "id": "N2C22",
@@ -3304,8 +4069,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "2FBmxK1ttEE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 62,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 76,
+  "nota": "elenco della strofa, stop prima del ritornello"
  },
  {
   "id": "Q639M",
@@ -3318,8 +4086,11 @@
    "dance"
   ],
   "youtubeId": "sO03mSDTBVo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 17,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 32,
+  "nota": "strofa iniziale, tempi stimati (+13 s)"
  },
  {
   "id": "B98Q3",
@@ -3331,8 +4102,11 @@
    "rap"
   ],
   "youtubeId": "Ji8RqJGEiI8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 25,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 40,
+  "nota": "strofa rap dopo l'intro, senza il titolo"
  },
  {
   "id": "QRUQW",
@@ -3345,8 +4119,11 @@
    "amore"
   ],
   "youtubeId": "llt3K3dJuaM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 59,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 73,
+  "nota": "pre-ritornello, stop prima del ritornello col titolo"
  },
  {
   "id": "B92FD",
@@ -3358,8 +4135,11 @@
    "amore"
   ],
   "youtubeId": "CMKlbK7yjds",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 169,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 184,
+  "nota": "strofa centrale, tempi molto incerti (+115 s)"
  },
  {
   "id": "X9W2R",
@@ -3371,8 +4151,11 @@
    "amore"
   ],
   "youtubeId": "0I6MK13wRj8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 15,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 30,
+  "nota": "seconda strofa, tempi stimati (video più corto)"
  },
  {
   "id": "W3GZC",
@@ -3382,8 +4165,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "d5CFNgqdy5I",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 63,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 77,
+  "nota": "fine strofa, stop prima del ritornello col titolo"
  },
  {
   "id": "SYUFA",
@@ -3395,8 +4181,11 @@
    "amore"
   ],
   "youtubeId": "d3MvacAiXqM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 47,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 62,
+  "nota": "strofa che porta al ritornello, si ferma prima"
  },
  {
   "id": "BDSFJ",
@@ -3408,8 +4197,11 @@
    "amore"
   ],
   "youtubeId": "FSea1YPxK1c",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 43,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 58,
+  "nota": "strofa dedica, tempi stimati (+6 s)"
  },
  {
   "id": "XX7GF",
@@ -3422,8 +4214,11 @@
    "estate"
   ],
   "youtubeId": "EDCHk6JhFzQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 75,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 88,
+  "nota": "strofa ironica, stop prima del ritornello"
  },
  {
   "id": "ZSF39",
@@ -3435,8 +4230,11 @@
    "rap"
   ],
   "youtubeId": "1C4pCVMIb_M",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 30,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 45,
+  "nota": "strofa rap, si ferma prima del ritornello"
  },
  {
   "id": "RMPTB",
@@ -3448,8 +4246,11 @@
    "sanremo"
   ],
   "youtubeId": "9k_RipXa39M",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 41,
+  "nota": "telefonata della strofa, prima del ritornello"
  },
  {
   "id": "CH9RR",
@@ -3461,8 +4262,11 @@
    "sanremo"
   ],
   "youtubeId": "KtGJTf9btAs",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 23,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 38,
+  "nota": "strofa dopo i richiami del titolo"
  },
  {
   "id": "9YMEY",
@@ -3474,8 +4278,11 @@
    "amore"
   ],
   "youtubeId": "jsCCnpcGEWI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 46,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 60,
+  "nota": "elenco della strofa, stop prima del ritornello"
  },
  {
   "id": "HBR7Z",
@@ -3487,8 +4294,11 @@
    "rock"
   ],
   "youtubeId": "1LHcmruxLAk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 35,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 50,
+  "nota": "strofa dopo i richiami del titolo"
  },
  {
   "id": "JE3QG",
@@ -3501,8 +4311,11 @@
    "cantautori"
   ],
   "youtubeId": "P5mgQ7Sk2Gw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 43,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 57,
+  "nota": "fine strofa, stop prima del ritornello col titolo"
  },
  {
   "id": "KJXJN",
@@ -3512,8 +4325,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "RruDYGIx1Ak",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 85,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 100,
+  "nota": "strofa a botta e risposta, senza il titolo"
  },
  {
   "id": "5EQBG",
@@ -3525,8 +4341,11 @@
    "amore"
   ],
   "youtubeId": "WnzDK_em6LI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 28,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 42,
+  "nota": "strofa iniziale, si ferma prima dei colori"
  },
  {
   "id": "ZMJCP",
@@ -3539,8 +4358,11 @@
    "amore"
   ],
   "youtubeId": "PWu71JMwGWE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 25,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 40,
+  "nota": "strofa che porta al ritornello, si ferma prima"
  },
  {
   "id": "ZWPTU",
@@ -3552,8 +4374,11 @@
    "sanremo"
   ],
   "youtubeId": "pMzNxA81qmE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 46,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 61,
+  "nota": "strofa centrale, prima del ritornello"
  },
  {
   "id": "M2CA8",
@@ -3566,8 +4391,11 @@
    "amore"
   ],
   "youtubeId": "unRjK82bDLw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 52,
+  "nota": "fine strofa, stop prima del ritornello celebre"
  },
  {
   "id": "D8UT3",
@@ -3577,8 +4405,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "MqhxIQD16EA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 34,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 49,
+  "nota": "strofa centrale, lontana dal titolo"
  },
  {
   "id": "45TPM",
@@ -3588,8 +4419,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "YlncQ5wSSfg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 66,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 81,
+  "nota": "pre-ritornello, dopo il richiamo del titolo"
  },
  {
   "id": "QE8TY",
@@ -3599,8 +4433,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "fK8LrzzC4-8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 20,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 34,
+  "nota": "strofa epica, stop prima della frase del titolo"
  },
  {
   "id": "4KAGA",
@@ -3613,8 +4450,11 @@
    "amore"
   ],
   "youtubeId": "w1f6o1HQBvg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 14,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 29,
+  "nota": "strofa iniziale, si ferma prima del ritornello"
  },
  {
   "id": "8U32Z",
@@ -3626,8 +4466,11 @@
    "sanremo"
   ],
   "youtubeId": "jFxtn_BQauk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 30,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 45,
+  "nota": "pre-ritornello, lontano dal titolo"
  },
  {
   "id": "R86UN",
@@ -3640,8 +4483,11 @@
    "dance"
   ],
   "youtubeId": "GCPQ6_F-xfo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 49,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 64,
+  "nota": "testo mancante: spezzone attorno al picco di ascolto"
  },
  {
   "id": "3HEBW",
@@ -3653,8 +4499,11 @@
    "sanremo"
   ],
   "youtubeId": "WOLUFdQ6z-o",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 20,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 35,
+  "nota": "strofa satirica, si ferma prima del ritornello"
  },
  {
   "id": "9EXTU",
@@ -3667,8 +4516,11 @@
    "dance"
   ],
   "youtubeId": "Kifn_WVGReM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 53,
+  "nota": "strofa parlata, stop prima del ritornello celebre"
  },
  {
   "id": "4GU6G",
@@ -3680,8 +4532,11 @@
    "sanremo"
   ],
   "youtubeId": "-OnRxfhbHB4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 46,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 60,
+  "nota": "pre-ritornello, stop prima del grido del titolo"
  },
  {
   "id": "MPSVU",
@@ -3693,8 +4548,11 @@
    "sanremo"
   ],
   "youtubeId": "u6fbLKY6IfI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 31,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 45,
+  "nota": "fine strofa, stop prima del ritornello col titolo"
  },
  {
   "id": "NXEJE",
@@ -3706,8 +4564,11 @@
    "estate"
   ],
   "youtubeId": "nrgMQ88jHj0",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 18,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 33,
+  "nota": "strofa estiva, si ferma prima del ritornello"
  },
  {
   "id": "J2BN5",
@@ -3719,8 +4580,11 @@
    "amore"
   ],
   "youtubeId": "e3tqZtXsQH4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 43,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 58,
+  "nota": "strofa centrale, titolo quasi mai cantato"
  },
  {
   "id": "N2VYD",
@@ -3733,8 +4597,11 @@
    "amore"
   ],
   "youtubeId": "I5cL3rpp4SU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 24,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 39,
+  "nota": "strofa e pre-ritornello, senza il titolo"
  },
  {
   "id": "EQ6VB",
@@ -3746,8 +4613,11 @@
    "sanremo"
   ],
   "youtubeId": "V4zO_1Z_1S8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 32,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 46,
+  "nota": "elenco della strofa, stop prima del ritornello"
  },
  {
   "id": "45S27",
@@ -3759,8 +4629,11 @@
    "sanremo"
   ],
   "youtubeId": "EyZir4O5pu4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 41,
+  "nota": "strofa ripetuta, si ferma prima del titolo"
  },
  {
   "id": "47G64",
@@ -3772,8 +4645,11 @@
    "rap"
   ],
   "youtubeId": "z3UCQj8EFGk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 50,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 65,
+  "nota": "strofa rap, prima del ritornello"
  },
  {
   "id": "C7VZQ",
@@ -3786,8 +4662,11 @@
    "dance"
   ],
   "youtubeId": "51Dphh3Ex0Q",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 34,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 49,
+  "nota": "testo mancante: spezzone attorno al picco di ascolto"
  },
  {
   "id": "ZTWKT",
@@ -3799,8 +4678,11 @@
    "rock"
   ],
   "youtubeId": "ZZjnfWx0cvw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 47,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 61,
+  "nota": "pre-ritornello, stop prima del ritornello col nome"
  },
  {
   "id": "95FQD",
@@ -3813,8 +4695,11 @@
    "rap"
   ],
   "youtubeId": "22lISUXgSUw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 35,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 49,
+  "nota": "pre-ritornello, stop prima del ritornello col titolo"
  },
  {
   "id": "MHTP4",
@@ -3826,8 +4711,11 @@
    "sanremo"
   ],
   "youtubeId": "uS8Hk8aoLZY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 55,
+  "nota": "elenco di miti, evita il ritornello col titolo"
  },
  {
   "id": "PAN7K",
@@ -3840,8 +4728,11 @@
    "amore"
   ],
   "youtubeId": "tPv9ZPXmFWU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 14,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 29,
+  "nota": "strofa iniziale, si ferma prima del titolo"
  },
  {
   "id": "STQKZ",
@@ -3853,8 +4744,11 @@
    "sanremo"
   ],
   "youtubeId": "esgGK28jKVk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 24,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 39,
+  "nota": "strofa tra due ritornelli col titolo"
  },
  {
   "id": "AKK6Y",
@@ -3867,8 +4761,11 @@
    "rock"
   ],
   "youtubeId": "QN1odfjtMoo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 33,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 47,
+  "nota": "strofa rock, stop prima del ritornello"
  },
  {
   "id": "S3R4R",
@@ -3881,8 +4778,11 @@
    "cantautori"
   ],
   "youtubeId": "Q7NjUxGMv7Y",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 43,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 58,
+  "nota": "testo mancante: spezzone attorno al picco di ascolto"
  },
  {
   "id": "3SE2M",
@@ -3892,8 +4792,11 @@
   "lingua": "it",
   "tag": [],
   "youtubeId": "wppn2Via-Tk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 22,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 37,
+  "nota": "strofa che porta al ritornello, si ferma prima"
  },
  {
   "id": "4VQPR",
@@ -3906,8 +4809,11 @@
    "amore"
   ],
   "youtubeId": "MA_5P3u0apQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 24,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 38,
+  "nota": "fine strofa, stop prima del ritornello col titolo"
  },
  {
   "id": "Q67AQ",
@@ -3920,8 +4826,11 @@
    "dance"
   ],
   "youtubeId": "dxer4GwV1sc",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 37,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 50,
+  "nota": "pre-ritornello, stop prima del ritornello celebre"
  },
  {
   "id": "3AEAE",
@@ -3933,8 +4842,11 @@
    "dance"
   ],
   "youtubeId": "qz88Dx-_lA4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 62,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 75,
+  "nota": "pre-ritornello, stop prima del verso col titolo"
  },
  {
   "id": "UGKH5",
@@ -3947,8 +4859,11 @@
    "amore"
   ],
   "youtubeId": "_iS4STWKSvk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 19,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 34,
+  "nota": "strofa centrale, prima del ritornello"
  },
  {
   "id": "3GM8S",
@@ -3961,8 +4876,11 @@
    "amore"
   ],
   "youtubeId": "C7ckx1gbDH0",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 27,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 42,
+  "nota": "ritornello, si ferma prima della parola titolo"
  },
  {
   "id": "SW94N",
@@ -3975,8 +4893,11 @@
    "dance"
   ],
   "youtubeId": "RzyD08-w-tk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 19,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 32,
+  "nota": "strofa veloce, stop prima del verso più famoso"
  },
  {
   "id": "A3SSY",
@@ -3988,8 +4909,11 @@
    "sanremo"
   ],
   "youtubeId": "psiytW9Or2s",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 12,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 27,
+  "nota": "strofa rapida, si ferma prima del titolo"
  },
  {
   "id": "8KCV9",
@@ -4002,8 +4926,11 @@
    "rap"
   ],
   "youtubeId": "qon1NJ6D3co",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 47,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 62,
+  "nota": "pre-ritornello in napoletano, prima del titolo"
  },
  {
   "id": "6HGSK",
@@ -4016,8 +4943,11 @@
    "dance"
   ],
   "youtubeId": "NfEp5l0UMBE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 30,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 44,
+  "nota": "pre-ritornello, stop prima della parola titolo"
  },
  {
   "id": "T99UY",
@@ -4029,8 +4959,11 @@
    "sanremo"
   ],
   "youtubeId": "guIQwWgjATY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 41,
+  "nota": "strofa del racconto, prima del ritornello"
  },
  {
   "id": "AYA54",
@@ -4043,8 +4976,11 @@
    "cantautori"
   ],
   "youtubeId": "KP0MRJt7GX4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 20,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 35,
+  "nota": "strofa elenco, dopo l'attacco col titolo"
  },
  {
   "id": "BCSF9",
@@ -4056,8 +4992,11 @@
    "rock"
   ],
   "youtubeId": "-Hlbn3O7Rpo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 23,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 38,
+  "nota": "brano anni '50: strofa e inizio ritornello"
  },
  {
   "id": "RXRRT",
@@ -4069,8 +5008,11 @@
    "rock"
   ],
   "youtubeId": "PpsUOOfb-vE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 50,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 63,
+  "nota": "brano anni '50: strofa con accenno del titolo in coda"
  },
  {
   "id": "HH6U5",
@@ -4082,8 +5024,11 @@
    "rock"
   ],
   "youtubeId": "Y-9Y4CCIWnM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 50,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 65,
+  "nota": "seconda strofa, si ferma prima del coro"
  },
  {
   "id": "PMWPV",
@@ -4093,8 +5038,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "SKrw_MWNHIQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 38,
+  "nota": "strofa a botta e risposta, senza il titolo"
  },
  {
   "id": "T8GE2",
@@ -4106,8 +5054,11 @@
    "amore"
   ],
   "youtubeId": "hwZNL7QVJjE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 16,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 31,
+  "nota": "prima strofa, si ferma prima del ritornello"
  },
  {
   "id": "2TF4P",
@@ -4119,8 +5070,11 @@
    "amore"
   ],
   "youtubeId": "vGJTaP6anOU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 35,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 50,
+  "nota": "strofa centrale, si ferma prima del titolo"
  },
  {
   "id": "UYF3B",
@@ -4132,8 +5086,11 @@
    "amore"
   ],
   "youtubeId": "NrgmdOz227I",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 21,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 34,
+  "nota": "strofa centrale, si ferma prima del titolo"
  },
  {
   "id": "9C3WA",
@@ -4145,8 +5102,11 @@
    "rock"
   ],
   "youtubeId": "MSSxnv1_J2g",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 41,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 56,
+  "nota": "strofa dopo il ritornello, senza il titolo"
  },
  {
   "id": "3MF6K",
@@ -4158,8 +5118,11 @@
    "rock"
   ],
   "youtubeId": "IwOfCgkyEj0",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 31,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 46,
+  "nota": "strofa centrale, lontana dal ritornello"
  },
  {
   "id": "T4JNN",
@@ -4171,8 +5134,11 @@
    "estate"
   ],
   "youtubeId": "apBWI6xrbLY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 5,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 20,
+  "nota": "strofa iniziale, si ferma prima del ritornello"
  },
  {
   "id": "R3S74",
@@ -4182,8 +5148,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "9iayJ8u4Qew",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 22,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 37,
+  "nota": "coretti e strofa, si ferma prima del titolo"
  },
  {
   "id": "62GEF",
@@ -4193,8 +5162,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "CaCSuzR4DwM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 37,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 52,
+  "nota": "seconda strofa, tempi stimati (+6 s)"
  },
  {
   "id": "WHJ3M",
@@ -4206,8 +5178,11 @@
    "rock"
   ],
   "youtubeId": "qoX6AKuYWL8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 36,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 51,
+  "nota": "strofa dopo il ritornello, senza il titolo"
  },
  {
   "id": "7KFT8",
@@ -4219,8 +5194,11 @@
    "amore"
   ],
   "youtubeId": "ABfQuZqq8wg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 16,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 29,
+  "nota": "strofa del duetto, si ferma prima del ritornello"
  },
  {
   "id": "HS4RP",
@@ -4230,8 +5208,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "A_MjCqQoLLA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 89,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 104,
+  "nota": "seconda strofa, tempi incerti (+57 s)"
  },
  {
   "id": "2C7ND",
@@ -4241,8 +5222,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "9C1BCAgu2I8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 57,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 72,
+  "nota": "strofa narrativa, lontana dal ritornello"
  },
  {
   "id": "C8VDF",
@@ -4252,8 +5236,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "qQzdAsjWGPg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 30,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 45,
+  "nota": "strofa iniziale, si ferma prima del titolo"
  },
  {
   "id": "JZD83",
@@ -4265,8 +5252,11 @@
    "estate"
   ],
   "youtubeId": "KQetemT1sWc",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 30,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 45,
+  "nota": "strofa tra due ritornelli, tempi stimati (+5 s)"
  },
  {
   "id": "D43CQ",
@@ -4276,8 +5266,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "QDYfEBY9NM4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 50,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 65,
+  "nota": "seconda strofa al piano, titolo inevitabile"
  },
  {
   "id": "T7ATW",
@@ -4289,8 +5282,11 @@
    "amore"
   ],
   "youtubeId": "GlPlfCy1urI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 14,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 29,
+  "nota": "strofa iniziale, tempi stimati (video più corto)"
  },
  {
   "id": "JEC2T",
@@ -4300,8 +5296,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "DtVBCG6ThDk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 35,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 50,
+  "nota": "seconda strofa, prima del ritornello"
  },
  {
   "id": "9292C",
@@ -4311,8 +5310,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "0CFuCYNx-1g",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 48,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 63,
+  "nota": "seconda strofa, si ferma prima del titolo"
  },
  {
   "id": "24G9U",
@@ -4324,8 +5326,11 @@
    "dance"
   ],
   "youtubeId": "Sj_9CiNkkn4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 15,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 30,
+  "nota": "strofa tra due richiami del titolo"
  },
  {
   "id": "G2B82",
@@ -4337,8 +5342,11 @@
    "rock"
   ],
   "youtubeId": "fJ9rUzIMcZQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 51,
+  "nota": "fine introduzione, stop prima della frase famosa"
  },
  {
   "id": "S8QG5",
@@ -4350,8 +5358,11 @@
    "dance"
   ],
   "youtubeId": "unfzfe8f9NI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 28,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 43,
+  "nota": "pre-ritornello, si ferma prima del titolo"
  },
  {
   "id": "GT26T",
@@ -4363,8 +5374,11 @@
    "dance"
   ],
   "youtubeId": "xFrGuyw1V8s",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 49,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 64,
+  "nota": "strofa centrale, lontana dal titolo"
  },
  {
   "id": "7XSGZ",
@@ -4376,8 +5390,11 @@
    "rock"
   ],
   "youtubeId": "-tJYN-eG1zk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 16,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 29,
+  "nota": "strofa, stop prima del coro celeberrimo"
  },
  {
   "id": "XGB8B",
@@ -4389,8 +5406,11 @@
    "dance"
   ],
   "youtubeId": "fNFzfwLM72c",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 17,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 32,
+  "nota": "strofa iniziale, si ferma prima del titolo"
  },
  {
   "id": "2EPPZ",
@@ -4402,8 +5422,11 @@
    "dance"
   ],
   "youtubeId": "yEbaeLv-aOo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 45,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 60,
+  "nota": "prima parte vocale, tempi stimati (+11 s)"
  },
  {
   "id": "S2CRG",
@@ -4415,8 +5438,11 @@
    "rock"
   ],
   "youtubeId": "lXgkuM2NhYI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 22,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 37,
+  "nota": "testo non sincronizzato: spezzone sul picco"
  },
  {
   "id": "CKJM9",
@@ -4428,8 +5454,11 @@
    "dance"
   ],
   "youtubeId": "FHhZPp08s74",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 54,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 69,
+  "nota": "seconda strofa, tempi stimati (-32 s)"
  },
  {
   "id": "ZYSK7",
@@ -4441,8 +5470,11 @@
    "dance"
   ],
   "youtubeId": "CS9OO0S5w2k",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 12,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 27,
+  "nota": "strofa iniziale, si ferma prima del ritornello"
  },
  {
   "id": "YYBDB",
@@ -4454,8 +5486,11 @@
    "dance"
   ],
   "youtubeId": "Nl_Eo2QzqU4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 61,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 76,
+  "nota": "strofa narrativa, si ferma prima del nome"
  },
  {
   "id": "3P4PJ",
@@ -4467,8 +5502,11 @@
    "dance"
   ],
   "youtubeId": "Gs069dndIYk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 24,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 39,
+  "nota": "strofa dopo l'attacco, senza il titolo"
  },
  {
   "id": "2M7PD",
@@ -4480,8 +5518,11 @@
    "rock"
   ],
   "youtubeId": "89Qg_gYqkys",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 20,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 35,
+  "nota": "strofa iniziale, titolo arriva molto dopo"
  },
  {
   "id": "DPB8X",
@@ -4493,8 +5534,11 @@
    "rock"
   ],
   "youtubeId": "HgzGwKwLmgM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 37,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 52,
+  "nota": "strofa dopo il primo ritornello, senza titolo"
  },
  {
   "id": "Q9VG9",
@@ -4506,8 +5550,11 @@
    "dance"
   ],
   "youtubeId": "XEjLoHdbVeE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 30,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 45,
+  "nota": "strofa notturna, tempi stimati (-14 s)"
  },
  {
   "id": "3P8KT",
@@ -4519,8 +5566,11 @@
    "rock"
   ],
   "youtubeId": "HrxX9TBj2zY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 46,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 61,
+  "nota": "seconda strofa, tempi stimati (-30 s)"
  },
  {
   "id": "VQMD3",
@@ -4532,8 +5582,11 @@
    "rock"
   ],
   "youtubeId": "l482T0yNkeo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 52,
+  "nota": "fine strofa, stop prima del ritornello celebre"
  },
  {
   "id": "MUUSC",
@@ -4545,8 +5598,11 @@
    "rock"
   ],
   "youtubeId": "rY0WxgSXdEE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 21,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 36,
+  "nota": "strofa dopo il giro di basso, prima del titolo"
  },
  {
   "id": "QA4QW",
@@ -4558,8 +5614,11 @@
    "rock"
   ],
   "youtubeId": "pAgnJDJN4VA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 31,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 46,
+  "nota": "strofa centrale, si ferma prima del ritornello"
  },
  {
   "id": "798JZ",
@@ -4571,8 +5630,11 @@
    "dance"
   ],
   "youtubeId": "3GwjfUFyY6M",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 67,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 82,
+  "nota": "coro festoso, tempi incerti (+33 s)"
  },
  {
   "id": "XX78P",
@@ -4584,8 +5646,11 @@
    "estate"
   ],
   "youtubeId": "1ti2YCFgCoI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 55,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 70,
+  "nota": "strofa reggae, si ferma prima del ritornello"
  },
  {
   "id": "N94MA",
@@ -4597,8 +5662,11 @@
    "rock"
   ],
   "youtubeId": "XxxfQ7-aMrE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 68,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 82,
+  "nota": "fine strofa, stop prima del ritornello celebre"
  },
  {
   "id": "CHRPU",
@@ -4608,8 +5676,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "FTQbiNvZqaY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 64,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 78,
+  "nota": "pre-ritornello, stop prima del verso più cantato"
  },
  {
   "id": "PHCPD",
@@ -4621,8 +5692,11 @@
    "dance"
   ],
   "youtubeId": "qeMFqkcPYcg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 14,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 29,
+  "nota": "strofa ipnotica, dopo l'attacco col titolo"
  },
  {
   "id": "TS9ZQ",
@@ -4634,8 +5708,11 @@
    "rock"
   ],
   "youtubeId": "OMOGaugKpzs",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 25,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 38,
+  "nota": "ponte della canzone, tempi stimati (-22 s)"
  },
  {
   "id": "KWVJ7",
@@ -4647,8 +5724,11 @@
    "dance"
   ],
   "youtubeId": "jRr5EasAq84",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 37,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 52,
+  "nota": "seconda strofa, si ferma prima del ritornello"
  },
  {
   "id": "MNPZV",
@@ -4660,8 +5740,11 @@
    "dance"
   ],
   "youtubeId": "ZoC9_udLNeU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 51,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 66,
+  "nota": "strofa centrale, senza il titolo"
  },
  {
   "id": "ZVWWU",
@@ -4673,8 +5756,11 @@
    "rock"
   ],
   "youtubeId": "f4Mc-NYPHaQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 75,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 90,
+  "nota": "strofa d'amore, tempi stimati (+5 s)"
  },
  {
   "id": "GVT2E",
@@ -4686,8 +5772,11 @@
    "dance"
   ],
   "youtubeId": "s__rX_WL100",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 25,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 40,
+  "nota": "strofa iniziale, tempi stimati (+11 s)"
  },
  {
   "id": "A42R5",
@@ -4697,8 +5786,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "E8gmARGvPlI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 72,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 87,
+  "nota": "seconda strofa, lontana dal ritornello"
  },
  {
   "id": "JS3Y3",
@@ -4710,8 +5802,11 @@
    "dance"
   ],
   "youtubeId": "pIgZ7gMze7A",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 12,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 27,
+  "nota": "strofa veloce, si ferma prima del titolo"
  },
  {
   "id": "55FY2",
@@ -4723,8 +5818,11 @@
    "rock"
   ],
   "youtubeId": "MUx5Vu2XRqA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 50,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 65,
+  "nota": "seconda strofa, senza il ritornello"
  },
  {
   "id": "A7SAP",
@@ -4736,8 +5834,11 @@
    "rock"
   ],
   "youtubeId": "TvnYmWpD_T8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 55,
+  "nota": "strofa centrale, tempi incerti (video più corto)"
  },
  {
   "id": "K2HEX",
@@ -4749,8 +5850,11 @@
    "amore"
   ],
   "youtubeId": "1bGOgY1CmiU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 31,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 46,
+  "nota": "elenco della strofa, tempi stimati (+8 s)"
  },
  {
   "id": "GTGVJ",
@@ -4762,8 +5866,11 @@
    "dance"
   ],
   "youtubeId": "djV11Xbc914",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 37,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 51,
+  "nota": "strofa, stop prima del ritornello in falsetto"
  },
  {
   "id": "5HJNC",
@@ -4775,8 +5882,11 @@
    "rock"
   ],
   "youtubeId": "9jK-NcRmVcw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 75,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 90,
+  "nota": "prima strofa, tempi stimati (-14 s)"
  },
  {
   "id": "JBXQ4",
@@ -4788,8 +5898,11 @@
    "rock"
   ],
   "youtubeId": "lDK9QqIzhwk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 78,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 92,
+  "nota": "pre-ritornello, stop prima del verso più cantato"
  },
  {
   "id": "B88QU",
@@ -4801,8 +5914,11 @@
    "estate"
   ],
   "youtubeId": "zpzdgmqIHOQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 23,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 38,
+  "nota": "strofa iniziale, si ferma prima del ritornello"
  },
  {
   "id": "FX35B",
@@ -4814,8 +5930,11 @@
    "dance"
   ],
   "youtubeId": "id2-K3daNRQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 32,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 47,
+  "nota": "strofa, lontana dal ritornello col titolo"
  },
  {
   "id": "NDVVP",
@@ -4828,8 +5947,11 @@
    "amore"
   ],
   "youtubeId": "ujNeHIo7oTE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 32,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 47,
+  "nota": "strofa lenta, si ferma prima del titolo"
  },
  {
   "id": "AVZHV",
@@ -4841,8 +5963,11 @@
    "dance"
   ],
   "youtubeId": "-DlMoJ2V6uk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 43,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 58,
+  "nota": "strofa, si ferma prima del ritornello"
  },
  {
   "id": "B32G3",
@@ -4854,8 +5979,11 @@
    "dance"
   ],
   "youtubeId": "3BFTio5296w",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 28,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 42,
+  "nota": "pre-ritornello, stop prima del ritornello celebre"
  },
  {
   "id": "Y9HGT",
@@ -4867,8 +5995,11 @@
    "estate"
   ],
   "youtubeId": "7qbEt_lSib4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 15,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 30,
+  "nota": "strofa flamenca, tempi stimati (-10 s)"
  },
  {
   "id": "CWNQ2",
@@ -4880,8 +6011,11 @@
    "dance"
   ],
   "youtubeId": "_mMyPJSx8RU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 32,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 46,
+  "nota": "strofa narrativa, stop prima della domanda famosa"
  },
  {
   "id": "U48M7",
@@ -4894,8 +6028,11 @@
    "dance"
   ],
   "youtubeId": "iyLdoQGBchQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 62,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 77,
+  "nota": "strofa centrale, lontana dal titolo"
  },
  {
   "id": "QS8MC",
@@ -4907,8 +6044,11 @@
    "rock"
   ],
   "youtubeId": "GC5E8ie2pdM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 36,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 51,
+  "nota": "strofa che porta al ritornello, si ferma prima"
  },
  {
   "id": "KCNXV",
@@ -4920,8 +6060,11 @@
    "dance"
   ],
   "youtubeId": "QJ1LOC_4n0g",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 83,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 98,
+  "nota": "strofa dopo il ritornello, senza il titolo"
  },
  {
   "id": "U84VV",
@@ -4933,8 +6076,11 @@
    "dance"
   ],
   "youtubeId": "aGSKrC7dGcY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 63,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 78,
+  "nota": "ritornello senza titolo, tempi stimati (+12 s)"
  },
  {
   "id": "CD2ES",
@@ -4946,8 +6092,11 @@
    "rock"
   ],
   "youtubeId": "hTWKbfoikeg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 46,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 60,
+  "nota": "pre-ritornello, stop prima del grido più famoso"
  },
  {
   "id": "GWQSE",
@@ -4959,8 +6108,11 @@
    "rock"
   ],
   "youtubeId": "xwtdhWltSIg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 55,
+  "nota": "prima strofa, si ferma prima del ritornello"
  },
  {
   "id": "B7D97",
@@ -4972,8 +6124,11 @@
    "dance"
   ],
   "youtubeId": "YP3W-E0OamU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 19,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 34,
+  "nota": "strofa dopo il riff, si ferma prima del titolo"
  },
  {
   "id": "88KHK",
@@ -4985,8 +6140,11 @@
    "amore"
   ],
   "youtubeId": "T9Ybsvw_0p4",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 28,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 42,
+  "nota": "fine strofa a cappella, stop prima del ritornello"
  },
  {
   "id": "E2QXB",
@@ -4998,8 +6156,11 @@
    "dance"
   ],
   "youtubeId": "JYIaWeVL1JM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 55,
+  "nota": "seguito del ritornello, senza il titolo"
  },
  {
   "id": "9KCUU",
@@ -5011,8 +6172,11 @@
    "dance"
   ],
   "youtubeId": "HEXWRTEbj1I",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 45,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 59,
+  "nota": "strofa e domanda, stop prima della supplica famosa"
  },
  {
   "id": "36P52",
@@ -5026,8 +6190,11 @@
    "estate"
   ],
   "youtubeId": "I6PtJJCQn3A",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 53,
+  "nota": "strofa dopo l'attacco col titolo"
  },
  {
   "id": "M4RQK",
@@ -5039,8 +6206,11 @@
    "rock"
   ],
   "youtubeId": "6Ejga4kJUts",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 85,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 99,
+  "nota": "pre-ritornello, stop prima del grido del titolo"
  },
  {
   "id": "QVX8X",
@@ -5052,8 +6222,11 @@
    "rock"
   ],
   "youtubeId": "bx1Bh8ZvH84",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 53,
+  "nota": "prima strofa, lontana dal titolo"
  },
  {
   "id": "WCNQT",
@@ -5066,8 +6239,11 @@
    "italo"
   ],
   "youtubeId": "CC5ca6Hsb2Q",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 117,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 132,
+  "nota": "testo mancante: spezzone attorno al picco di ascolto"
  },
  {
   "id": "AQ3S7",
@@ -5079,8 +6255,11 @@
    "dance"
   ],
   "youtubeId": "gJLIiF15wjQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 43,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 57,
+  "nota": "botta e risposta, stop prima del verso cult"
  },
  {
   "id": "WX6B8",
@@ -5094,8 +6273,11 @@
    "estate"
   ],
   "youtubeId": "Qvu033SBMYU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 13,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 28,
+  "nota": "strofa iniziale, si ferma prima del ritornello"
  },
  {
   "id": "DKC9A",
@@ -5107,8 +6289,11 @@
    "dance"
   ],
   "youtubeId": "6M6samPEMpM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 158,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 173,
+  "nota": "strofa, tempi molto incerti (+72 s)"
  },
  {
   "id": "UP5MX",
@@ -5120,8 +6305,11 @@
    "amore"
   ],
   "youtubeId": "mNsm2P0l_7Y",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 39,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 54,
+  "nota": "seconda strofa, si ferma prima del ritornello"
  },
  {
   "id": "MBE4M",
@@ -5133,8 +6321,11 @@
    "dance"
   ],
   "youtubeId": "fEfvTTJNeAY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 19,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 34,
+  "nota": "strofa dopo l'attacco, lontana dal titolo"
  },
  {
   "id": "QFT8F",
@@ -5147,8 +6338,11 @@
    "dance"
   ],
   "youtubeId": "CN5hQOI__10",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 23,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 38,
+  "nota": "strofa, si ferma prima del ritornello"
  },
  {
   "id": "5TE8F",
@@ -5161,8 +6355,11 @@
    "dance"
   ],
   "youtubeId": "EK_LN3XEcnw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 35,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 49,
+  "nota": "strofa rapida, stop prima dell'elenco celebre"
  },
  {
   "id": "9K7CB",
@@ -5174,8 +6371,11 @@
    "amore"
   ],
   "youtubeId": "z6Wq59qrdB0",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 34,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 47,
+  "nota": "strofa e titolo, stop prima del ritornello"
  },
  {
   "id": "VX3FT",
@@ -5187,8 +6387,11 @@
    "rock"
   ],
   "youtubeId": "yKNxeF4KMsY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 49,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 63,
+  "nota": "strofa, si ferma prima della parola titolo"
  },
  {
   "id": "ENDD9",
@@ -5201,8 +6404,11 @@
    "dance"
   ],
   "youtubeId": "arZZw8NyPq8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 22,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 36,
+  "nota": "strofa in spagnolo, stop prima del ritornello cult"
  },
  {
   "id": "MV8X9",
@@ -5214,8 +6420,11 @@
    "rap"
   ],
   "youtubeId": "xFYQQPAOz7Y",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 54,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 69,
+  "nota": "prima strofa rap, lontana dal ritornello"
  },
  {
   "id": "T2WHN",
@@ -5227,8 +6436,11 @@
    "dance"
   ],
   "youtubeId": "PWgvGjAhvIw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 50,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 65,
+  "nota": "strofa iniziale, tempi incerti (+42 s)"
  },
  {
   "id": "EHUVT",
@@ -5240,8 +6452,11 @@
    "dance"
   ],
   "youtubeId": "ViwtNLUqkMY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 30,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 45,
+  "nota": "prima strofa, si ferma prima del ritornello"
  },
  {
   "id": "AZYGB",
@@ -5253,8 +6468,11 @@
    "dance"
   ],
   "youtubeId": "EDwb9jOVRtU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 70,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 85,
+  "nota": "strofa dopo il ritornello, senza il titolo"
  },
  {
   "id": "3NCXK",
@@ -5267,8 +6485,11 @@
    "dance"
   ],
   "youtubeId": "rONPuz9xMdo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 39,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 54,
+  "nota": "strofa rap iniziale, prima del ritornello"
  },
  {
   "id": "8ZN6R",
@@ -5278,8 +6499,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "KUmZp8pR1uc",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 27,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 42,
+  "nota": "strofa dopo il ritornello d'apertura"
  },
  {
   "id": "XVMVV",
@@ -5289,8 +6513,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "CvBfHwUxHIk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 33,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 48,
+  "nota": "prima strofa cantata, prima del ritornello"
  },
  {
   "id": "EEQPJ",
@@ -5302,8 +6529,11 @@
    "rock"
   ],
   "youtubeId": "dvgZkm1xWPE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 44,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 59,
+  "nota": "seconda strofa, prima del ritornello"
  },
  {
   "id": "S8APW",
@@ -5315,8 +6545,11 @@
    "dance"
   ],
   "youtubeId": "bESGLojNYSo",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 24,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 39,
+  "nota": "strofa, si ferma prima del ritornello"
  },
  {
   "id": "H7SFP",
@@ -5328,8 +6561,11 @@
    "dance"
   ],
   "youtubeId": "NlK9u6a69Dg",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 39,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 54,
+  "nota": "strofa degli elenchi, senza il titolo"
  },
  {
   "id": "PQSTF",
@@ -5341,8 +6577,11 @@
    "dance"
   ],
   "youtubeId": "uSD4vsh1zDA",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 93,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 108,
+  "nota": "strofa rap della festa, senza il ritornello"
  },
  {
   "id": "CM6KQ",
@@ -5355,8 +6594,11 @@
    "dance"
   ],
   "youtubeId": "Dv-vENHAhyU",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 33,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 47,
+  "nota": "strofa, stop prima del coro celeberrimo"
  },
  {
   "id": "CQCYX",
@@ -5368,8 +6610,11 @@
    "amore"
   ],
   "youtubeId": "E-UJTGXof6Q",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 34,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 49,
+  "nota": "strofa, si ferma prima del ritornello"
  },
  {
   "id": "XNHVH",
@@ -5379,8 +6624,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "rYEDA3JcQqw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 44,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 58,
+  "nota": "fine strofa, stop prima del verso più cantato"
  },
  {
   "id": "JR8NB",
@@ -5392,8 +6640,11 @@
    "amore"
   ],
   "youtubeId": "hLQl3WQQoQ0",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 59,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 73,
+  "nota": "pre-ritornello, stop prima del verso col titolo"
  },
  {
   "id": "AYHAN",
@@ -5403,8 +6654,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "2FZZK8gBBOI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 19,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 34,
+  "nota": "prima strofa, lontana dal ritornello"
  },
  {
   "id": "4CAKX",
@@ -5417,8 +6671,11 @@
    "estate"
   ],
   "youtubeId": "CVxMTl6cUSE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 12,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 27,
+  "nota": "strofa in coreano, dopo il grido iniziale"
  },
  {
   "id": "733T3",
@@ -5428,8 +6685,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "lWA2pjMjpBs",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 70,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 85,
+  "nota": "seconda parte di strofa, senza il titolo"
  },
  {
   "id": "JWMJX",
@@ -5442,8 +6702,11 @@
    "estate"
   ],
   "youtubeId": "5NV6Rdv1a3I",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 19,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 34,
+  "nota": "prima strofa, si ferma prima del ritornello"
  },
  {
   "id": "QVJVG",
@@ -5455,8 +6718,11 @@
    "dance"
   ],
   "youtubeId": "ZbZSe6N_BXs",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 9,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 24,
+  "nota": "strofa iniziale, tempi stimati (-5 s)"
  },
  {
   "id": "SVVFX",
@@ -5468,8 +6734,11 @@
    "dance"
   ],
   "youtubeId": "IcrbM1l_BoI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 23,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 37,
+  "nota": "strofa, stop prima del ritornello celebre"
  },
  {
   "id": "XNQUB",
@@ -5479,8 +6748,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "CevxZvSJLk8",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 19,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 34,
+  "nota": "prima strofa, lontana dal ritornello"
  },
  {
   "id": "AMZY3",
@@ -5493,7 +6765,10 @@
   ],
   "youtubeId": "OPf0YbXqDm0",
   "inizio": 0,
-  "daVerificare": true
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 15,
+  "nota": "testo mancante: spezzone attorno al picco di ascolto"
  },
  {
   "id": "YKYRC",
@@ -5505,8 +6780,11 @@
    "dance"
   ],
   "youtubeId": "H59xVMF4zxE",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 16,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 31,
+  "nota": "strofa, si ferma prima del ritornello"
  },
  {
   "id": "6HMGY",
@@ -5516,8 +6794,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "2vjPBrBU-TM",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 20,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 33,
+  "nota": "pre-ritornello, stop prima del ritornello celebre"
  },
  {
   "id": "D63DA",
@@ -5529,8 +6810,11 @@
    "amore"
   ],
   "youtubeId": "YQHsXMglC9A",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 36,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 51,
+  "nota": "strofa dei ricordi, senza il titolo"
  },
  {
   "id": "MKEVH",
@@ -5542,8 +6826,11 @@
    "dance"
   ],
   "youtubeId": "ru0K8uYEZWw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 8,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 23,
+  "nota": "prima strofa, lontana dal ritornello"
  },
  {
   "id": "FDDFN",
@@ -5555,8 +6842,11 @@
    "dance"
   ],
   "youtubeId": "nQrwTHTfhto",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 10,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 25,
+  "nota": "prima strofa, si ferma prima del ritornello"
  },
  {
   "id": "UQUTA",
@@ -5569,8 +6859,11 @@
    "dance"
   ],
   "youtubeId": "kJQP7kiw5Fk",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 96,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 111,
+  "nota": "pre-ritornello in spagnolo, tempi incerti (+52 s)"
  },
  {
   "id": "9S8UC",
@@ -5582,8 +6875,11 @@
    "rock"
   ],
   "youtubeId": "7wtfhZwyrcc",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 54,
+  "nota": "strofa veloce, stop prima del grido del ritornello"
  },
  {
   "id": "4JU2T",
@@ -5593,8 +6889,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "DyDfgMOUjCI",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 54,
+  "nota": "strofa sussurrata, tempi incerti (+12 s)"
  },
  {
   "id": "GC7RZ",
@@ -5606,8 +6905,11 @@
    "dance"
   ],
   "youtubeId": "fHI8X4OXluQ",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 30,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 45,
+  "nota": "strofa dopo l'intro, prima del ritornello"
  },
  {
   "id": "URYUU",
@@ -5619,8 +6921,11 @@
    "dance"
   ],
   "youtubeId": "oygrmJFKYZY",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 11,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 26,
+  "nota": "prima strofa, si ferma prima del ritornello"
  },
  {
   "id": "UYFKF",
@@ -5632,8 +6937,11 @@
    "dance"
   ],
   "youtubeId": "TUVcZfQe-Kw",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 9,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 24,
+  "nota": "strofa iniziale, si ferma prima del titolo"
  },
  {
   "id": "SGGRE",
@@ -5643,8 +6951,11 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "H5v3kku4y6Q",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 16,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 31,
+  "nota": "prima strofa, si ferma prima del ritornello"
  },
  {
   "id": "MBUDM",
@@ -5654,7 +6965,10 @@
   "lingua": "en",
   "tag": [],
   "youtubeId": "G7KNmW9a75Y",
-  "inizio": 0,
-  "daVerificare": true
+  "inizio": 19,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 32,
+  "nota": "fine strofa, stop prima del ritornello celebre"
  }
 ]

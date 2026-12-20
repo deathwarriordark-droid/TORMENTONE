@@ -1,0 +1,68 @@
+// Pagina del giocatore: si collega alla stanza del banco e manda il "buzz".
+const PREFISSO = 'tormentone-buzz-';
+const $ = (s) => document.querySelector(s);
+let conn = null;
+let peer = null;
+let nome = localStorage.getItem('tormentone.nome') || '';
+let codice = (location.hash.slice(1) || '').toUpperCase();
+let stato = { stato: 'attesa' };
+
+$('#nome').value = nome;
+$('#stanza').value = codice;
+
+function mostra() {
+  const s = stato;
+  let vista = 'attesa';
+  let msg = 'Aspetta la prossima canzone…';
+  if (!conn?.open) { msg = 'Collegamento al banco…'; }
+  else if (s.stato === 'armato' && s.escluso) { vista = 'escluso'; msg = 'Hai già risposto: tocca agli altri'; }
+  else if (s.stato === 'armato') { vista = 'armato'; msg = 'PRENOTATI!'; }
+  else if (s.stato === 'preso' && s.tuo) { vista = 'mio'; msg = 'Tocca a te: rispondi!'; }
+  else if (s.stato === 'preso') { vista = 'altro'; msg = `Risponde ${s.primo}`; }
+  document.body.dataset.s = vista;
+  $('#msg').textContent = msg;
+  $('#info').textContent = `${nome} · stanza ${codice} · ${s.punti ?? 0} punti`;
+}
+
+function collega() {
+  peer ??= new window.Peer();
+  const vai = () => {
+    conn = peer.connect(PREFISSO + codice, { reliable: true });
+    conn.on('open', () => { conn.send({ tipo: 'ciao', nome }); mostra(); });
+    conn.on('data', (m) => {
+      if (m?.tipo !== 'stato') return;
+      const prima = stato;
+      stato = m;
+      if (m.stato === 'preso' && m.tuo && !(prima.stato === 'preso' && prima.tuo)) navigator.vibrate?.([80, 40, 200]);
+      if (m.stato === 'armato' && prima.stato !== 'armato') navigator.vibrate?.(40);
+      mostra();
+    });
+    conn.on('close', () => { mostra(); setTimeout(vai, 2000); }); // il banco si è ricaricato: si riprova
+  };
+  if (peer.open) vai(); else peer.on('open', vai);
+  peer.on('error', (e) => {
+    $('#msg').textContent = e.type === 'peer-unavailable' ? 'Stanza non trovata: controlla il codice o riapri il buzzer sul banco' : 'Problema di rete, riprovo…';
+    if (e.type === 'peer-unavailable') setTimeout(vai, 3000);
+  });
+  mostra();
+}
+
+$('#entra').onsubmit = (e) => {
+  e.preventDefault();
+  nome = $('#nome').value.trim();
+  codice = $('#stanza').value.trim().toUpperCase();
+  if (!nome || codice.length !== 4) return;
+  localStorage.setItem('tormentone.nome', nome);
+  history.replaceState(null, '', '#' + codice);
+  $('#entra').hidden = true;
+  $('#gioco').hidden = false;
+  collega();
+};
+
+// pointerdown: scatta al primo contatto del dito, senza aspettare che si alzi
+$('#pulsante').addEventListener('pointerdown', (e) => {
+  e.preventDefault();
+  if (conn?.open && stato.stato === 'armato' && !stato.escluso) conn.send({ tipo: 'buzz' });
+});
+
+if (nome && codice.length === 4) $('#entra').requestSubmit();

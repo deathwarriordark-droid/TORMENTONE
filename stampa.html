@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <title>TORMENTONE – Carte da stampare</title>
+  <!-- Tutte le carte pronte: stampa.html?base=<indirizzo del gioco>  (usata anche per generare il PDF) -->
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/carte.css">
+  <style>
+    body { margin: 0; background: #888; }
+    #stampa { display: block; }
+    @media screen { .foglio { margin: 10px auto; box-shadow: 0 4px 20px rgba(0, 0, 0, .4); } }
+  </style>
+</head>
+<body>
+  <div id="stampa">Preparo le carte…</div>
+  <script src="vendor/qrcode.js"></script>
+  <script type="module">
+    import { htmlFogli } from './js/admin/carte.js';
+    const p = new URLSearchParams(location.search);
+    const base = p.get('base') || new URL('index.html', location.href).href;
+    const brani = (await fetch('dati/brani.json', { cache: 'no-cache' }).then((r) => r.json()))
+      .filter((b) => b.youtubeId)
+      .sort((a, b) => a.anno - b.anno || a.artista.localeCompare(b.artista));
+    document.getElementById('stampa').innerHTML = htmlFogli(brani, { base, eco: p.has('eco') });
+    await document.fonts.ready;
+    document.title = `TORMENTONE – ${brani.length} carte`;
+  </script>
+</body>
+</html>

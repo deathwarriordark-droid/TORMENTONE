@@ -1,20 +1,14 @@
-// Genera i fogli A4 delle carte (fronte con QR, retro con soluzione) e apre la stampa.
-import { esc } from '../util.js';
+// Genera i fogli A4 delle carte: solo fronte con QR. La soluzione NON è stampata: si vede solo nell'app.
+import { esc, qrSvg } from '../util.js';
 
 const COLORE_DECENNIO = { 1950: '#ffd23f', 1960: '#ffd23f', 1970: '#ff8a3d', 1980: '#ff3d8b', 1990: '#a66bff', 2000: '#22e4ff', 2010: '#3dff9a', 2020: '#3dff9a' };
 const PER_FOGLIO = 9;
 
 export const urlCarta = (base, id) => `${base}#c/${id}`;
 
-function qrSvg(testo) {
-  const qr = window.qrcode(0, 'M');
-  qr.addData(testo);
-  qr.make();
-  return qr.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
-}
-
-const fronte = (b, base) => `<div class="carta fronte">
+const fronte = (b, base) => `<div class="carta fronte ${b.tipo === 'continua' ? 'continua' : ''}">
   <div class="marchio">TORMENTONE</div>
+  <div class="modo">${b.tipo === 'continua' ? '🎤 CONTINUA IL TESTO' : '🎵 INDOVINA LA CANZONE'}</div>
   <div class="qr">${qrSvg(urlCarta(base, b.id))}</div>
   <div><div class="cod">${b.id}</div><div class="hint">inquadra e ascolta</div></div>
 </div>`;
@@ -30,7 +24,7 @@ const retro = (b) => `<div class="carta retro" style="--colore-retro:${COLORE_DE
 const vuota = '<div class="carta vuota"></div>';
 
 /** Il retro di ogni riga è specchiato, così stampando fronte-retro (lato lungo) ogni soluzione finisce dietro al suo QR. */
-export function htmlFogli(lista, { base, eco = false, conRetro = true }) {
+export function htmlFogli(lista, { base, eco = false, conRetro = false }) {
   let h = '';
   for (let i = 0; i < lista.length; i += PER_FOGLIO) {
     const gruppo = lista.slice(i, i + PER_FOGLIO);

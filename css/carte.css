@@ -1,5 +1,6 @@
 /* Carte da stampare: 63 × 88 mm, 9 per foglio A4. Fronte = QR, retro = soluzione (specchiato per il fronte-retro). */
 #stampa { display: none; }
+.foglio, .carta, .carta * { box-sizing: border-box; }
 
 @media print {
   @page { size: A4; margin: 0; }
@@ -70,3 +71,9 @@
 .eco .fronte .marchio { color: #120a24; background: none; }
 .eco .fronte .qr { box-shadow: none; }
 .eco .retro { background: #fff; border: 1.2mm solid var(--colore-retro); }
+
+/* Modalità della carta */
+.fronte .modo { font-family: "Bungee", sans-serif; font-size: 2.8mm; letter-spacing: .2mm; padding: .8mm 2.5mm; border-radius: 99px; background: #ff3d8b; color: #fff; }
+.fronte.continua .modo { background: #ff8a3d; }
+.fronte.continua .qr { box-shadow: 0 0 0 .8mm #ff8a3d; }
+.eco .fronte .modo { background: none; color: #120a24; border: .3mm solid #120a24; }

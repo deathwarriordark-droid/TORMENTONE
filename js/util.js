@@ -49,3 +49,11 @@ export function coriandoli(n = 120) {
     setTimeout(() => c.remove(), 5500);
   }
 }
+
+/** QR in SVG scalabile (richiede vendor/qrcode.js caricato come script classico). */
+export function qrSvg(testo) {
+  const qr = window.qrcode(0, 'M');
+  qr.addData(testo);
+  qr.make();
+  return qr.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
+}

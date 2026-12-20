@@ -55,10 +55,11 @@ function disegnaTabella() {
   const lista = filtrati();
   const dop = doppioni();
   $('#conteggio').textContent = `${lista.length} di ${brani.length} · ${brani.filter((b) => b.daVerificare).length} da verificare`;
-  $('#tabella').innerHTML = `<thead><tr><th>Codice</th><th>Anno</th><th>Artista</th><th>Titolo</th><th>Tag</th><th>Video</th></tr></thead><tbody>${
+  $('#tabella').innerHTML = `<thead><tr><th>Codice</th><th>Anno</th><th>Artista</th><th>Titolo</th><th>Tag</th><th>Spezzone</th><th>Video</th></tr></thead><tbody>${
     lista.map((b) => `<tr data-id="${b.id}" class="${b.id === selId ? 'sel' : ''}">
       <td class="codice">${b.id}</td><td>${b.anno}</td><td>${esc(b.artista)}</td><td class="lungo">${esc(b.titolo)}${dop.get(chiave(b)) > 1 ? ' <span class="avviso" title="Possibile doppione">⚠</span>' : ''}</td>
       <td>${b.tag.map((t) => `<span class="tag">${esc(t)}</span>`).join('')}</td>
+      <td>${b.tipo === 'continua' ? '🎤' : '🎵'} ${b.inizio || 0}–${b.fine || (b.inizio || 0) + 15}"</td>
       <td>${!b.youtubeId ? '<span class="errore">manca</span>' : b.daVerificare ? '<span class="avviso">da verificare</span>' : '✔'}</td></tr>`).join('')}</tbody>`;
 }
 
@@ -84,11 +85,19 @@ function disegnaEditor() {
     <div class="riga"><button class="btn-piccolo" data-a="musicbrainz">📅 Controlla anno (MusicBrainz)</button><span id="mb" class="tenue"></span></div>
     <label>Tag (separati da virgola)<input data-campo="tag" value="${esc(b.tag.join(', '))}" placeholder="sanremo, estate, amore, rock…"></label>
     <label>Video YouTube (link o codice)<input data-campo="youtubeId" value="${esc(b.youtubeId)}"></label>
+    <button class="btn-piccolo" data-a="cercaYt">🔎 Cerca su YouTube</button>
+    <h3 style="margin:.4em 0 0">Spezzone della carta</h3>
+    <label>Modalità<select data-campo="tipo">
+      <option value="indovina" ${b.tipo !== 'continua' ? 'selected' : ''}>🎵 Indovina titolo e artista</option>
+      <option value="continua" ${b.tipo === 'continua' ? 'selected' : ''}>🎤 Continua il testo (si ferma prima della frase da cantare)</option>
+    </select></label>
     <div class="due">
-      <label>Parte dal secondo<input type="number" min="0" data-campo="inizio" value="${b.inizio || 0}"></label>
-      <button class="btn-piccolo" data-a="cercaYt" style="align-self:end">🔎 Cerca su YouTube</button>
+      <label>Inizio (secondi)<input type="number" min="0" data-campo="inizio" value="${b.inizio || 0}"></label>
+      <label>Fine (secondi)<input type="number" min="0" data-campo="fine" value="${b.fine || (b.inizio || 0) + 15}"></label>
     </div>
-    ${b.youtubeId ? `<iframe class="anteprima" src="https://www.youtube-nocookie.com/embed/${b.youtubeId}?start=${b.inizio || 0}" allow="autoplay; encrypted-media" allowfullscreen></iframe>` : '<p class="errore">Nessun video: senza video la carta non si può giocare.</p>'}
+    ${b.nota ? `<p class="tenue">🤖 ${esc(b.nota)}</p>` : ''}
+    ${b.youtubeId ? `<button class="btn-piccolo" data-a="provaSpezzone">▶ Prova lo spezzone (${(b.fine || (b.inizio || 0) + 15) - (b.inizio || 0)}")</button>
+      <iframe class="anteprima" id="anteprima" src="https://www.youtube-nocookie.com/embed/${b.youtubeId}?start=${b.inizio || 0}&end=${b.fine || (b.inizio || 0) + 15}" allow="autoplay; encrypted-media" allowfullscreen></iframe>` : '<p class="errore">Nessun video: senza video la carta non si può giocare.</p>'}
     <div class="riga">
       <button class="btn-ok" data-a="verificato" ${b.youtubeId ? '' : 'disabled'}>✔ Verificato</button>
       <button class="btn-no btn-piccolo" data-a="elimina">🗑 Elimina</button>
@@ -154,6 +163,10 @@ const AZ = {
     selId = $('#f-stato').value === 'verificare' ? lista[0]?.id ?? null : selId;
     disegna();
   },
+  provaSpezzone() {
+    const f = $('#anteprima');
+    if (f) f.src = f.src.replace(/&autoplay=1$/, '') + '&autoplay=1';
+  },
   cercaYt() {
     const b = brani.find((x) => x.id === selId);
     if (b) window.open(`https://www.youtube.com/results?search_query=${encodeURIComponent(`${b.artista} ${b.titolo}`)}`, '_blank');
@@ -191,9 +204,8 @@ const AZ = {
       <label class="riga"><input type="radio" name="quali" value="tutte"> Tutte quelle con video (${tutte.length})</label>
       <label class="colonna">Indirizzo del gioco (finisce nel QR)<input id="s-base" value="${esc(base)}"></label>
       <p id="s-avviso" class="avviso"></p>
-      <label class="riga"><input type="checkbox" id="s-retro" checked> Stampa anche il retro con la soluzione (fronte-retro, lato lungo)</label>
       <label class="riga"><input type="checkbox" id="s-eco"> Risparmia inchiostro (sfondo bianco)</label>
-      <p class="tenue">${Math.ceil(filtrate.length / 9)} fogli A4 per le filtrate (+ retro). Nella finestra di stampa scegli "Salva come PDF", margini "Nessuno", grafica di sfondo attiva.</p>
+      <p class="tenue">${Math.ceil(filtrate.length / 9)} fogli A4 per le filtrate, solo fronte: la soluzione si vede solo nell'app. Nella finestra di stampa scegli "Salva come PDF", margini "Nessuno", grafica di sfondo attiva.</p>
       <div class="riga"><button data-a="chiudiModale">Annulla</button><span class="spazio"></span><button class="btn-pri" data-a="stampa">🖨️ Genera e stampa</button></div>
     </div>`;
     const avvisa = () => {
@@ -210,7 +222,7 @@ const AZ = {
     const tutte = document.querySelector('input[name="quali"]:checked').value === 'tutte';
     const lista = (tutte ? [...brani] : filtrati()).filter((b) => b.youtubeId);
     if (!lista.length) return toast('Nessuna carta da stampare');
-    const opz = { base, eco: $('#s-eco').checked, conRetro: $('#s-retro').checked };
+    const opz = { base, eco: $('#s-eco').checked };
     $('#modale').innerHTML = '';
     stampaCarte(lista, opz);
   },
@@ -229,7 +241,7 @@ document.addEventListener('input', (e) => {
     const b = brani.find((x) => x.id === selId);
     if (!b) return;
     const k = el.dataset.campo;
-    if (k === 'anno' || k === 'inizio') b[k] = Number(el.value) || 0;
+    if (k === 'anno' || k === 'inizio' || k === 'fine') b[k] = Number(el.value) || 0;
     else if (k === 'tag') b.tag = el.value.split(',').map((t) => t.trim().toLowerCase()).filter(Boolean);
     else if (k === 'youtubeId') { b.youtubeId = idYoutube(el.value); b.daVerificare = true; }
     else b[k] = el.value;
@@ -242,7 +254,7 @@ document.addEventListener('input', (e) => {
 document.addEventListener('change', (e) => {
   if (e.target.closest('.filtri')) disegnaTabella();
   // ricarica l'anteprima quando cambia il video o il secondo di partenza
-  if (e.target.matches('[data-campo="youtubeId"], [data-campo="inizio"], [data-campo="lingua"]')) disegnaEditor();
+  if (e.target.matches('[data-campo="youtubeId"], [data-campo="inizio"], [data-campo="fine"], [data-campo="tipo"], [data-campo="lingua"]')) disegnaEditor();
 });
 
 (async function avvio() {
