@@ -54,6 +54,7 @@ function collega() {
     conn.on('close', () => { mostra(); setTimeout(vai, 2000); }); // il banco si è ricaricato: si riprova
   };
   if (peer.open) vai(); else peer.on('open', vai);
+  peer.on('disconnected', () => { try { peer.reconnect(); } catch { /* chiuso */ } }); // come il banco
   peer.on('error', (e) => {
     $('#msg').textContent = e.type === 'peer-unavailable' ? 'Stanza non trovata: controlla il codice o riapri il buzzer sul banco' : 'Problema di rete, riprovo…';
     if (e.type === 'peer-unavailable') setTimeout(vai, 3000);
