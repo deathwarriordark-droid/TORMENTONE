@@ -154,6 +154,7 @@ const COLORI_PEDINE = ['#e6006e', '#d98a00', '#0098c7', '#13a35a', '#7b3fe4', '#
 const logoColori = () => '<div class="logo-stampa">T<span class="o"></span>RMENT<span class="o"></span>NE</div>';
 
 const MALUS_SU = [7, 13, 18, 24, 29, 34, 38, 43, 47]; // caselle Malus del percorso
+const IMPREVISTI_SU = [4, 9, 15, 21, 27, 32, 41, 45]; // caselle Imprevisto: si pesca una carta Imprevisto
 
 /** Foglio A4 del percorso dei punti (serpentina 0–50) per pedine proprie. Poco inchiostro: fondo bianco, colori solo sui bordi. */
 export function fogliPunteggio(base, espansioni = []) {
@@ -167,13 +168,15 @@ export function fogliPunteggio(base, espansioni = []) {
     const c = n % COL;
     const col = r % 2 === 0 ? c + 1 : COL - c; // serpentina
     const malus = MALUS_SU.includes(n);
-    const cls = n === 0 ? 'via' : n === MAX ? 'arrivo' : malus ? 'malus' : n % 10 === 0 ? 'dieci' : '';
-    const testo = n === 0 ? 'VIA' : n === MAX ? '🏆 50' : malus ? `${n}<small>⚠️ MALUS</small>` : n;
+    const imprevisto = IMPREVISTI_SU.includes(n);
+    const cls = n === 0 ? 'via' : n === MAX ? 'arrivo' : malus ? 'malus' : imprevisto ? 'imprevisto' : n % 10 === 0 ? 'dieci' : '';
+    const testo = n === 0 ? 'VIA' : n === MAX ? '🏆 50' : malus ? `${n}<small>⚠️ MALUS</small>` : imprevisto ? `${n}<small>🎲 IMPREVISTO</small>` : n;
     return `<div class="pt-cas ${cls}" style="grid-row:${r + 1};grid-column:${col};--c:${COLORI_PEDINE[n % 6]}">${testo}</div>`;
   }).join('');
   return `<div class="foglio punteggio">
     <div class="pt-testa">${logoColori()}<div class="pt-sotto">Segnapunti · ogni punto la pedina avanza di una casella ·
-      chi si ferma su <b>⚠️ MALUS</b> pesca una carta Malus e la gioca alla prossima carta musicale</div></div>
+      su <b>⚠️ MALUS</b> si pesca una carta Malus e si gioca alla prossima carta musicale ·
+      su <b>🎲 IMPREVISTO</b> si pesca un imprevisto e si applica subito</div></div>
     <div class="pt-griglia">${caselle}</div>
     <div class="pt-modi-tit">🧭 Modalità: il game master inquadra un QR con il lettore per cambiare modo di giocare</div>
     <div class="pt-modi" style="grid-template-columns:repeat(${Math.max(6, Math.ceil(modi.length / 2))}, 1fr)">${modi.map(([k, m]) => `<div class="pt-modo">
