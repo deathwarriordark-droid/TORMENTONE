@@ -42,9 +42,9 @@ export function cartaSol(id, extra = '') {
   const flip = ultimaGirata !== id;
   ultimaGirata = id;
   return `<div class="carta-sol ${flip ? 'flip' : ''}">
-    <div class="anno">${b.anno}</div>
-    <div class="artista">${esc(b.artista)}</div>
-    <div class="titolo">${esc(b.titolo)}</div>${extra}
+    <div class="sol-etichetta">🎵 Titolo</div><div class="titolo">${esc(b.titolo)}</div>
+    <div class="sol-etichetta">🎤 Cantante</div><div class="artista">${esc(b.artista)}</div>
+    <div class="anno">📅 ${b.anno}</div>${extra}
   </div>`;
 }
 
