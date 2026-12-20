@@ -8,7 +8,7 @@ import { accendiCamera, cercaCarta, fermaRicerca, cameraAccesa } from './scanner
 import { MODI, modoDaTesto, pannelloModo, suonaInModo } from './modi.js';
 import {
   B as BZ, onBuzzer, apriStanza, chiudiStanza, arma, disarma, giusto, sbagliato,
-  azzeraPunti, cambiaPunti, rimuoviGiocatore, svuotaRegistro, salvaPunti, urlGiocatore,
+  azzeraPunti, cambiaPunti, rimuoviGiocatore, svuotaRegistro, salvaPunti, urlGiocatore, aggiornaSchermi,
 } from './buzzer.js';
 
 const DURATA = 15;
@@ -19,9 +19,10 @@ let render = () => {};
 let vai = () => {};
 
 /** Stato del lettore (in memoria: dopo una ricarica si riparte con "Inizia a giocare"). */
-const L = { attivo: false, fase: 'scan', id: null, rivelato: false, passo: 0, mostra: false, livello: localStorage.getItem('tormentone.livello') || 'medio', camera: true,
-  modo: MODI[localStorage.getItem('tormentone.modo')] ? localStorage.getItem('tormentone.modo') : 'CLASSICA' };
-const modo = () => MODI[L.modo];
+export const L = { attivo: false, fase: 'scan', id: null, rivelato: false, passo: 0, mostra: false, livello: localStorage.getItem('tormentone.livello') || 'medio', camera: true,
+  modo: MODI[localStorage.getItem('tormentone.modo')] ? localStorage.getItem('tormentone.modo') : 'CLASSICA',
+  senzaGM: localStorage.getItem('tormentone.senzagm') === '1' }; // senzaGM: scelta multipla sul telefono (js/strumenti.js)
+export const modo = () => MODI[L.modo];
 
 // ---------- audio della carta ----------
 function spezzone(b, livello = L.livello) {
@@ -86,7 +87,8 @@ function letto(testo) {
 }
 
 const rigaModo = () => `<div class="riga centro modo-attivo">Modalità: <b>${modo().icona} ${esc(modo().nome)}</b>
-  ${L.modo === 'CLASSICA' ? '' : '<button class="btn-piccolo" data-a="modoClassica">↺ Classica</button>'}</div>`;
+  ${L.modo === 'CLASSICA' ? '' : '<button class="btn-piccolo" data-a="modoClassica">↺ Classica</button>'}
+  <button class="btn-piccolo toggle ${L.senzaGM ? 'on' : ''}" data-a="senzaGM" title="Chi si prenota sceglie tra 4 risposte sul suo telefono">🤖 Senza game master</button></div>`;
 
 // ---------- buzzer: eventi ----------
 onBuzzer((ev) => {
@@ -105,7 +107,7 @@ function pannelloBuzzer({ apri = false } = {}) {
       ${c.nome === BZ.primo ? '<span class="tag-risp">risponde</span>' : ''}</li>`).join('');
   let stato;
   if (BZ.stato === 'preso') {
-    stato = `<div class="buzz-stato preso">🙋 <b>${esc(BZ.primo)}</b> risponde!</div>
+    stato = `<div class="buzz-stato preso">🙋 <b>${esc(BZ.primo)}</b> ${L.senzaGM ? 'sceglie sul suo telefono…' : 'risponde!'}</div>
       <div class="riga centro"><button class="btn-no btn-grande" data-a="buzzSbagliato">✘ Sbagliato</button><button class="btn-ok btn-grande" data-a="buzzGiusto">✔ Giusto +1</button></div>`;
   } else if (BZ.stato === 'armato') {
     stato = `<div class="buzz-stato armato">🔔 Prenotatevi!</div>`;
@@ -119,6 +121,7 @@ function pannelloBuzzer({ apri = false } = {}) {
     <details ${apri ? 'open' : ''}><summary>📱 Stanza <b class="codice-stanza">${BZ.codice}</b> · ${nomi.length} giocatori</summary>
       <div class="stanza"><div class="qr-stanza">${qrSvg(urlGiocatore())}</div>
         <p class="centro">Inquadrate il QR oppure aprite<br><b>${esc(urlGiocatore().replace(/#.*/, ''))}</b><br>e scrivete il codice <b>${BZ.codice}</b></p>
+        <p class="centro small">📺 Schermo TV: sulla TV o sul PC aprite <b>${esc(urlGiocatore().replace(/buzz\.html#.*/, 'tv.html'))}</b> con lo stesso codice</p>
         <button class="btn-piccolo" data-a="buzzChiudi">Chiudi stanza</button></div>
     </details>
     ${registroHtml()}
@@ -203,8 +206,8 @@ function vBuzzer() {
 }
 
 // ---------- timer ----------
-const T = { durata: 30, fine: null, resto: 30000, suonato: false };
-const restoTimer = () => (T.fine ? Math.max(0, T.fine - Date.now()) : T.resto);
+export const T = { durata: 30, fine: null, resto: 30000, suonato: false };
+export const restoTimer = () => (T.fine ? Math.max(0, T.fine - Date.now()) : T.resto);
 
 function vTimer() {
   const preset = [10, 15, 30, 45, 60, 90, 120].map((s) =>
@@ -243,7 +246,8 @@ function vPunti() {
     <p class="centro tenue">Giocatori o squadre. Chi si collega al buzzer compare da solo; ✔ nel buzzer aggiunge 1 punto.</p>
     <ol class="classifica punti">${righe || '<p class="centro tenue">Nessuno ancora: aggiungi un nome.</p>'}</ol>
     <form class="riga centro" data-form="nuovoNome"><input maxlength="16" placeholder="Nome giocatore o squadra"><button class="btn-pri">Aggiungi</button></form>
-    <div class="riga centro"><button class="btn-piccolo" data-a="puntiAzzera">Azzera tutti i punti</button></div></div>`;
+    <div class="riga centro"><button class="btn-piccolo" data-a="puntiAzzera">Azzera tutti i punti</button>
+      <button class="btn-giallo" data-a="vai" data-s="fine">🏁 Fine serata</button></div></div>`;
 }
 
 export const SCHERMI = { lettore: vLettore, buzzer: vBuzzer, timer: vTimer, punti: vPunti };
@@ -257,6 +261,7 @@ export function dopoRender(schermo) {
     fermaRicerca();
   }
   tickTimer();
+  aggiornaSchermi();
 }
 
 // ---------- azioni ----------

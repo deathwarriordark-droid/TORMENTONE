@@ -5,6 +5,7 @@ import { $, esc, toast, coriandoli, idDaTesto } from './util.js';
 import { apriStanza } from './buzzer.js';
 import { SCHERMI, AZ_KIT, initKit, apriCarta, scegliModo, playLettore, dopoRender, inviaForm } from './kit.js';
 import { modoDaTesto } from './modi.js';
+import './strumenti.js'; // fine serata, schermo TV, senza game master
 import * as audio from './audio.js';
 import { suoni } from './suoni.js';
 import { avviaTimer, fermaTimer, pausaTimer, riprendiTimer, tick, onScaduto } from './timer.js';

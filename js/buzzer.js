@@ -4,11 +4,13 @@
 // automaticamente al successivo in coda. Ogni giro finisce nel registro del game master.
 // Nessun account: il server pubblico di PeerJS serve solo a far incontrare i telefoni.
 import { ALFA } from './util.js';
+import { registraUscita, registraEsito } from './statistiche.js';
 
 const PREFISSO = 'tormentone-buzz-';
 let peer = null;
-let ascoltatore = () => {};
-const conns = new Map(); // conn.peer -> { conn, nome }
+const ascoltatori = [];
+let fonteTv = () => ({}); // stato in più per gli schermi TV (lettore, timer, soluzione dopo il Rivela)
+const conns = new Map(); // conn.peer -> { conn, nome, schermo }
 const leggi = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 
 export const B = {
@@ -24,18 +26,38 @@ export const B = {
   errore: '',
 };
 
-export const onBuzzer = (f) => { ascoltatore = f; };
-const avvisa = (evento) => ascoltatore(evento);
+export const onBuzzer = (f) => { ascoltatori.push(f); };
+const avvisa = (evento, dati) => ascoltatori.forEach((f) => f(evento, dati));
+export const impostaFonteTv = (f) => { fonteTv = f; };
 export const salvaPunti = () => localStorage.setItem('tormentone.punti-buzz', JSON.stringify(B.punti));
-const salvaRegistro = () => localStorage.setItem('tormentone.registro', JSON.stringify(B.registro.slice(0, 60)));
+const salvaRegistro = () => localStorage.setItem('tormentone.registro', JSON.stringify(B.registro.slice(0, 300)));
 
 export const giocatori = () => [...new Set([...conns.values()].map((c) => c.nome).filter(Boolean))];
 const giroCorrente = () => B.registro[0];
 
 function invia(conn, msg) { try { conn.open && conn.send(msg); } catch { /* telefono uscito */ } }
 
+/** Stato per gli schermi TV: niente soluzione qui, la aggiunge fonteTv solo dopo il Rivela. */
+function statoTv() {
+  return { tipo: 'tv', codice: B.codice, stato: B.stato, primo: B.primo, coda: B.coda, esclusi: [...B.esclusi],
+    punti: B.punti, giocatori: giocatori().length, ...fonteTv() };
+}
+
+/** Manda lo stato solo agli schermi TV (dopo ogni ridisegno del banco). */
+export function aggiornaSchermi() {
+  let msg = null;
+  for (const { conn, schermo } of conns.values()) if (schermo) invia(conn, (msg ??= statoTv()));
+}
+
+/** Messaggio a un solo giocatore (per nome). */
+export function inviaA(nome, msg) {
+  for (const g of conns.values()) if (g.nome === nome) invia(g.conn, msg);
+}
+
 function trasmetti() {
-  for (const { conn, nome } of conns.values()) {
+  aggiornaSchermi();
+  for (const { conn, nome, schermo } of conns.values()) {
+    if (schermo) continue;
     const pos = B.coda.findIndex((c) => c.nome === nome);
     invia(conn, {
       tipo: 'stato', stato: B.stato, primo: B.primo, tuo: B.primo === nome, escluso: B.esclusi.has(nome),
@@ -76,6 +98,15 @@ export function chiudiStanza() {
 function ricevi(conn, m) {
   const g = conns.get(conn.peer);
   if (!g || !m) return;
+  if (m.tipo === 'ciao' && m.ruolo === 'schermo') {
+    g.schermo = true;
+    aggiornaSchermi();
+    return;
+  }
+  if (m.tipo === 'scelta') { // risposta a scelta multipla (modalità senza game master)
+    if (g.nome && g.nome === B.primo && B.stato === 'preso') avvisa('scelta', { nome: g.nome, i: m.i });
+    return;
+  }
   if (m.tipo === 'ciao') {
     g.nome = String(m.nome || 'Giocatore').slice(0, 16);
     B.punti[g.nome] ??= 0;
@@ -107,6 +138,7 @@ export function arma({ nuovaCarta = false, carta = null } = {}) {
     B.coda = [];
     B.registro.unshift({ carta, ora: Date.now(), coda: [], esiti: [] });
     salvaRegistro();
+    registraUscita(carta);
   }
   B.stato = 'armato';
   B.primo = null;
@@ -123,8 +155,10 @@ export function disarma() {
 }
 
 function esito(ok) {
-  giroCorrente()?.esiti.push({ nome: B.primo, ok });
+  const giro = giroCorrente();
+  giro?.esiti.push({ nome: B.primo, ok });
   salvaRegistro();
+  registraEsito(giro?.carta, ok, B.coda.find((c) => c.nome === B.primo)?.ms);
 }
 
 /** Risposta giusta: punto e buzzer fermo fino alla prossima carta. */
