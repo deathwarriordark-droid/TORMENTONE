@@ -14665,5 +14665,3280 @@
     49
    ]
   }
+ },
+ {
+  "id": "3Q4QG",
+  "titolo": "Mondo",
+  "artista": "Cesare Cremonini e Jovanotti",
+  "anno": 2010,
+  "lingua": "it",
+  "tag": [],
+  "youtubeId": "gRV-GiinWdA",
+  "inizio": 77,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 92,
+  "nota": "dati testo mancanti, finestra prima del picco più riascoltato",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    84,
+    99
+   ],
+   "medio": [
+    77,
+    92
+   ],
+   "difficile": [
+    77,
+    83
+   ]
+  }
+ },
+ {
+  "id": "K49Z9",
+  "titolo": "Eh già",
+  "artista": "Vasco Rossi",
+  "anno": 2011,
+  "lingua": "it",
+  "tag": [
+   "rock"
+  ],
+  "youtubeId": "1CydZtP_XlA",
+  "inizio": 73,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 86,
+  "nota": "pre-ritornello incalzante, si canta il verso più famoso",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    66,
+    86
+   ],
+   "medio": [
+    73,
+    86
+   ],
+   "difficile": [
+    80,
+    86
+   ]
+  }
+ },
+ {
+  "id": "6S3Y8",
+  "titolo": "Pronto a correre",
+  "artista": "Marco Mengoni",
+  "anno": 2013,
+  "lingua": "it",
+  "tag": [],
+  "youtubeId": "ZvrJafIrgIA",
+  "inizio": 56,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 69,
+  "nota": "pre-ritornello, si canta l'attacco del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    49,
+    69
+   ],
+   "medio": [
+    56,
+    69
+   ],
+   "difficile": [
+    63,
+    69
+   ]
+  }
+ },
+ {
+  "id": "APQJJ",
+  "titolo": "Magnifico",
+  "artista": "Fedez e Francesca Michielin",
+  "anno": 2014,
+  "lingua": "it",
+  "tag": [
+   "rap"
+  ],
+  "youtubeId": "RELQXv8m_cc",
+  "inizio": 53,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 67,
+  "nota": "strofa rap che porta al ritornello, tempi incerti",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    65,
+    80
+   ],
+   "medio": [
+    53,
+    67
+   ],
+   "difficile": [
+    53,
+    59
+   ]
+  }
+ },
+ {
+  "id": "T8N56",
+  "titolo": "L'estate addosso",
+  "artista": "Jovanotti",
+  "anno": 2015,
+  "lingua": "it",
+  "tag": [
+   "estate"
+  ],
+  "youtubeId": "VHcAusNO3L4",
+  "inizio": 47,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 60,
+  "nota": "seconda parte della strofa, si canta l'attacco del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    40,
+    60
+   ],
+   "medio": [
+    47,
+    60
+   ],
+   "difficile": [
+    54,
+    60
+   ]
+  }
+ },
+ {
+  "id": "VJF2P",
+  "titolo": "Cosa mi manchi a fare",
+  "artista": "Calcutta",
+  "anno": 2015,
+  "lingua": "it",
+  "tag": [
+   "indie"
+  ],
+  "youtubeId": "NVi82wB1_Is",
+  "inizio": 13,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 27,
+  "nota": "prima strofa, si canta l'attacco del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    7,
+    27
+   ],
+   "medio": [
+    13,
+    27
+   ],
+   "difficile": [
+    21,
+    27
+   ]
+  }
+ },
+ {
+  "id": "XEJA7",
+  "titolo": "Volare",
+  "artista": "Fabio Rovazzi e Gianni Morandi",
+  "anno": 2017,
+  "lingua": "it",
+  "tag": [
+   "estate"
+  ],
+  "youtubeId": "MtJ0lrIGSAE",
+  "inizio": 117,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 132,
+  "nota": "dati testo mancanti, finestra prima del picco più riascoltato",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    124,
+    139
+   ],
+   "medio": [
+    117,
+    132
+   ],
+   "difficile": [
+    117,
+    123
+   ]
+  }
+ },
+ {
+  "id": "QW47F",
+  "titolo": "L'esercito del selfie",
+  "artista": "Takagi & Ketra, Lorenzo Fragola e Arisa",
+  "anno": 2017,
+  "lingua": "it",
+  "tag": [
+   "estate",
+   "dance"
+  ],
+  "youtubeId": "FQkaH5ppFek",
+  "inizio": 35,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 50,
+  "nota": "dati testo mancanti, finestra prima del picco più riascoltato",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    42,
+    57
+   ],
+   "medio": [
+    35,
+    50
+   ],
+   "difficile": [
+    35,
+    41
+   ]
+  }
+ },
+ {
+  "id": "7QMFZ",
+  "titolo": "Barrio",
+  "artista": "Mahmood",
+  "anno": 2019,
+  "lingua": "it",
+  "tag": [],
+  "youtubeId": "7Fmpz-wIkPY",
+  "inizio": 37,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 50,
+  "nota": "pre-ritornello, si canta la frase col titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    30,
+    50
+   ],
+   "medio": [
+    37,
+    50
+   ],
+   "difficile": [
+    44,
+    50
+   ]
+  }
+ },
+ {
+  "id": "JQ6JR",
+  "titolo": "Per un milione",
+  "artista": "Boomdabash",
+  "anno": 2019,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "fL1rrLus1_8",
+  "inizio": 45,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 58,
+  "nota": "fine strofa, si canta il ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    38,
+    58
+   ],
+   "medio": [
+    45,
+    58
+   ],
+   "difficile": [
+    52,
+    58
+   ]
+  }
+ },
+ {
+  "id": "9MVS9",
+  "titolo": "Jambo",
+  "artista": "Takagi & Ketra, Giusy Ferreri e Omi",
+  "anno": 2019,
+  "lingua": "it",
+  "tag": [
+   "estate",
+   "dance"
+  ],
+  "youtubeId": "8OgCPfZXvnc",
+  "inizio": 70,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 85,
+  "nota": "dati testo e picchi mancanti, 30% della durata",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    70,
+    90
+   ],
+   "medio": [
+    70,
+    85
+   ],
+   "difficile": [
+    70,
+    76
+   ]
+  }
+ },
+ {
+  "id": "2M3BQ",
+  "titolo": "Io sì (Seen)",
+  "artista": "Laura Pausini",
+  "anno": 2020,
+  "lingua": "it",
+  "tag": [
+   "amore"
+  ],
+  "youtubeId": "imjSm7FNmwE",
+  "inizio": 24,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 38,
+  "nota": "strofa che porta al ritornello, prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    11,
+    26
+   ],
+   "medio": [
+    24,
+    38
+   ],
+   "difficile": [
+    24,
+    30
+   ]
+  }
+ },
+ {
+  "id": "R74P9",
+  "titolo": "Dieci",
+  "artista": "Annalisa",
+  "anno": 2021,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "dVLen7OOG38",
+  "inizio": 27,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 40,
+  "nota": "pre-ritornello, si canta l'attacco del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    20,
+    40
+   ],
+   "medio": [
+    27,
+    40
+   ],
+   "difficile": [
+    34,
+    40
+   ]
+  }
+ },
+ {
+  "id": "UUCUS",
+  "titolo": "Mai dire mai (La locura)",
+  "artista": "Willie Peyote",
+  "anno": 2021,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "rap"
+  ],
+  "youtubeId": "fJtnqQ1RTg4",
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 41,
+  "nota": "fine strofa, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    39,
+    54
+   ],
+   "medio": [
+    26,
+    41
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
+ },
+ {
+  "id": "P6NQU",
+  "titolo": "Glicine",
+  "artista": "Noemi",
+  "anno": 2021,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "WuXm-dk8jQo",
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 54,
+  "nota": "pre-ritornello, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    17,
+    32
+   ],
+   "medio": [
+    40,
+    54
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
+ },
+ {
+  "id": "B654X",
+  "titolo": "Coraline",
+  "artista": "Måneskin",
+  "anno": 2021,
+  "lingua": "it",
+  "tag": [
+   "rock"
+  ],
+  "youtubeId": "VE8805uLrxA",
+  "inizio": 54,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 69,
+  "nota": "strofa senza il nome del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    54,
+    69
+   ],
+   "difficile": [
+    54,
+    60
+   ]
+  }
+ },
+ {
+  "id": "HXGVS",
+  "titolo": "Paraocchi",
+  "artista": "Blanco",
+  "anno": 2021,
+  "lingua": "it",
+  "tag": [],
+  "youtubeId": "R3tkPQWlHEI",
+  "inizio": 25,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 38,
+  "nota": "strofa, si canta l'attacco del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    18,
+    38
+   ],
+   "medio": [
+    25,
+    38
+   ],
+   "difficile": [
+    32,
+    38
+   ]
+  }
+ },
+ {
+  "id": "AUDAP",
+  "titolo": "Ogni volta è così",
+  "artista": "Emma",
+  "anno": 2022,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "KCzZStAiFTE",
+  "inizio": 17,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 30,
+  "nota": "prima strofa, si canta la frase col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    10,
+    30
+   ],
+   "medio": [
+    17,
+    30
+   ],
+   "difficile": [
+    24,
+    30
+   ]
+  }
+ },
+ {
+  "id": "VB7RV",
+  "titolo": "Alba",
+  "artista": "Ultimo",
+  "anno": 2023,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "YFTqKB7STUw",
+  "inizio": 36,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 51,
+  "nota": "pre-ritornello senza le parole del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    155,
+    170
+   ],
+   "medio": [
+    36,
+    51
+   ],
+   "difficile": [
+    36,
+    42
+   ]
+  }
+ },
+ {
+  "id": "NSBWR",
+  "titolo": "Parole dette male",
+  "artista": "Giorgia",
+  "anno": 2023,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "SQAy5fLh8C4",
+  "inizio": 28,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 41,
+  "nota": "pre-ritornello, si canta l'attacco del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    21,
+    41
+   ],
+   "medio": [
+    28,
+    41
+   ],
+   "difficile": [
+    35,
+    41
+   ]
+  }
+ },
+ {
+  "id": "EXFKM",
+  "titolo": "Made in Italy",
+  "artista": "Rosa Chemical",
+  "anno": 2023,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "dance"
+  ],
+  "youtubeId": "UQuoY73tUsw",
+  "inizio": 14,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 27,
+  "nota": "prima strofa, si canta la frase più nota del pre-ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    7,
+    27
+   ],
+   "medio": [
+    14,
+    27
+   ],
+   "difficile": [
+    21,
+    27
+   ]
+  }
+ },
+ {
+  "id": "HNU7Q",
+  "titolo": "L'addio",
+  "artista": "Coma_Cose",
+  "anno": 2023,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "indie"
+  ],
+  "youtubeId": "EkYOc7n1dfA",
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 55,
+  "nota": "fine strofa e attacco del pre-ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    52,
+    67
+   ],
+   "medio": [
+    40,
+    55
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
+ },
+ {
+  "id": "W7FEK",
+  "titolo": "Fragili",
+  "artista": "Il Tre",
+  "anno": 2024,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "rap"
+  ],
+  "youtubeId": "y5QwrT_EobE",
+  "inizio": 22,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 36,
+  "nota": "fine strofa, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    39,
+    54
+   ],
+   "medio": [
+    22,
+    36
+   ],
+   "difficile": [
+    22,
+    28
+   ]
+  }
+ },
+ {
+  "id": "PK534",
+  "titolo": "Ti muovi",
+  "artista": "Diodato",
+  "anno": 2024,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "W8EayE3KdOE",
+  "inizio": 52,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 66,
+  "nota": "pre-ritornello, prima del titolo, tempi incerti",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    71,
+    86
+   ],
+   "medio": [
+    52,
+    66
+   ],
+   "difficile": [
+    52,
+    58
+   ]
+  }
+ },
+ {
+  "id": "QPFA4",
+  "titolo": "Diamanti grezzi",
+  "artista": "Clara",
+  "anno": 2024,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "XoeS9zTGFmg",
+  "inizio": 31,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 45,
+  "nota": "pre-ritornello, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    20,
+    35
+   ],
+   "medio": [
+    31,
+    45
+   ],
+   "difficile": [
+    31,
+    37
+   ]
+  }
+ },
+ {
+  "id": "UNKXP",
+  "titolo": "Altrove",
+  "artista": "Ultimo",
+  "anno": 2024,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "IpF9WqUS2S0",
+  "inizio": 36,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 51,
+  "nota": "strofa e ponte, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    23,
+    38
+   ],
+   "medio": [
+    36,
+    51
+   ],
+   "difficile": [
+    36,
+    42
+   ]
+  }
+ },
+ {
+  "id": "4KMGS",
+  "titolo": "La cura per me",
+  "artista": "Giorgia",
+  "anno": 2025,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "_unsqUQMBPI",
+  "inizio": 51,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 66,
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    24,
+    39
+   ],
+   "medio": [
+    51,
+    66
+   ],
+   "difficile": [
+    51,
+    57
+   ]
+  }
+ },
+ {
+  "id": "8SF66",
+  "titolo": "Quando sarai piccola",
+  "artista": "Simone Cristicchi",
+  "anno": 2025,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "cantautori"
+  ],
+  "youtubeId": "WUi3iBgS6QQ",
+  "inizio": 27,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 42,
+  "nota": "fine strofa, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    40,
+    55
+   ],
+   "medio": [
+    27,
+    42
+   ],
+   "difficile": [
+    27,
+    33
+   ]
+  }
+ },
+ {
+  "id": "S3A4R",
+  "titolo": "Chiamo io chiami tu",
+  "artista": "Gaia",
+  "anno": 2025,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "dance"
+  ],
+  "youtubeId": "epW5OfKpQOo",
+  "inizio": 35,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 48,
+  "nota": "pre-ritornello, si canta la frase col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    28,
+    48
+   ],
+   "medio": [
+    35,
+    48
+   ],
+   "difficile": [
+    42,
+    48
+   ]
+  }
+ },
+ {
+  "id": "RXW9W",
+  "titolo": "La tana del granchio",
+  "artista": "Bresh",
+  "anno": 2025,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "indie"
+  ],
+  "youtubeId": "qupgOiZJYEA",
+  "inizio": 44,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 59,
+  "nota": "fine strofa, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    57,
+    72
+   ],
+   "medio": [
+    44,
+    59
+   ],
+   "difficile": [
+    44,
+    50
+   ]
+  }
+ },
+ {
+  "id": "3SH9B",
+  "titolo": "Lentamente",
+  "artista": "Irama",
+  "anno": 2025,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "fIqxYeDxbIc",
+  "inizio": 53,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 66,
+  "nota": "pre-ritornello, si canta l'attacco del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    46,
+    66
+   ],
+   "medio": [
+    53,
+    66
+   ],
+   "difficile": [
+    60,
+    66
+   ]
+  }
+ },
+ {
+  "id": "QDAY5",
+  "titolo": "Credimi ancora",
+  "artista": "Marco Mengoni",
+  "anno": 2010,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "Tn69DPc1VZY",
+  "inizio": 27,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 40,
+  "nota": "strofa, si canta l'attacco del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    20,
+    40
+   ],
+   "medio": [
+    27,
+    40
+   ],
+   "difficile": [
+    34,
+    40
+   ]
+  }
+ },
+ {
+  "id": "JPU72",
+  "titolo": "Tranne te",
+  "artista": "Fabri Fibra",
+  "anno": 2010,
+  "lingua": "it",
+  "tag": [
+   "rap"
+  ],
+  "youtubeId": "-T0wpA4I040",
+  "inizio": 170,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 185,
+  "nota": "strofa rap senza titolo, tempi incerti",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    80,
+    95
+   ],
+   "medio": [
+    170,
+    185
+   ],
+   "difficile": [
+    170,
+    176
+   ]
+  }
+ },
+ {
+  "id": "WUMWJ",
+  "titolo": "Un colpo all'anima",
+  "artista": "Ligabue",
+  "anno": 2010,
+  "lingua": "it",
+  "tag": [
+   "rock"
+  ],
+  "youtubeId": "TIfoWnH7QhQ",
+  "inizio": 56,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 71,
+  "nota": "fine strofa, prima del ritornello, tempi incerti",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    71,
+    86
+   ],
+   "medio": [
+    56,
+    71
+   ],
+   "difficile": [
+    56,
+    62
+   ]
+  }
+ },
+ {
+  "id": "RPW75",
+  "titolo": "Sono solo parole",
+  "artista": "Noemi",
+  "anno": 2012,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "amore"
+  ],
+  "youtubeId": "G864l5Lphf4",
+  "inizio": 60,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 73,
+  "nota": "fine strofa, si canta la frase col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    53,
+    73
+   ],
+   "medio": [
+    60,
+    73
+   ],
+   "difficile": [
+    67,
+    73
+   ]
+  }
+ },
+ {
+  "id": "ANMMV",
+  "titolo": "Sotto casa",
+  "artista": "Max Gazzè",
+  "anno": 2013,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "Ej0ME8xdiF8",
+  "inizio": 45,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 58,
+  "nota": "fine strofa, si canta l'attacco del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    38,
+    58
+   ],
+   "medio": [
+    45,
+    58
+   ],
+   "difficile": [
+    52,
+    58
+   ]
+  }
+ },
+ {
+  "id": "Q5SW7",
+  "titolo": "A bocca chiusa",
+  "artista": "Daniele Silvestri",
+  "anno": 2013,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "cantautori"
+  ],
+  "youtubeId": "xpdsirdCxj8",
+  "inizio": 36,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 51,
+  "nota": "strofa centrale, lontana dal titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    4,
+    19
+   ],
+   "medio": [
+    36,
+    51
+   ],
+   "difficile": [
+    36,
+    42
+   ]
+  }
+ },
+ {
+  "id": "834FE",
+  "titolo": "La canzone mononota",
+  "artista": "Elio e le Storie Tese",
+  "anno": 2013,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "lRq0TzYBris",
+  "inizio": 17,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 32,
+  "nota": "prima strofa, si ferma prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    148,
+    163
+   ],
+   "medio": [
+    17,
+    32
+   ],
+   "difficile": [
+    17,
+    23
+   ]
+  }
+ },
+ {
+  "id": "54M4D",
+  "titolo": "Scintille",
+  "artista": "Annalisa",
+  "anno": 2013,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "iePdJ3CZGIs",
+  "inizio": 21,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 35,
+  "nota": "seconda parte strofa, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    19,
+    34
+   ],
+   "medio": [
+    21,
+    35
+   ],
+   "difficile": [
+    21,
+    27
+   ]
+  }
+ },
+ {
+  "id": "836MY",
+  "titolo": "Cigno nero",
+  "artista": "Fedez e Francesca Michielin",
+  "anno": 2013,
+  "lingua": "it",
+  "tag": [
+   "rap"
+  ],
+  "youtubeId": "s1JMyhAwrOM",
+  "inizio": 51,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 64,
+  "nota": "strofa rap, si canta l'attacco del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    44,
+    64
+   ],
+   "medio": [
+    51,
+    64
+   ],
+   "difficile": [
+    58,
+    64
+   ]
+  }
+ },
+ {
+  "id": "P8QA8",
+  "titolo": "Maracanã",
+  "artista": "Emis Killa",
+  "anno": 2014,
+  "lingua": "it",
+  "tag": [
+   "rap",
+   "estate"
+  ],
+  "youtubeId": "MlHXpxbqjuo",
+  "inizio": 50,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 65,
+  "nota": "strofa rap, si ferma prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    68,
+    83
+   ],
+   "medio": [
+    50,
+    65
+   ],
+   "difficile": [
+    50,
+    56
+   ]
+  }
+ },
+ {
+  "id": "V8EFP",
+  "titolo": "Esseri umani",
+  "artista": "Marco Mengoni",
+  "anno": 2015,
+  "lingua": "it",
+  "tag": [],
+  "youtubeId": "cpusvbJiHxU",
+  "inizio": 28,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 41,
+  "nota": "strofa, si canta la frase col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    21,
+    41
+   ],
+   "medio": [
+    28,
+    41
+   ],
+   "difficile": [
+    35,
+    41
+   ]
+  }
+ },
+ {
+  "id": "UJDS2",
+  "titolo": "Ti ho voluto bene veramente",
+  "artista": "Marco Mengoni",
+  "anno": 2015,
+  "lingua": "it",
+  "tag": [
+   "amore"
+  ],
+  "youtubeId": "ARqpqyA49y0",
+  "inizio": 48,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 61,
+  "nota": "fine strofa, si canta l'attacco del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    41,
+    61
+   ],
+   "medio": [
+    48,
+    61
+   ],
+   "difficile": [
+    55,
+    61
+   ]
+  }
+ },
+ {
+  "id": "9J8EJ",
+  "titolo": "Oronero",
+  "artista": "Giorgia",
+  "anno": 2016,
+  "lingua": "it",
+  "tag": [],
+  "youtubeId": "liff5lvYStA",
+  "inizio": 21,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 36,
+  "nota": "prima strofa, lontana dal titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    46,
+    61
+   ],
+   "medio": [
+    21,
+    36
+   ],
+   "difficile": [
+    21,
+    27
+   ]
+  }
+ },
+ {
+  "id": "JGYTD",
+  "titolo": "Comunque andare",
+  "artista": "Alessandra Amoroso",
+  "anno": 2016,
+  "lingua": "it",
+  "tag": [
+   "amore"
+  ],
+  "youtubeId": "_Q-TkT3RwJw",
+  "inizio": 50,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 64,
+  "nota": "strofa che porta al pre-ritornello, senza titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    1,
+    16
+   ],
+   "medio": [
+    50,
+    64
+   ],
+   "difficile": [
+    50,
+    56
+   ]
+  }
+ },
+ {
+  "id": "VWUAY",
+  "titolo": "Tutto molto interessante",
+  "artista": "Fabio Rovazzi",
+  "anno": 2016,
+  "lingua": "it",
+  "tag": [
+   "estate",
+   "dance"
+  ],
+  "youtubeId": "vFdiB6xefbs",
+  "inizio": 11,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 25,
+  "nota": "prima strofa, si canta la battuta più famosa",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    5,
+    25
+   ],
+   "medio": [
+    11,
+    25
+   ],
+   "difficile": [
+    19,
+    25
+   ]
+  }
+ },
+ {
+  "id": "WFXT3",
+  "titolo": "Faccio un casino",
+  "artista": "Coez",
+  "anno": 2017,
+  "lingua": "it",
+  "tag": [
+   "rap",
+   "indie"
+  ],
+  "youtubeId": "ZG3mxC8cjN8",
+  "inizio": 39,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 52,
+  "nota": "pre-ritornello, si canta la frase col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    32,
+    52
+   ],
+   "medio": [
+    39,
+    52
+   ],
+   "difficile": [
+    46,
+    52
+   ]
+  }
+ },
+ {
+  "id": "BZYV9",
+  "titolo": "Tran tran",
+  "artista": "Sfera Ebbasta",
+  "anno": 2017,
+  "lingua": "it",
+  "tag": [
+   "rap"
+  ],
+  "youtubeId": "tU_KbOs8w2o",
+  "inizio": 61,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 76,
+  "nota": "strofa rap, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    61,
+    76
+   ],
+   "difficile": [
+    61,
+    67
+   ]
+  }
+ },
+ {
+  "id": "64V3Y",
+  "titolo": "Felicità puttana",
+  "artista": "Thegiornalisti",
+  "anno": 2018,
+  "lingua": "it",
+  "tag": [
+   "indie"
+  ],
+  "youtubeId": "WK5JqexMznc",
+  "inizio": 125,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 138,
+  "nota": "ritornello, si canta il verso più famoso",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    118,
+    138
+   ],
+   "medio": [
+    125,
+    138
+   ],
+   "difficile": [
+    132,
+    138
+   ]
+  }
+ },
+ {
+  "id": "T35Z4",
+  "titolo": "Fotografia",
+  "artista": "Carl Brave, Francesca Michielin e Fabri Fibra",
+  "anno": 2018,
+  "lingua": "it",
+  "tag": [
+   "indie"
+  ],
+  "youtubeId": "m2mfY9Ku0jI",
+  "inizio": 51,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 66,
+  "nota": "dati testo mancanti, finestra prima del picco più riascoltato",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    58,
+    73
+   ],
+   "medio": [
+    51,
+    66
+   ],
+   "difficile": [
+    51,
+    57
+   ]
+  }
+ },
+ {
+  "id": "R3SGE",
+  "titolo": "Rockstar",
+  "artista": "Sfera Ebbasta",
+  "anno": 2018,
+  "lingua": "it",
+  "tag": [
+   "rap"
+  ],
+  "youtubeId": "x8fDlAunwAE",
+  "inizio": 60,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 75,
+  "nota": "strofa, si ferma prima del ritornello col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    13,
+    28
+   ],
+   "medio": [
+    60,
+    75
+   ],
+   "difficile": [
+    60,
+    66
+   ]
+  }
+ },
+ {
+  "id": "EASEW",
+  "titolo": "Morirò da re",
+  "artista": "Måneskin",
+  "anno": 2018,
+  "lingua": "it",
+  "tag": [
+   "rock"
+  ],
+  "youtubeId": "iywXK9Dj2o4",
+  "inizio": 28,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 41,
+  "nota": "strofa, si canta l'attacco del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    21,
+    41
+   ],
+   "medio": [
+    28,
+    41
+   ],
+   "difficile": [
+    35,
+    41
+   ]
+  }
+ },
+ {
+  "id": "QEWYQ",
+  "titolo": "Frida (mai, mai, mai)",
+  "artista": "The Kolors",
+  "anno": 2018,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "ykenKILgiLs",
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 55,
+  "nota": "strofa dopo il ritornello, senza il titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    40,
+    55
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
+ },
+ {
+  "id": "YXW4H",
+  "titolo": "La leggenda di Cristalda e Pizzomunno",
+  "artista": "Max Gazzè",
+  "anno": 2018,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "cantautori"
+  ],
+  "youtubeId": "hdOw1na3m4c",
+  "inizio": 57,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 72,
+  "nota": "strofa narrativa senza i nomi del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    105,
+    120
+   ],
+   "medio": [
+    57,
+    72
+   ],
+   "difficile": [
+    57,
+    63
+   ]
+  }
+ },
+ {
+  "id": "KH6N9",
+  "titolo": "Faccio quello che voglio",
+  "artista": "Fabio Rovazzi",
+  "anno": 2018,
+  "lingua": "it",
+  "tag": [
+   "estate"
+  ],
+  "youtubeId": "pMGgX7ZwoEk",
+  "inizio": 16,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 29,
+  "nota": "prima strofa, si canta la frase col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    9,
+    29
+   ],
+   "medio": [
+    16,
+    29
+   ],
+   "difficile": [
+    23,
+    29
+   ]
+  }
+ },
+ {
+  "id": "RT4JS",
+  "titolo": "Abbi cura di me",
+  "artista": "Simone Cristicchi",
+  "anno": 2019,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "cantautori"
+  ],
+  "youtubeId": "0o6zza76pDg",
+  "inizio": 74,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 87,
+  "nota": "pre-ritornello, si canta la frase col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    67,
+    87
+   ],
+   "medio": [
+    74,
+    87
+   ],
+   "difficile": [
+    81,
+    87
+   ]
+  }
+ },
+ {
+  "id": "277XY",
+  "titolo": "Musica che resta",
+  "artista": "Il Volo",
+  "anno": 2019,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "6NaPnoAIPSM",
+  "inizio": 36,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 51,
+  "nota": "pre-ritornello, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    50,
+    65
+   ],
+   "medio": [
+    36,
+    51
+   ],
+   "difficile": [
+    36,
+    42
+   ]
+  }
+ },
+ {
+  "id": "4NSN7",
+  "titolo": "Cosa ti aspetti da me",
+  "artista": "Loredana Bertè",
+  "anno": 2019,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "rock"
+  ],
+  "youtubeId": "ss3NhlKY86M",
+  "inizio": 37,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 50,
+  "nota": "pre-ritornello, si canta l'attacco del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    30,
+    50
+   ],
+   "medio": [
+    37,
+    50
+   ],
+   "difficile": [
+    44,
+    50
+   ]
+  }
+ },
+ {
+  "id": "UB2SC",
+  "titolo": "Una volta ancora",
+  "artista": "Fred De Palma e Ana Mena",
+  "anno": 2019,
+  "lingua": "it",
+  "tag": [
+   "estate",
+   "dance"
+  ],
+  "youtubeId": "4R5mDpIgwUs",
+  "inizio": 29,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 44,
+  "nota": "dati testo mancanti, finestra prima del picco più riascoltato",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    36,
+    51
+   ],
+   "medio": [
+    29,
+    44
+   ],
+   "difficile": [
+    29,
+    35
+   ]
+  }
+ },
+ {
+  "id": "QFRC3",
+  "titolo": "Stanza singola",
+  "artista": "Franco126 e Tommaso Paradiso",
+  "anno": 2019,
+  "lingua": "it",
+  "tag": [
+   "indie"
+  ],
+  "youtubeId": "eDVo4Bk1Fjc",
+  "inizio": 45,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 60,
+  "nota": "dati testo mancanti, finestra prima del picco più riascoltato",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    124,
+    139
+   ],
+   "medio": [
+    45,
+    60
+   ],
+   "difficile": [
+    45,
+    51
+   ]
+  }
+ },
+ {
+  "id": "VKMSQ",
+  "titolo": "Gigante",
+  "artista": "Piero Pelù",
+  "anno": 2020,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "rock"
+  ],
+  "youtubeId": "tvSagoWzr9g",
+  "inizio": 52,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 67,
+  "nota": "fine ritornello, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    27,
+    42
+   ],
+   "medio": [
+    52,
+    67
+   ],
+   "difficile": [
+    52,
+    58
+   ]
+  }
+ },
+ {
+  "id": "USFNH",
+  "titolo": "Karaoke",
+  "artista": "Boomdabash e Alessandra Amoroso",
+  "anno": 2020,
+  "lingua": "it",
+  "tag": [
+   "estate",
+   "dance"
+  ],
+  "youtubeId": "fHFx6FbUMRQ",
+  "inizio": 35,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 50,
+  "nota": "strofa e pre-ritornello, prima del titolo, tempi incerti",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    37,
+    52
+   ],
+   "medio": [
+    35,
+    50
+   ],
+   "difficile": [
+    35,
+    41
+   ]
+  }
+ },
+ {
+  "id": "N6GWA",
+  "titolo": "Un milione di cose da dirti",
+  "artista": "Ermal Meta",
+  "anno": 2021,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "amore"
+  ],
+  "youtubeId": "sC7UluoMaWY",
+  "inizio": 56,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 69,
+  "nota": "fine strofa, si canta la frase col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    49,
+    69
+   ],
+   "medio": [
+    56,
+    69
+   ],
+   "difficile": [
+    63,
+    69
+   ]
+  }
+ },
+ {
+  "id": "CWZKT",
+  "titolo": "Santa Marinella",
+  "artista": "Fulminacci",
+  "anno": 2021,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "indie"
+  ],
+  "youtubeId": "lthcC6H_EIw",
+  "inizio": 41,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 54,
+  "nota": "pre-ritornello, si canta l'attacco del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    34,
+    54
+   ],
+   "medio": [
+    41,
+    54
+   ],
+   "difficile": [
+    48,
+    54
+   ]
+  }
+ },
+ {
+  "id": "J3QSJ",
+  "titolo": "Mammamia",
+  "artista": "Måneskin",
+  "anno": 2021,
+  "lingua": "it",
+  "tag": [
+   "rock"
+  ],
+  "youtubeId": "Ex037JX3-BI",
+  "inizio": 100,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 112,
+  "nota": "seconda strofa, si ferma prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    21,
+    36
+   ],
+   "medio": [
+    100,
+    112
+   ],
+   "difficile": [
+    100,
+    106
+   ]
+  }
+ },
+ {
+  "id": "8ZFR4",
+  "titolo": "Mille",
+  "artista": "Fedez, Achille Lauro e Orietta Berti",
+  "anno": 2021,
+  "lingua": "it",
+  "tag": [
+   "estate",
+   "dance"
+  ],
+  "youtubeId": "l6N-Yq9Fw4U",
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 53,
+  "nota": "dati testo mancanti, finestra prima del picco più riascoltato",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    45,
+    60
+   ],
+   "medio": [
+    38,
+    53
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
+ },
+ {
+  "id": "7TSCC",
+  "titolo": "Apri tutte le porte",
+  "artista": "Gianni Morandi",
+  "anno": 2022,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "CCQIGH6dl9U",
+  "inizio": 43,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 56,
+  "nota": "pre-ritornello, si canta l'attacco del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    36,
+    56
+   ],
+   "medio": [
+    43,
+    56
+   ],
+   "difficile": [
+    50,
+    56
+   ]
+  }
+ },
+ {
+  "id": "Y57FF",
+  "titolo": "Ovunque sarai",
+  "artista": "Irama",
+  "anno": 2022,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "amore"
+  ],
+  "youtubeId": "K4cPTgkYG9c",
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 51,
+  "nota": "fine strofa, si canta la frase col titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    31,
+    51
+   ],
+   "medio": [
+    38,
+    51
+   ],
+   "difficile": [
+    45,
+    51
+   ]
+  }
+ },
+ {
+  "id": "UFVCP",
+  "titolo": "Insuperabile",
+  "artista": "Rkomi",
+  "anno": 2022,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "tXeh4PZBgY0",
+  "inizio": 42,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 57,
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    18,
+    33
+   ],
+   "medio": [
+    42,
+    57
+   ],
+   "difficile": [
+    42,
+    48
+   ]
+  }
+ },
+ {
+  "id": "MHVUZ",
+  "titolo": "Farfalle",
+  "artista": "Sangiovanni",
+  "anno": 2022,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "75fwUd-lX_o",
+  "inizio": 32,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 46,
+  "nota": "pre-ritornello, si canta l'attacco del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    26,
+    46
+   ],
+   "medio": [
+    32,
+    46
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
+ },
+ {
+  "id": "R6DDA",
+  "titolo": "Domenica",
+  "artista": "Achille Lauro",
+  "anno": 2022,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "-iq4e2q2rzY",
+  "inizio": 27,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 42,
+  "nota": "strofa, lontana dal titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    27,
+    42
+   ],
+   "difficile": [
+    27,
+    33
+   ]
+  }
+ },
+ {
+  "id": "JAMBC",
+  "titolo": "Il bene nel male",
+  "artista": "Madame",
+  "anno": 2023,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "Nq-u9jV1uEg",
+  "inizio": 48,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 63,
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    46,
+    61
+   ],
+   "medio": [
+    48,
+    63
+   ],
+   "difficile": [
+    48,
+    54
+   ]
+  }
+ },
+ {
+  "id": "U7MMN",
+  "titolo": "Un bel viaggio",
+  "artista": "Articolo 31",
+  "anno": 2023,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "rap"
+  ],
+  "youtubeId": "AhJcbnrqVwg",
+  "inizio": 45,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 59,
+  "nota": "strofa rap verso il ritornello, tempi incerti",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    57,
+    72
+   ],
+   "medio": [
+    45,
+    59
+   ],
+   "difficile": [
+    45,
+    51
+   ]
+  }
+ },
+ {
+  "id": "MP5NU",
+  "titolo": "Disco paradise",
+  "artista": "Fedez, Annalisa e Articolo 31",
+  "anno": 2023,
+  "lingua": "it",
+  "tag": [
+   "estate",
+   "dance"
+  ],
+  "youtubeId": "k7kjuh0Tq2I",
+  "inizio": 41,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 56,
+  "nota": "dati testo mancanti, finestra prima del picco più riascoltato",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    48,
+    63
+   ],
+   "medio": [
+    41,
+    56
+   ],
+   "difficile": [
+    41,
+    47
+   ]
+  }
+ },
+ {
+  "id": "HY7YW",
+  "titolo": "Tu no",
+  "artista": "Irama",
+  "anno": 2024,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "amore"
+  ],
+  "youtubeId": "m7-hIpk6vNI",
+  "inizio": 27,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 42,
+  "nota": "fine strofa, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    36,
+    51
+   ],
+   "medio": [
+    27,
+    42
+   ],
+   "difficile": [
+    27,
+    33
+   ]
+  }
+ },
+ {
+  "id": "5CG35",
+  "titolo": "Tutto qui",
+  "artista": "Gazzelle",
+  "anno": 2024,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "indie"
+  ],
+  "youtubeId": "Z1mz4XqcJ00",
+  "inizio": 36,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 50,
+  "nota": "fine strofa, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    49,
+    64
+   ],
+   "medio": [
+    36,
+    50
+   ],
+   "difficile": [
+    36,
+    42
+   ]
+  }
+ },
+ {
+  "id": "9HPP8",
+  "titolo": "Apnea",
+  "artista": "Emma",
+  "anno": 2024,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "MlqPb_vv2oE",
+  "inizio": 45,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 59,
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    34,
+    49
+   ],
+   "medio": [
+    45,
+    59
+   ],
+   "difficile": [
+    45,
+    51
+   ]
+  }
+ },
+ {
+  "id": "GYE9W",
+  "titolo": "Ricominciamo tutto",
+  "artista": "Negramaro",
+  "anno": 2024,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "rock"
+  ],
+  "youtubeId": "-kDIB_jooQI",
+  "inizio": 53,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 67,
+  "nota": "fine strofa, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    35,
+    50
+   ],
+   "medio": [
+    53,
+    67
+   ],
+   "difficile": [
+    53,
+    59
+   ]
+  }
+ },
+ {
+  "id": "PHEDC",
+  "titolo": "Ma non tutta la vita",
+  "artista": "Ricchi e Poveri",
+  "anno": 2024,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "dance"
+  ],
+  "youtubeId": "lhmB3KIXchA",
+  "inizio": 25,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 38,
+  "nota": "strofa, si canta l'attacco del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    18,
+    38
+   ],
+   "medio": [
+    25,
+    38
+   ],
+   "difficile": [
+    32,
+    38
+   ]
+  }
+ },
+ {
+  "id": "UENPE",
+  "titolo": "Onda alta",
+  "artista": "Dargen D'Amico",
+  "anno": 2024,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "kgmlAjANbE4",
+  "inizio": 35,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 49,
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    36,
+    51
+   ],
+   "medio": [
+    35,
+    49
+   ],
+   "difficile": [
+    35,
+    41
+   ]
+  }
+ },
+ {
+  "id": "HVBXM",
+  "titolo": "Sesso e samba",
+  "artista": "Tony Effe e Gaia",
+  "anno": 2024,
+  "lingua": "it",
+  "tag": [
+   "estate",
+   "dance"
+  ],
+  "youtubeId": "Cp_lIO5FBbU",
+  "inizio": 18,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 33,
+  "nota": "strofa, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    24,
+    39
+   ],
+   "medio": [
+    18,
+    33
+   ],
+   "difficile": [
+    18,
+    24
+   ]
+  }
+ },
+ {
+  "id": "37ZZ3",
+  "titolo": "Incoscienti giovani",
+  "artista": "Achille Lauro",
+  "anno": 2025,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "qU-KFzHN1wM",
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 53,
+  "nota": "fine strofa, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    4,
+    19
+   ],
+   "medio": [
+    38,
+    53
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
+ },
+ {
+  "id": "XCH3C",
+  "titolo": "Dimenticarsi alle 7",
+  "artista": "Elodie",
+  "anno": 2025,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "ScMkVEFwsq0",
+  "inizio": 38,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 53,
+  "nota": "pre-ritornello, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    19,
+    34
+   ],
+   "medio": [
+    38,
+    53
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
+ },
+ {
+  "id": "Q32SE",
+  "titolo": "Viva la vita",
+  "artista": "Francesco Gabbani",
+  "anno": 2025,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "oZGt2BtQf2M",
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "continua",
+  "fine": 53,
+  "nota": "fine strofa, si canta la frase col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    33,
+    53
+   ],
+   "medio": [
+    40,
+    53
+   ],
+   "difficile": [
+    47,
+    53
+   ]
+  }
+ },
+ {
+  "id": "UJ46C",
+  "titolo": "Fuorilegge",
+  "artista": "Rose Villain",
+  "anno": 2025,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "hQyCcfw58h8",
+  "inizio": 46,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 61,
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    36,
+    51
+   ],
+   "medio": [
+    46,
+    61
+   ],
+   "difficile": [
+    46,
+    52
+   ]
+  }
+ },
+ {
+  "id": "5CJZJ",
+  "titolo": "Per sempre sì",
+  "artista": "Sal Da Vinci",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "VIwoIfyBPOM",
+  "inizio": 27,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 42,
+  "nota": "fine strofa, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    36,
+    51
+   ],
+   "medio": [
+    27,
+    42
+   ],
+   "difficile": [
+    27,
+    33
+   ]
+  }
+ },
+ {
+  "id": "PWZ5X",
+  "titolo": "Tu mi piaci tanto",
+  "artista": "Sayf",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "3_eashrci3Y",
+  "inizio": 48,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 63,
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    19,
+    34
+   ],
+   "medio": [
+    48,
+    63
+   ],
+   "difficile": [
+    48,
+    54
+   ]
+  }
+ },
+ {
+  "id": "9XNNK",
+  "titolo": "Che fastidio!",
+  "artista": "Ditonellapiaga",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "o85d2B1bewg",
+  "inizio": 27,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 42,
+  "nota": "strofa, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    27,
+    42
+   ],
+   "difficile": [
+    27,
+    33
+   ]
+  }
+ },
+ {
+  "id": "FUMKV",
+  "titolo": "Magica favola",
+  "artista": "Arisa",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "dkBsCOJlPm4",
+  "inizio": 43,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 58,
+  "nota": "fine strofa, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    57,
+    72
+   ],
+   "medio": [
+    43,
+    58
+   ],
+   "difficile": [
+    43,
+    49
+   ]
+  }
+ },
+ {
+  "id": "STTHT",
+  "titolo": "Male necessario",
+  "artista": "Fedez e Masini",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "3czqr_7A5mg",
+  "inizio": 132,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 147,
+  "nota": "strofa prima del ritornello, tempi molto incerti",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    122,
+    137
+   ],
+   "medio": [
+    132,
+    147
+   ],
+   "difficile": [
+    132,
+    138
+   ]
+  }
+ },
+ {
+  "id": "TMG92",
+  "titolo": "Prima che",
+  "artista": "Nayt",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "mtOp9xlc6zM",
+  "inizio": 70,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 85,
+  "nota": "seconda strofa, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    34,
+    49
+   ],
+   "medio": [
+    70,
+    85
+   ],
+   "difficile": [
+    70,
+    76
+   ]
+  }
+ },
+ {
+  "id": "N45BV",
+  "titolo": "Stupida sfortuna",
+  "artista": "Fulminacci",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "BeZNrFK-NkA",
+  "inizio": 24,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 39,
+  "nota": "fine strofa, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    15,
+    30
+   ],
+   "medio": [
+    24,
+    39
+   ],
+   "difficile": [
+    24,
+    30
+   ]
+  }
+ },
+ {
+  "id": "5G2VX",
+  "titolo": "Stella stellina",
+  "artista": "Ermal Meta",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "iugKETHw9Pg",
+  "inizio": 27,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 42,
+  "nota": "strofa, lontana dal titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    27,
+    42
+   ],
+   "difficile": [
+    27,
+    33
+   ]
+  }
+ },
+ {
+  "id": "QHQC8",
+  "titolo": "Qui con me",
+  "artista": "Serena Brancale",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "TITFSao2Tds",
+  "inizio": 40,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 55,
+  "nota": "fine strofa e attacco del ritornello, senza titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    48,
+    63
+   ],
+   "medio": [
+    40,
+    55
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
+ },
+ {
+  "id": "EADYD",
+  "titolo": "I romantici",
+  "artista": "Tommaso Paradiso",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "VZSkFxDQSlY",
+  "inizio": 58,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 73,
+  "nota": "strofa e pre-ritornello, lontana dal titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    58,
+    73
+   ],
+   "medio": [
+    58,
+    73
+   ],
+   "difficile": [
+    58,
+    64
+   ]
+  }
+ },
+ {
+  "id": "UESJP",
+  "titolo": "Poesie clandestine",
+  "artista": "LDA & Aka 7Even",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "AhQsqFpLDDw",
+  "inizio": 21,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 35,
+  "nota": "strofa dopo il titolo, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    32,
+    47
+   ],
+   "medio": [
+    21,
+    35
+   ],
+   "difficile": [
+    21,
+    27
+   ]
+  }
+ },
+ {
+  "id": "4SC4K",
+  "titolo": "Labirinto",
+  "artista": "Luchè",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "_JlE7I2V6do",
+  "inizio": 53,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 68,
+  "nota": "ritornello, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    32,
+    47
+   ],
+   "medio": [
+    53,
+    68
+   ],
+   "difficile": [
+    53,
+    59
+   ]
+  }
+ },
+ {
+  "id": "KBBG6",
+  "titolo": "Resta con me",
+  "artista": "Bambole di pezza",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "iQ7qhmP5U-g",
+  "inizio": 27,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 42,
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    24,
+    39
+   ],
+   "medio": [
+    27,
+    42
+   ],
+   "difficile": [
+    27,
+    33
+   ]
+  }
+ },
+ {
+  "id": "XPRRM",
+  "titolo": "Sei tu",
+  "artista": "Levante",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "8Mo3iymUZCc",
+  "inizio": 58,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 73,
+  "nota": "fine strofa, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    72,
+    87
+   ],
+   "medio": [
+    58,
+    73
+   ],
+   "difficile": [
+    58,
+    64
+   ]
+  }
+ },
+ {
+  "id": "B2WRD",
+  "titolo": "Italia Starter Pack",
+  "artista": "J-Ax",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "pja8q8lQV5E",
+  "inizio": 27,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 42,
+  "nota": "strofa, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    42,
+    57
+   ],
+   "medio": [
+    27,
+    42
+   ],
+   "difficile": [
+    27,
+    33
+   ]
+  }
+ },
+ {
+  "id": "DGF4E",
+  "titolo": "Uomo che cade",
+  "artista": "Tredici Pietro",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "c85uHqasTUQ",
+  "inizio": 44,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 59,
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    37,
+    52
+   ],
+   "medio": [
+    44,
+    59
+   ],
+   "difficile": [
+    44,
+    50
+   ]
+  }
+ },
+ {
+  "id": "XMKHW",
+  "titolo": "Ossessione",
+  "artista": "Samurai Jay",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo",
+   "estate"
+  ],
+  "youtubeId": "kqTEc17L2Os",
+  "inizio": 24,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 39,
+  "nota": "strofa, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    37,
+    52
+   ],
+   "medio": [
+    24,
+    39
+   ],
+   "difficile": [
+    24,
+    30
+   ]
+  }
+ },
+ {
+  "id": "5FJUT",
+  "titolo": "Ora e per sempre",
+  "artista": "Raf",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "DBzXKk5Q9qk",
+  "inizio": 29,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 44,
+  "nota": "fine strofa, si ferma prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    114,
+    129
+   ],
+   "medio": [
+    29,
+    44
+   ],
+   "difficile": [
+    29,
+    35
+   ]
+  }
+ },
+ {
+  "id": "WNXHE",
+  "titolo": "Animali notturni",
+  "artista": "Malika Ayane",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "0l7rmBFzAk8",
+  "inizio": 26,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 41,
+  "nota": "fine strofa, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    35,
+    50
+   ],
+   "medio": [
+    26,
+    41
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
+ },
+ {
+  "id": "YJAWF",
+  "titolo": "Ogni volta che non so volare",
+  "artista": "Enrico Nigiotti",
+  "anno": 2026,
+  "lingua": "it",
+  "tag": [
+   "sanremo"
+  ],
+  "youtubeId": "U6Og2FPyres",
+  "inizio": 70,
+  "daVerificare": true,
+  "tipo": "indovina",
+  "fine": 85,
+  "nota": "seconda strofa, si ferma prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    79,
+    94
+   ],
+   "medio": [
+    70,
+    85
+   ],
+   "difficile": [
+    70,
+    76
+   ]
+  }
  }
 ]
