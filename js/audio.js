@@ -17,6 +17,12 @@ function imposta(s) {
   ascoltatore(s);
 }
 
+// YouTube scrive il titolo del brano nell'attributo title dell'iframe: lo cancelliamo.
+function nascondiTitolo() {
+  const f = document.querySelector('#yt-box iframe');
+  if (f) { f.title = 'lettore'; f.tabIndex = -1; }
+}
+
 export function initAudio() {
   imposta('vuoto');
   window.onYouTubeIframeAPIReady = () => {
@@ -30,6 +36,7 @@ export function initAudio() {
           if (inCoda) { const c = inCoda; inCoda = null; suona(c.videoId, c.inizio); }
         },
         onStateChange: (e) => {
+          nascondiTitolo();
           if (e.data === 1) { clearTimeout(guardia); imposta('suona'); }
           else if (e.data === 2) imposta('pausa');
           else if (e.data === 0) imposta('fine');
