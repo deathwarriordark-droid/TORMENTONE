@@ -20,6 +20,7 @@
 }
 .carta { width: 63mm; height: 88mm; position: relative; overflow: hidden; outline: .1mm dashed #bbb; font-family: "Outfit", system-ui, sans-serif; }
 .carta.vuota { outline: none; }
+.carta.retro { outline: none; } /* linee di taglio solo sul fronte: si taglia seguendo quelle */
 
 .fronte {
   --acc: var(--acc-ind);
