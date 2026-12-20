@@ -5,7 +5,7 @@ import * as audio from './audio.js';
 import { suoni } from './suoni.js';
 import { disco, cartaSol, barra } from './ui.js';
 import { accendiCamera, cercaCarta, fermaRicerca, cameraAccesa } from './scanner.js';
-import { MODI, modoDaTesto } from './modi.js';
+import { MODI, trovaModo, modoDaTesto, pannelloModo, suonaInModo } from './modi.js';
 import {
   B as BZ, onBuzzer, apriStanza, chiudiStanza, arma, disarma, giusto, sbagliato,
   azzeraPunti, cambiaPunti, rimuoviGiocatore, svuotaRegistro, salvaPunti, urlGiocatore, aggiornaSchermi,
@@ -19,10 +19,10 @@ let render = () => {};
 let vai = () => {};
 
 /** Stato del lettore (in memoria: dopo una ricarica si riparte con "Inizia a giocare"). */
-export const L = { attivo: false, fase: 'scan', id: null, rivelato: false, livello: localStorage.getItem('tormentone.livello') || 'medio', camera: true,
-  modo: MODI[localStorage.getItem('tormentone.modo')] ? localStorage.getItem('tormentone.modo') : 'CLASSICA',
+export const L = { attivo: false, fase: 'scan', id: null, rivelato: false, passo: 0, mostra: false, ugualmente: false, livello: localStorage.getItem('tormentone.livello') || 'medio', camera: true,
+  modo: localStorage.getItem('tormentone.modo') || 'CLASSICA', // anche ESP-<ID>: le espansioni arrivano dopo (motore.js)
   senzaGM: localStorage.getItem('tormentone.senzagm') === '1' }; // senzaGM: scelta multipla sul telefono (js/strumenti.js)
-export const modo = () => MODI[L.modo];
+export const modo = () => trovaModo(L.modo) || MODI.CLASSICA;
 
 // ---------- audio della carta ----------
 function spezzone(b, livello = L.livello) {
@@ -34,7 +34,10 @@ function spezzone(b, livello = L.livello) {
 
 function suonaCarta(b, { seguito = false } = {}) {
   const [ini, fin] = spezzone(b);
+  const m = modo();
   if (seguito) audio.suona(b.youtubeId, fin, fin + DURATA);
+  else if (!suonaInModo(m, b, L)) audio.stop();
+  else if (m.lampo && !L.rivelato) { const [i0, f0] = spezzone(b, 'medio'); audio.suona(b.youtubeId, i0, Math.min(i0 + m.lampo[L.passo], f0)); }
   else audio.suona(b.youtubeId, ini, fin);
 }
 
@@ -55,22 +58,23 @@ export function apriCarta(id) {
   if (!b) { toast('Carta non riconosciuta'); return; }
   if (!b.youtubeId) { toast('Questa carta non ha ancora un brano'); return; }
   fermaRicerca();
-  Object.assign(L, { id, rivelato: false, fase: 'carta' });
+  Object.assign(L, { id, rivelato: false, fase: 'carta', passo: 0, mostra: false, ugualmente: false });
   if (L.attivo) suonaCarta(b);
   else audio.stop();
   const t = modo().timer;
   if (t) Object.assign(T, { durata: t, resto: t * 1000, fine: null, suonato: false });
-  if (BZ.aperto && modo().buzzer) arma({ nuovaCarta: true, carta: id });
+  if (BZ.aperto && modo().buzzer && suonaInModo(modo(), b, { rivelato: false })) arma({ nuovaCarta: true, carta: id });
   vai('lettore');
   render();
 }
 
 /** Una carta modalità (QR "#m/NOME"): cambia modalità finché non se ne inquadra un'altra. */
 export function scegliModo(k) {
-  if (!MODI[k] || k === L.modo) return;
+  const m = trovaModo(k);
+  if (!m || k === L.modo) return;
   L.modo = k;
   localStorage.setItem('tormentone.modo', k);
-  toast(`Modalità: ${MODI[k].icona} ${MODI[k].nome}`);
+  toast(`Modalità: ${m.icona} ${m.nome}`);
   suoni.giusto();
   render();
 }
@@ -83,7 +87,7 @@ function letto(testo) {
   return false;
 }
 
-const rigaModo = () => `<div class="riga centro modo-attivo">Modalità: <b>${modo().icona} ${esc(modo().nome)}</b>
+const rigaModo = () => `<div class="riga centro modo-attivo">Modalità: <b ${modo().colore ? `style="color:${esc(modo().colore)}"` : ''}>${modo().icona} ${esc(modo().nome)}</b>
   ${L.modo === 'CLASSICA' ? '' : '<button class="btn-piccolo" data-a="modoClassica">↺ Classica</button>'}
   <button class="btn-piccolo toggle ${L.senzaGM ? 'on' : ''}" data-a="senzaGM" title="Chi si prenota sceglie tra 4 risposte sul suo telefono">🤖 Senza game master</button></div>`;
 
@@ -168,14 +172,15 @@ function vLettore() {
       : '<p class="centro tenue">Fotocamera non disponibile: scrivi il codice sotto il QR.</p>';
     return `<div class="schermo">${testata('📷 Scansiona')}
       ${cam}
-      <form class="riga centro" data-form="codice"><input class="codice-input" maxlength="9" placeholder="CODICE" autocomplete="off" autocapitalize="characters"><button class="btn-pri">OK</button></form>
+      <form class="riga centro" data-form="codice"><input class="codice-input" maxlength="30" placeholder="CODICE" autocomplete="off" autocapitalize="characters"><button class="btn-pri">OK</button></form>
       ${sceltaLivello()}${rigaModo()}
       ${BZ.aperto ? pannelloBuzzer() : ''}</div>`;
   }
   const m = modo();
   const continua = (m.tipo ?? b.tipo) === 'continua';
+  const chiede = m.chiede ?? (continua ? 'Continua il testo: quando la musica si ferma, cantate come prosegue' : 'Indovina titolo e artista'); // mazzo espansione: segue la carta
   const consegna = L.modo !== 'CLASSICA'
-    ? `<div class="consegna ${continua ? 'continua' : ''}">${m.icona} ${esc(m.nome)}<small>${esc(m.chiede)}</small></div>
+    ? `<div class="consegna ${continua ? 'continua' : ''}" ${m.colore ? `style="--rc:${esc(m.colore)}"` : ''}>${m.icona} ${esc(m.nome)}<small>${esc(chiede)}</small></div>
        <p class="centro small">${esc(m.punti)}</p>`
     : continua
       ? '<div class="consegna continua">🎤 Continua il testo!<small>Quando la musica si ferma, cantate come prosegue</small></div>'
@@ -190,7 +195,7 @@ function vLettore() {
     : `<div class="riga centro"><button class="btn-giallo btn-grande" data-a="lettoreRivela">👀 Rivela la soluzione</button></div>`;
   const avvia = L.attivo ? '' : '<p class="centro tenue">Tocca ▶ per ascoltare. Per le prossime carte usa "Scansiona": partiranno da sole.</p>';
   return `<div class="schermo" style="--rc:${continua ? 'var(--arancio)' : 'var(--rosa)'}">${testata(`🃏 Carta ${esc(L.id)}`, continua ? 'var(--arancio)' : 'var(--rosa)')}
-    ${consegna}${info}${disco({ cambia: 'lettoreProssima' })}${avvia}${timer}${sol}
+    ${consegna}${info}${pannelloModo(m, b, L)}${suonaInModo(m, b, L) ? disco({ cambia: 'lettoreProssima' }) + avvia : ''}${timer}${sol}
     ${BZ.aperto ? pannelloBuzzer() : '<div class="riga centro"><button class="btn-piccolo" data-a="buzzApri">🔔 Collega i telefoni (buzzer)</button></div>'}
     ${barra('<button class="btn-pri btn-grande" data-a="lettoreProssima">📷 Prossima carta</button>')}</div>`;
 }
@@ -284,6 +289,7 @@ export const AZ_KIT = {
   lettoreRivela() {
     L.rivelato = true;
     if (BZ.stato !== 'attesa') disarma();
+    if (modo().muto && branoLettore()) suonaCarta(branoLettore()); // Muto: dopo il Rivela si ascolta
   },
   lettoreSeguito() { const b = branoLettore(); if (b) suonaCarta(b, { seguito: true }); },
   async lettoreProssima() {
@@ -293,6 +299,15 @@ export const AZ_KIT = {
     L.fase = 'scan';
   },
   modoClassica() { scegliModo('CLASSICA'); },
+  lampoAncora() { const b = branoLettore(); if (b) { L.passo = Math.min(L.passo + 1, modo().lampo.length - 1); suonaCarta(b); } },
+  mutoMostra() { L.mostra = !L.mostra; },
+  suonaUgualmente() { // carta fuori dal mazzo espansione: il GM la gioca lo stesso
+    const b = branoLettore();
+    if (!b) return;
+    L.ugualmente = true;
+    suonaCarta(b);
+    if (BZ.aperto && modo().buzzer) arma({ nuovaCarta: true, carta: b.id });
+  },
   buzzApri() { apriStanza(); },
   buzzChiudi() { if (confirm('Chiudere la stanza? I telefoni verranno scollegati.')) chiudiStanza(); },
   buzzRiapri() { arma(); },

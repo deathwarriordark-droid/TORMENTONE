@@ -1,6 +1,9 @@
 // Modalità del lettore carte, scelte scansionando le carte modalità (QR "#m/NOME").
 // I nomi nei QR sono stampati: non cambiarli mai (come i codici delle carte).
 // tipo: forza la consegna (null = segue la carta) · buzzer: si arma a ogni carta · timer: secondi per rispondere.
+import { esc } from './util.js';
+import { inEspansione } from './espansioni.js';
+
 export const MODI = {
   CLASSICA: { icona: '🃏', nome: 'Classica', tipo: null, buzzer: true, timer: null,
     chiede: 'Segue la carta: 🎵 indovina o 🎤 continua',
@@ -26,10 +29,79 @@ export const MODI = {
   MALUS: { icona: '⚠️', nome: 'Malus', tipo: 'malus', buzzer: true, timer: null,
     chiede: 'Titolo, artista e anno esatto',
     punti: 'Tutto giusto: 3 pt · sbagli anche una cosa: −2' },
+  // lampo: secondi dall'inizio dello spezzone, uno per ogni "Ancora" · solo: vale solo per quel tipo di carta · muto: niente audio prima del Rivela
+  LAMPO: { icona: '⚡', nome: 'Intro lampo', tipo: 'indovina', buzzer: true, timer: null, lampo: [2, 5, 10],
+    chiede: 'Bastano 2 secondi? Poi 5, poi 10: indovina titolo e artista',
+    punti: 'Con 2" 3 pt · con 5" 2 pt · con 10" 1 pt' },
+  SCOMMESSA: { icona: '🎲', nome: 'Anno a scommessa', tipo: 'anno', buzzer: false, timer: 20,
+    chiede: 'Tutti scrivono l\'anno su un foglietto: dopo il Rivela vince chi è più vicino',
+    punti: 'Anno esatto 3 pt · entro 2 anni 2 pt · entro 5 anni 1 pt' },
+  STAFFETTA: { icona: '🏃', nome: 'Staffetta', tipo: 'continua', buzzer: false, timer: null, solo: 'continua',
+    chiede: 'Solo carte 🎤: la squadra continua il testo, una parola a testa a turno',
+    punti: '1 pt per ogni parola giusta di fila: al primo errore ci si ferma' },
+  MUTO: { icona: '🤫', nome: 'Muto (labiale)', tipo: 'muto', buzzer: true, timer: null, muto: true,
+    chiede: 'Niente audio: il game master canta lo spezzone senza voce, indovinate dal labiale',
+    punti: 'Titolo + artista 2 pt · solo uno 1 pt · poi Rivela e ascolto' },
 };
+
+// Modalità mazzo: una per ogni espansione (dati/espansioni.json), QR "#m/ESP-<ID>" (id in maiuscolo).
+// Si gioca solo con le carte di quel mazzo; regole proprie facoltative: { consegna, punti, bonus }.
+export const MODI_ESP = {};
+export const chiaveEsp = (e) => `ESP-${String(e.id).toUpperCase()}`;
+
+export function registraEspansioni(lista) {
+  for (const k of Object.keys(MODI_ESP)) delete MODI_ESP[k];
+  for (const e of lista) MODI_ESP[chiaveEsp(e)] = modoEsp(e);
+}
+
+export function modoEsp(e) {
+  const r = e.regole || {};
+  return { icona: e.icona || '🎶', nome: e.nome, colore: e.colore, esp: e, tipo: null, buzzer: true, timer: null,
+    chiede: r.consegna || null, // null: segue la carta (indovina o continua)
+    punti: [r.punti || MODI.CLASSICA.punti, r.bonus && `Bonus: ${r.bonus}`].filter(Boolean).join(' · ') };
+}
+
+/** Modalità dal nome (normale o mazzo espansione). */
+export const trovaModo = (k) => MODI[k] || MODI_ESP[k] || null;
+
+/** Carta fuori dalla modalità: tipo sbagliato (Staffetta) o non del mazzo espansione, finché il GM non tocca "Suona lo stesso". */
+const fuori = (m, b, s) => (m.solo && b.tipo !== m.solo) || (m.esp && !inEspansione(b, m.esp) && !s.ugualmente);
+
+/**
+ * Pezzi del lettore che cambiano con la modalità (le regole stanno qui, il lettore le disegna).
+ * s: { rivelato, passo (Intro lampo), mostra (Muto: titolo visibile al game master) }
+ */
+export function pannelloModo(m, b, s) {
+  if (m.solo && b.tipo !== m.solo) {
+    return `<div class="pannello colonna centro"><p><b>Questa carta non vale in ${esc(m.nome)}</b></p>
+      <p class="tenue">Si gioca solo con le carte 🎤 Continua il testo: pescane un'altra.</p></div>`;
+  }
+  if (fuori(m, b, s)) {
+    return `<div class="pannello colonna centro"><p><b>Questa carta non è del mazzo ${esc(m.icona)} ${esc(m.nome)}</b></p>
+      <p class="tenue">Pescane un'altra dal mazzo, oppure:</p>
+      <div class="riga centro"><button class="btn-piccolo" data-a="suonaUgualmente">▶ Suona lo stesso</button></div></div>`;
+  }
+  if (m.lampo && !s.rivelato) {
+    const sec = m.lampo[s.passo];
+    const prossimo = m.lampo[s.passo + 1];
+    return `<div class="riga centro"><span class="consegna">${sec}" · vale ${m.lampo.length - s.passo} pt</span>
+      ${prossimo ? `<button class="btn-giallo" data-a="lampoAncora">⏩ Ancora: ${prossimo}"</button>` : ''}</div>`;
+  }
+  if (m.muto && !s.rivelato) {
+    return s.mostra
+      ? `<div class="pannello colonna centro"><p class="tenue small">Solo per chi mima</p>
+          <div class="artista">${esc(b.artista)}</div><div class="titolo"><b>${esc(b.titolo)}</b></div>
+          <button class="btn-piccolo" data-a="mutoMostra">🙈 Nascondi</button></div>`
+      : `<div class="riga centro"><button class="btn-grande" data-a="mutoMostra">🤫 Mostra a chi mima</button></div>`;
+  }
+  return '';
+}
+
+/** Il lettore deve suonare lo spezzone di questa carta adesso? (Muto: solo dopo il Rivela; carte fuori modalità: mai) */
+export const suonaInModo = (m, b, s) => !fuori(m, b, s) && !(m.muto && !s.rivelato);
 
 /** Estrae il nome della modalità da un QR di una carta modalità ("…#m/ANNO"). */
 export function modoDaTesto(t) {
-  const m = String(t).trim().toUpperCase().match(/#M\/([A-Z]+)$/);
-  return m && MODI[m[1]] ? m[1] : null;
+  const m = String(t).trim().toUpperCase().match(/#M\/([A-Z0-9-]+)$/);
+  return m && trovaModo(m[1]) ? m[1] : null;
 }

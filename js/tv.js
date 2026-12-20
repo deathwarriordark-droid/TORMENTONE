@@ -16,6 +16,7 @@ function disegna() {
   $('#info').textContent = `Stanza ${codice}${st ? ` · ${st.giocatori} giocatori` : ''}`;
   if (!conn?.open || !st) { $('#stato').textContent = 'Collegamento al banco…'; $('#stato').className = ''; return; }
   $('#modo').textContent = `${st.modo?.icona ?? ''} ${st.modo?.nome ?? ''}`;
+  $('#modo').style.background = st.modo?.colore || ''; // mazzo espansione: il suo colore
   $('#carta').hidden = !st.carta;
   $('#carta').textContent = `Carta ${st.carta}`;
 
@@ -59,8 +60,12 @@ setInterval(tick, 200);
 
 function collega() {
   peer ??= new window.Peer();
+  let attesa = null;
+  const riprova = (ms) => { clearTimeout(attesa); attesa = setTimeout(vai, ms); }; // un solo tentativo in attesa
   const vai = () => {
-    conn = peer.connect(PREFISSO + codice, { reliable: true });
+    try { conn?.close(); } catch { /* già chiusa */ } // prima di riprovare: niente connessioni lasciate aperte
+    const c = peer.connect(PREFISSO + codice, { reliable: true });
+    conn = c;
     conn.on('open', () => { conn.send({ tipo: 'ciao', ruolo: 'schermo' }); disegna(); });
     conn.on('data', (m) => {
       if (m?.tipo !== 'tv') return;
@@ -68,13 +73,13 @@ function collega() {
       fineTimer = m.timer?.corre ? Date.now() + m.timer.resto : null;
       disegna();
     });
-    conn.on('close', () => { disegna(); setTimeout(vai, 2000); }); // il banco si è ricaricato: si riprova
+    c.on('close', () => { if (c !== conn) return; disegna(); riprova(2000); }); // il banco si è ricaricato: si riprova
   };
   if (peer.open) vai(); else peer.on('open', vai);
   peer.on('disconnected', () => { try { peer.reconnect(); } catch { /* chiuso */ } }); // come il banco
   peer.on('error', (e) => {
     $('#stato').textContent = e.type === 'peer-unavailable' ? 'Stanza non trovata: apri il buzzer sul banco' : 'Problema di rete, riprovo…';
-    if (e.type === 'peer-unavailable') setTimeout(vai, 3000);
+    if (e.type === 'peer-unavailable') riprova(3000);
   });
   disegna();
 }

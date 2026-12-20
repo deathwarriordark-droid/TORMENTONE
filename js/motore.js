@@ -4,7 +4,8 @@ import { S, salva, imposta } from './stato.js';
 import { $, esc, toast, coriandoli, idDaTesto } from './util.js';
 import { apriStanza } from './buzzer.js';
 import { SCHERMI, AZ_KIT, initKit, apriCarta, scegliModo, playLettore, dopoRender, inviaForm } from './kit.js';
-import { modoDaTesto } from './modi.js';
+import { modoDaTesto, registraEspansioni } from './modi.js';
+import { caricaEspansioni } from './espansioni.js';
 import './strumenti.js'; // fine serata, schermo TV, senza game master
 import * as audio from './audio.js';
 import { suoni } from './suoni.js';
@@ -358,6 +359,7 @@ async function avvio() {
   initKit(() => render(), (s) => { schermo = s; });
   try {
     await caricaDati();
+    registraEspansioni(await caricaEspansioni()); // modalità mazzo: QR "#m/ESP-<ID>"
   } catch {
     $('#app').innerHTML = '<div class="schermo home"><h2>Non riesco a caricare le canzoni</h2><p class="tenue">Il gioco va aperto da un server (es. GitHub Pages o <code>python -m http.server</code>), non con doppio clic sul file.</p></div>';
     return;

@@ -18,6 +18,7 @@
       <span id="stato-file" class="tenue"></span>
       <button data-a="apri">📂 Apri file</button>
       <button class="btn-pri" data-a="salva">💾 Salva</button>
+      <button data-a="salvaEsp" id="b-salva-esp">💾 Salva espansioni</button>
       <a class="btn" href="grafica.html">🎨 Grafica carte</a>
       <a class="btn" href="index.html#buzzer">🔔 Buzzer</a>
       <a class="btn" href="index.html">🎮 Gioco</a>
@@ -33,9 +34,12 @@
         <option value="verificare">Da verificare</option>
         <option value="senza">Senza video</option>
         <option value="doppi">Possibili doppioni</option>
+        <option value="esp">Nell'espansione scelta</option>
         <option value="uscite">Già giocate (statistiche)</option>
         <option value="diverse">Difficoltà reale ≠ stelle</option>
       </select>
+      <select id="f-esp"></select>
+      <button data-a="espModifica">🧩 Espansione</button>
       <span id="conteggio" class="tenue"></span>
       <span class="spazio"></span>
       <button class="btn-piccolo" data-a="statEsporta" title="Statistiche delle partite col buzzer, per carta">📊 Esporta statistiche</button>

@@ -32,8 +32,12 @@ function mostra() {
 
 function collega() {
   peer ??= new window.Peer();
+  let attesa = null;
+  const riprova = (ms) => { clearTimeout(attesa); attesa = setTimeout(vai, ms); }; // un solo tentativo in attesa
   const vai = () => {
-    conn = peer.connect(PREFISSO + codice, { reliable: true });
+    try { conn?.close(); } catch { /* già chiusa */ } // prima di riprovare: niente connessioni lasciate aperte
+    const c = peer.connect(PREFISSO + codice, { reliable: true });
+    conn = c;
     conn.on('open', () => { conn.send({ tipo: 'ciao', nome }); mostra(); });
     conn.on('data', (m) => {
       if (m?.tipo === 'scelte') { mostraScelte(m); return; }
@@ -51,13 +55,13 @@ function collega() {
       if (m.stato === 'armato' && prima.stato !== 'armato') navigator.vibrate?.(40);
       mostra();
     });
-    conn.on('close', () => { mostra(); setTimeout(vai, 2000); }); // il banco si è ricaricato: si riprova
+    c.on('close', () => { if (c !== conn) return; mostra(); riprova(2000); }); // il banco si è ricaricato: si riprova
   };
   if (peer.open) vai(); else peer.on('open', vai);
   peer.on('disconnected', () => { try { peer.reconnect(); } catch { /* chiuso */ } }); // come il banco
   peer.on('error', (e) => {
     $('#msg').textContent = e.type === 'peer-unavailable' ? 'Stanza non trovata: controlla il codice o riapri il buzzer sul banco' : 'Problema di rete, riprovo…';
-    if (e.type === 'peer-unavailable') setTimeout(vai, 3000);
+    if (e.type === 'peer-unavailable') riprova(3000);
   });
   mostra();
 }
