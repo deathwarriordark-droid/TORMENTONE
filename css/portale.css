@@ -1,0 +1,31 @@
+/* Portale (uso da PC) */
+body { font-size: 15px; }
+#portale { display: flex; flex-direction: column; height: 100vh; }
+.barra-alta, .filtri { display: flex; gap: .6em; align-items: center; padding: .7em 1em; flex-wrap: wrap; }
+.barra-alta { background: var(--bg2); border-bottom: 2px solid var(--bordo); }
+.logo.piccolo { font-size: 1.6rem; }
+.spazio { flex: 1; }
+.filtri input { width: 260px; }
+.corpo { flex: 1; display: grid; grid-template-columns: 1fr 380px; gap: 1em; padding: 0 1em 1em; min-height: 0; }
+.tabella-box { overflow: auto; border-radius: var(--raggio); background: var(--bg2); }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: .45em .6em; border-bottom: 1px solid var(--bordo); white-space: nowrap; }
+th { position: sticky; top: 0; background: var(--pannello); z-index: 1; font-size: .85em; color: var(--tenue); }
+td.lungo { white-space: normal; }
+tr { cursor: pointer; }
+tr:hover td { background: rgba(255, 255, 255, .04); }
+tr.sel td { background: rgba(34, 228, 255, .12); }
+.codice { font-family: var(--f-titolo); letter-spacing: .1em; }
+.tag { display: inline-block; font-size: .75em; padding: .1em .5em; border-radius: 999px; background: var(--bordo); margin-right: .2em; }
+.avviso { color: var(--giallo); }
+.errore { color: var(--rosso); }
+#editor { overflow: auto; display: flex; flex-direction: column; gap: .6em; }
+#editor label { display: flex; flex-direction: column; gap: .2em; font-size: .85em; color: var(--tenue); }
+#editor input { width: 100%; }
+#editor .anteprima { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px; background: #000; }
+.due { display: grid; grid-template-columns: 1fr 1fr; gap: .5em; }
+.finestra { width: min(100%, 560px); }
+#modale:empty { display: none; }
+#modale { position: fixed; inset: 0; z-index: 20; background: rgba(10, 5, 20, .9); display: grid; place-items: center; padding: 1em; }
+#toast { position: fixed; left: 50%; top: 1em; transform: translateX(-50%); z-index: 30; display: grid; gap: .4em; pointer-events: none; }
+#toast div { background: var(--giallo); color: #2a2000; font-weight: 700; padding: .7em 1.1em; border-radius: 999px; }

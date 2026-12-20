@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TORMENTONE – Portale</title>
+  <link rel="icon" href="icona.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tema.css">
+  <link rel="stylesheet" href="css/portale.css">
+  <link rel="stylesheet" href="css/carte.css">
+</head>
+<body>
+  <div id="portale">
+    <header class="barra-alta">
+      <span class="logo piccolo" role="img" aria-label="Tormentone">T<span class="o"></span>RMENT<span class="o"></span>NE</span>
+      <span class="tenue">Portale carte e canzoni</span>
+      <span class="spazio"></span>
+      <span id="stato-file" class="tenue"></span>
+      <button data-a="apri">📂 Apri file</button>
+      <button class="btn-pri" data-a="salva">💾 Salva</button>
+      <a class="btn" href="index.html">🎮 Gioco</a>
+    </header>
+
+    <section class="filtri">
+      <input id="f-testo" placeholder="Cerca titolo, artista, codice…">
+      <select id="f-decennio"><option value="">Tutti i decenni</option></select>
+      <select id="f-tag"><option value="">Tutti i tag</option></select>
+      <select id="f-lingua"><option value="">Tutte le lingue</option><option value="it">Italiane</option><option value="estero">Straniere</option></select>
+      <select id="f-stato">
+        <option value="">Tutti</option>
+        <option value="verificare">Da verificare</option>
+        <option value="senza">Senza video</option>
+        <option value="doppi">Possibili doppioni</option>
+      </select>
+      <span id="conteggio" class="tenue"></span>
+      <span class="spazio"></span>
+      <button data-a="nuovo">➕ Nuova canzone</button>
+      <button class="btn-giallo" data-a="apriStampa">🖨️ Stampa carte</button>
+    </section>
+
+    <main class="corpo">
+      <div class="tabella-box"><table id="tabella"></table></div>
+      <aside id="editor" class="pannello"></aside>
+    </main>
+  </div>
+
+  <div id="stampa"></div>
+  <div id="modale"></div>
+  <div id="toast"></div>
+  <script src="vendor/qrcode.js"></script>
+  <script type="module" src="js/admin/portale.js"></script>
+</body>
+</html>

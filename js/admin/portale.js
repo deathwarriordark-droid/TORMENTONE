@@ -1,0 +1,258 @@
+// Portale: catalogo canzoni (filtri, modifica, verifica video e anno) + stampa carte.
+import { esc, nuovoId, toast } from '../util.js';
+import { stampaCarte } from './carte.js';
+
+let brani = [];
+let selId = null;
+let fileHandle = null;
+let modificato = false;
+
+const $ = (s) => document.querySelector(s);
+const decennio = (a) => Math.floor(a / 10) * 10;
+const chiave = (b) => `${b.artista}|${b.titolo}`.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9|]/g, '');
+const idYoutube = (t) => (String(t).match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/) || String(t).trim().match(/^([\w-]{11})$/) || [])[1] || '';
+
+function segnaModificato(v = true) {
+  modificato = v;
+  $('#stato-file').innerHTML = v ? '<span class="avviso">● modifiche non salvate</span>' : (fileHandle ? `📄 ${esc(fileHandle.name)}` : 'dati/brani.json');
+}
+window.addEventListener('beforeunload', (e) => { if (modificato) e.preventDefault(); });
+
+// ---------- filtri ----------
+function riempiFiltri() {
+  const dec = [...new Set(brani.map((b) => decennio(b.anno)))].sort();
+  $('#f-decennio').innerHTML = '<option value="">Tutti i decenni</option>' + dec.map((d) => `<option value="${d}">Anni ${d}</option>`).join('');
+  const tag = [...new Set(brani.flatMap((b) => b.tag))].sort();
+  $('#f-tag').innerHTML = '<option value="">Tutti i tag</option>' + tag.map((t) => `<option>${esc(t)}</option>`).join('');
+}
+
+function doppioni() {
+  const conta = new Map();
+  brani.forEach((b) => conta.set(chiave(b), (conta.get(chiave(b)) || 0) + 1));
+  return conta;
+}
+
+function filtrati() {
+  const t = $('#f-testo').value.trim().toLowerCase();
+  const dec = $('#f-decennio').value;
+  const tag = $('#f-tag').value;
+  const lin = $('#f-lingua').value;
+  const st = $('#f-stato').value;
+  const dop = doppioni();
+  return brani.filter((b) =>
+    (!t || `${b.titolo} ${b.artista} ${b.id} ${b.anno}`.toLowerCase().includes(t)) &&
+    (!dec || decennio(b.anno) === Number(dec)) &&
+    (!tag || b.tag.includes(tag)) &&
+    (!lin || (lin === 'it' ? b.lingua === 'it' : b.lingua !== 'it')) &&
+    (st !== 'verificare' || b.daVerificare) &&
+    (st !== 'senza' || !b.youtubeId) &&
+    (st !== 'doppi' || dop.get(chiave(b)) > 1))
+    .sort((a, b) => a.anno - b.anno || a.artista.localeCompare(b.artista));
+}
+
+// ---------- tabella ----------
+function disegnaTabella() {
+  const lista = filtrati();
+  const dop = doppioni();
+  $('#conteggio').textContent = `${lista.length} di ${brani.length} · ${brani.filter((b) => b.daVerificare).length} da verificare`;
+  $('#tabella').innerHTML = `<thead><tr><th>Codice</th><th>Anno</th><th>Artista</th><th>Titolo</th><th>Tag</th><th>Video</th></tr></thead><tbody>${
+    lista.map((b) => `<tr data-id="${b.id}" class="${b.id === selId ? 'sel' : ''}">
+      <td class="codice">${b.id}</td><td>${b.anno}</td><td>${esc(b.artista)}</td><td class="lungo">${esc(b.titolo)}${dop.get(chiave(b)) > 1 ? ' <span class="avviso" title="Possibile doppione">⚠</span>' : ''}</td>
+      <td>${b.tag.map((t) => `<span class="tag">${esc(t)}</span>`).join('')}</td>
+      <td>${!b.youtubeId ? '<span class="errore">manca</span>' : b.daVerificare ? '<span class="avviso">da verificare</span>' : '✔'}</td></tr>`).join('')}</tbody>`;
+}
+
+// ---------- editor ----------
+function disegnaEditor() {
+  const b = brani.find((x) => x.id === selId);
+  if (!b) {
+    $('#editor').innerHTML = `<h3>Nessuna canzone selezionata</h3>
+      <p class="tenue">Clicca una riga per modificarla. Le canzoni trovate in automatico sono "da verificare": ascolta l'anteprima, controlla che sia la versione giusta e premi ✔ Verificato.</p>
+      <p class="tenue">Ricorda di <b>salvare</b> sopra <code>dati/brani.json</code> quando hai finito.</p>`;
+    return;
+  }
+  const lingue = ['it', 'en', 'es', 'fr', 'pt', 'de', 'altro'];
+  $('#editor').innerHTML = `
+    <div class="riga"><span class="codice" style="font-size:1.4em">${b.id}</span><span class="spazio"></span>
+      ${b.daVerificare ? '<span class="avviso">da verificare</span>' : b.youtubeId ? '<span style="color:var(--verde)">verificato</span>' : ''}</div>
+    <label>Titolo<input data-campo="titolo" value="${esc(b.titolo)}"></label>
+    <label>Artista<input data-campo="artista" value="${esc(b.artista)}"></label>
+    <div class="due">
+      <label>Anno<input type="number" data-campo="anno" value="${b.anno}"></label>
+      <label>Lingua<select data-campo="lingua">${lingue.map((l) => `<option ${l === b.lingua ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+    </div>
+    <div class="riga"><button class="btn-piccolo" data-a="musicbrainz">📅 Controlla anno (MusicBrainz)</button><span id="mb" class="tenue"></span></div>
+    <label>Tag (separati da virgola)<input data-campo="tag" value="${esc(b.tag.join(', '))}" placeholder="sanremo, estate, amore, rock…"></label>
+    <label>Video YouTube (link o codice)<input data-campo="youtubeId" value="${esc(b.youtubeId)}"></label>
+    <div class="due">
+      <label>Parte dal secondo<input type="number" min="0" data-campo="inizio" value="${b.inizio || 0}"></label>
+      <button class="btn-piccolo" data-a="cercaYt" style="align-self:end">🔎 Cerca su YouTube</button>
+    </div>
+    ${b.youtubeId ? `<iframe class="anteprima" src="https://www.youtube-nocookie.com/embed/${b.youtubeId}?start=${b.inizio || 0}" allow="autoplay; encrypted-media" allowfullscreen></iframe>` : '<p class="errore">Nessun video: senza video la carta non si può giocare.</p>'}
+    <div class="riga">
+      <button class="btn-ok" data-a="verificato" ${b.youtubeId ? '' : 'disabled'}>✔ Verificato</button>
+      <button class="btn-no btn-piccolo" data-a="elimina">🗑 Elimina</button>
+    </div>`;
+}
+
+function disegna() { disegnaTabella(); disegnaEditor(); }
+
+// ---------- azioni ----------
+const AZ = {
+  async apri() {
+    if (!window.showOpenFilePicker) return toast('Usa Chrome o Edge per aprire e salvare direttamente il file');
+    try {
+      [fileHandle] = await window.showOpenFilePicker({ types: [{ description: 'Catalogo', accept: { 'application/json': ['.json'] } }] });
+      brani = JSON.parse(await (await fileHandle.getFile()).text());
+      selId = null;
+      riempiFiltri();
+      segnaModificato(false);
+      disegna();
+    } catch { /* annullato */ }
+  },
+  async salva() {
+    const testo = JSON.stringify(brani, null, 1);
+    try {
+      if (!fileHandle && window.showSaveFilePicker) {
+        fileHandle = await window.showSaveFilePicker({ suggestedName: 'brani.json', types: [{ description: 'Catalogo', accept: { 'application/json': ['.json'] } }] });
+      }
+      if (fileHandle) {
+        const w = await fileHandle.createWritable();
+        await w.write(testo);
+        await w.close();
+      } else {
+        const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([testo], { type: 'application/json' })), download: 'brani.json' });
+        a.click();
+      }
+      segnaModificato(false);
+      toast('Salvato ✔');
+    } catch { /* annullato */ }
+  },
+  nuovo() {
+    const b = { id: nuovoId(new Set(brani.map((x) => x.id))), titolo: 'Nuova canzone', artista: '', anno: new Date().getFullYear(), lingua: 'it', tag: [], youtubeId: '', inizio: 0 };
+    brani.push(b);
+    selId = b.id;
+    $('#f-testo').value = b.id;
+    segnaModificato();
+    disegna();
+  },
+  elimina() {
+    const b = brani.find((x) => x.id === selId);
+    if (!b || !confirm(`Eliminare "${b.titolo}"? Le carte già stampate con il codice ${b.id} smetteranno di funzionare.`)) return;
+    brani = brani.filter((x) => x.id !== selId);
+    selId = null;
+    segnaModificato();
+    disegna();
+  },
+  verificato() {
+    const b = brani.find((x) => x.id === selId);
+    if (!b) return;
+    delete b.daVerificare;
+    segnaModificato();
+    // passa alla prossima da verificare, se si sta lavorando su quelle
+    const lista = filtrati();
+    selId = $('#f-stato').value === 'verificare' ? lista[0]?.id ?? null : selId;
+    disegna();
+  },
+  cercaYt() {
+    const b = brani.find((x) => x.id === selId);
+    if (b) window.open(`https://www.youtube.com/results?search_query=${encodeURIComponent(`${b.artista} ${b.titolo}`)}`, '_blank');
+  },
+  async musicbrainz() {
+    const b = brani.find((x) => x.id === selId);
+    const out = $('#mb');
+    if (!b) return;
+    out.textContent = 'Cerco…';
+    try {
+      const q = `recording:"${b.titolo.replace(/"/g, '')}" AND artist:"${b.artista.replace(/"/g, '')}"`;
+      const r = await fetch(`https://musicbrainz.org/ws/2/recording?fmt=json&limit=40&query=${encodeURIComponent(q)}`).then((x) => x.json());
+      const anni = (r.recordings || []).filter((x) => x.score >= 90 && x['first-release-date']).map((x) => Number(x['first-release-date'].slice(0, 4)));
+      if (!anni.length) { out.textContent = 'Nessun risultato sicuro'; return; }
+      const min = Math.min(...anni);
+      out.innerHTML = min === b.anno ? `✔ prima uscita ${min}` : `<span class="avviso">prima uscita: ${min}</span> <button class="btn-piccolo" data-a="usaAnno" data-anno="${min}">Usa</button>`;
+    } catch {
+      out.textContent = 'MusicBrainz non raggiungibile';
+    }
+  },
+  usaAnno(d) {
+    const b = brani.find((x) => x.id === selId);
+    if (!b) return;
+    b.anno = Number(d.anno);
+    segnaModificato();
+    disegna();
+  },
+  apriStampa() {
+    const filtrate = filtrati().filter((b) => b.youtubeId);
+    const tutte = brani.filter((b) => b.youtubeId);
+    const base = localStorage.getItem('tormentone.base') || location.href.replace(/admin\.html.*$/, 'index.html');
+    $('#modale').innerHTML = `<div class="finestra pannello colonna">
+      <h2>Stampa carte</h2>
+      <label class="riga"><input type="radio" name="quali" value="filtrate" checked> Le canzoni filtrate ora (${filtrate.length})</label>
+      <label class="riga"><input type="radio" name="quali" value="tutte"> Tutte quelle con video (${tutte.length})</label>
+      <label class="colonna">Indirizzo del gioco (finisce nel QR)<input id="s-base" value="${esc(base)}"></label>
+      <p id="s-avviso" class="avviso"></p>
+      <label class="riga"><input type="checkbox" id="s-retro" checked> Stampa anche il retro con la soluzione (fronte-retro, lato lungo)</label>
+      <label class="riga"><input type="checkbox" id="s-eco"> Risparmia inchiostro (sfondo bianco)</label>
+      <p class="tenue">${Math.ceil(filtrate.length / 9)} fogli A4 per le filtrate (+ retro). Nella finestra di stampa scegli "Salva come PDF", margini "Nessuno", grafica di sfondo attiva.</p>
+      <div class="riga"><button data-a="chiudiModale">Annulla</button><span class="spazio"></span><button class="btn-pri" data-a="stampa">🖨️ Genera e stampa</button></div>
+    </div>`;
+    const avvisa = () => {
+      const v = $('#s-base').value;
+      $('#s-avviso').textContent = /localhost|127\.0\.0\.1/.test(v) ? '⚠ I telefoni non raggiungono "localhost": metti l\'indirizzo pubblico (es. GitHub Pages), altrimenti funzionerà solo lo scanner interno del gioco.' : '';
+    };
+    $('#s-base').oninput = avvisa;
+    avvisa();
+  },
+  chiudiModale() { $('#modale').innerHTML = ''; },
+  stampa() {
+    const base = $('#s-base').value.trim();
+    localStorage.setItem('tormentone.base', base);
+    const tutte = document.querySelector('input[name="quali"]:checked').value === 'tutte';
+    const lista = (tutte ? [...brani] : filtrati()).filter((b) => b.youtubeId);
+    if (!lista.length) return toast('Nessuna carta da stampare');
+    const opz = { base, eco: $('#s-eco').checked, conRetro: $('#s-retro').checked };
+    $('#modale').innerHTML = '';
+    stampaCarte(lista, opz);
+  },
+};
+
+document.addEventListener('click', (e) => {
+  const riga = e.target.closest('tr[data-id]');
+  if (riga) { selId = riga.dataset.id; disegna(); return; }
+  const el = e.target.closest('[data-a]');
+  if (el && AZ[el.dataset.a]) AZ[el.dataset.a](el.dataset);
+});
+
+document.addEventListener('input', (e) => {
+  const el = e.target.closest('[data-campo]');
+  if (el) {
+    const b = brani.find((x) => x.id === selId);
+    if (!b) return;
+    const k = el.dataset.campo;
+    if (k === 'anno' || k === 'inizio') b[k] = Number(el.value) || 0;
+    else if (k === 'tag') b.tag = el.value.split(',').map((t) => t.trim().toLowerCase()).filter(Boolean);
+    else if (k === 'youtubeId') { b.youtubeId = idYoutube(el.value); b.daVerificare = true; }
+    else b[k] = el.value;
+    segnaModificato();
+    disegnaTabella();
+    return;
+  }
+  if (e.target.closest('.filtri')) disegnaTabella();
+});
+document.addEventListener('change', (e) => {
+  if (e.target.closest('.filtri')) disegnaTabella();
+  // ricarica l'anteprima quando cambia il video o il secondo di partenza
+  if (e.target.matches('[data-campo="youtubeId"], [data-campo="inizio"], [data-campo="lingua"]')) disegnaEditor();
+});
+
+(async function avvio() {
+  try {
+    brani = await fetch('dati/brani.json', { cache: 'no-cache' }).then((r) => r.json());
+  } catch {
+    document.body.innerHTML = '<p style="padding:2em">Apri il portale da un server locale: <code>python -m http.server</code> nella cartella del gioco.</p>';
+    return;
+  }
+  riempiFiltri();
+  segnaModificato(false);
+  disegna();
+})();

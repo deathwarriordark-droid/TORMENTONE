@@ -1,0 +1,9 @@
+{
+  "name": "TORMENTONE",
+  "short_name": "Tormentone",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#120a24",
+  "theme_color": "#120a24",
+  "icons": [{ "src": "icona.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,0 +1,20 @@
+[
+ {"id": "tutto", "nome": "Tutto il juke-box", "icona": "🎶", "filtro": {}},
+ {"id": "italia", "nome": "Solo Italia", "icona": "🇮🇹", "filtro": {"lingua": "it"}},
+ {"id": "mondo", "nome": "Dal mondo", "icona": "🌍", "filtro": {"estero": true}},
+ {"id": "a50-60", "nome": "Anni '50 e '60", "icona": "📻", "filtro": {"da": 1950, "a": 1969}},
+ {"id": "a70", "nome": "Anni '70", "icona": "🪩", "filtro": {"da": 1970, "a": 1979}},
+ {"id": "a80", "nome": "Anni '80", "icona": "📼", "filtro": {"da": 1980, "a": 1989}},
+ {"id": "a90", "nome": "Anni '90", "icona": "💿", "filtro": {"da": 1990, "a": 1999}},
+ {"id": "a00", "nome": "Anni 2000", "icona": "📱", "filtro": {"da": 2000, "a": 2009}},
+ {"id": "a10", "nome": "Dal 2010 a oggi", "icona": "🎧", "filtro": {"da": 2010, "a": 2099}},
+ {"id": "sanremo", "nome": "Fiori di Sanremo", "icona": "🌹", "filtro": {"tag": "sanremo"}},
+ {"id": "estate", "nome": "Tormentoni d'estate", "icona": "🏖️", "filtro": {"tag": "estate"}},
+ {"id": "cantautori", "nome": "Cantautori", "icona": "🎸", "filtro": {"tag": "cantautori"}},
+ {"id": "amore", "nome": "Canzoni d'amore", "icona": "💘", "filtro": {"tag": "amore"}},
+ {"id": "rock", "nome": "Chitarre e rock", "icona": "🤘", "filtro": {"tag": "rock"}},
+ {"id": "dance", "nome": "Pista da ballo", "icona": "🕺", "filtro": {"tag": "dance"}},
+ {"id": "rap", "nome": "Rime e rap", "icona": "🎤", "filtro": {"tag": "rap"}},
+ {"id": "italo", "nome": "Italo dance", "icona": "🛸", "filtro": {"tag": "italo"}},
+ {"id": "cartoni", "nome": "Sigle e cartoni", "icona": "📺", "filtro": {"tag": "cartoni"}}
+]

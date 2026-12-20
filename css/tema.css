@@ -1,0 +1,111 @@
+/* TORMENTONE — tema "vinile neon" condiviso da gioco e portale */
+:root {
+  --bg: #120a24;
+  --bg2: #1d1238;
+  --pannello: #261848;
+  --bordo: #3a2766;
+  --testo: #f6f1ff;
+  --tenue: #b3a6d6;
+  --rosa: #ff3d8b;
+  --ciano: #22e4ff;
+  --giallo: #ffd23f;
+  --verde: #3dff9a;
+  --arancio: #ff8a3d;
+  --viola: #a66bff;
+  --rosso: #ff4d5e;
+  --c-linea: var(--ciano);
+  --c-blind: var(--rosa);
+  --c-quiz: var(--giallo);
+  --c-mimo: var(--verde);
+  --c-parola: var(--arancio);
+  --raggio: 18px;
+  --ombra: 0 10px 30px rgba(0, 0, 0, .45);
+  --f-titolo: "Bungee", "Impact", system-ui, sans-serif;
+  --f-testo: "Outfit", system-ui, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--testo);
+  font-family: var(--f-testo);
+  font-size: 17px;
+  line-height: 1.4;
+  -webkit-tap-highlight-color: transparent;
+}
+h1, h2, h3 { font-family: var(--f-titolo); font-weight: 400; letter-spacing: .02em; margin: 0 0 .4em; }
+a { color: var(--ciano); }
+
+button, .btn {
+  font: inherit;
+  font-weight: 700;
+  border: 0;
+  border-radius: 999px;
+  padding: .8em 1.4em;
+  background: var(--pannello);
+  color: var(--testo);
+  cursor: pointer;
+  box-shadow: inset 0 0 0 2px var(--bordo);
+  transition: transform .08s, filter .15s, box-shadow .15s;
+  touch-action: manipulation;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45em;
+}
+button:active { transform: scale(.96); }
+button:disabled { opacity: .35; pointer-events: none; }
+.btn-pri { background: linear-gradient(135deg, var(--rosa), var(--viola)); box-shadow: 0 6px 24px rgba(255, 61, 139, .35); }
+.btn-ok { background: var(--verde); color: #08240f; box-shadow: none; }
+.btn-no { background: var(--rosso); color: #fff; box-shadow: none; }
+.btn-giallo { background: var(--giallo); color: #2a2000; box-shadow: none; }
+.btn-grande { font-size: 1.15em; padding: 1em 1.8em; }
+.btn-piccolo { font-size: .85em; padding: .5em .9em; }
+.btn-blocco { width: 100%; }
+
+input, select, textarea {
+  font: inherit;
+  color: var(--testo);
+  background: var(--bg2);
+  border: 2px solid var(--bordo);
+  border-radius: 12px;
+  padding: .6em .8em;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--ciano); }
+
+.pannello { background: var(--pannello); border-radius: var(--raggio); padding: 1.1em; box-shadow: var(--ombra); }
+.tenue { color: var(--tenue); }
+.centro { text-align: center; }
+.riga { display: flex; gap: .6em; flex-wrap: wrap; align-items: center; }
+.riga.centro { justify-content: center; }
+.colonna { display: flex; flex-direction: column; gap: .7em; }
+
+/* Logo: la "O" è un vinile */
+.logo {
+  font-family: var(--f-titolo);
+  font-size: clamp(2.2rem, 11vw, 4.2rem);
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  background: linear-gradient(90deg, var(--giallo), var(--rosa) 45%, var(--ciano));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 18px rgba(255, 61, 139, .45));
+  white-space: nowrap;
+}
+.logo .o {
+  display: inline-block;
+  width: .82em;
+  height: .82em;
+  margin: 0 .03em;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, var(--rosa) 0 18%, #111 19% 22%, transparent 23%),
+    repeating-radial-gradient(circle, #1a1a1a 0 2px, #2b2b2b 3px 4px);
+  box-shadow: 0 0 0 2px #000, 0 0 16px rgba(34, 228, 255, .5);
+  animation: gira 3s linear infinite;
+}
+@keyframes gira { to { transform: rotate(360deg); } }
