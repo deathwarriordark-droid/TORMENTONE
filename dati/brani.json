@@ -13,7 +13,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 25,
-  "nota": "strofa d'apertura, si ferma un attimo prima del ritornello celebre"
+  "nota": "strofa d'apertura, si ferma un attimo prima del ritornello celebre",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    5,
+    25
+   ],
+   "medio": [
+    11,
+    25
+   ],
+   "difficile": [
+    19,
+    25
+   ]
+  }
  },
  {
   "id": "BEKB9",
@@ -29,7 +44,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 36,
-  "nota": "strofa narrativa, si ferma prima che torni il titolo"
+  "nota": "strofa narrativa, si ferma prima che torni il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    13,
+    28
+   ],
+   "medio": [
+    21,
+    36
+   ],
+   "difficile": [
+    21,
+    27
+   ]
+  }
  },
  {
   "id": "MDNX2",
@@ -45,7 +75,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 37,
-  "nota": "fine strofa, stop prima del grido del ritornello"
+  "nota": "fine strofa, stop prima del grido del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    17,
+    37
+   ],
+   "medio": [
+    22,
+    37
+   ],
+   "difficile": [
+    31,
+    37
+   ]
+  }
  },
  {
   "id": "N7K2S",
@@ -61,7 +106,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 20,
-  "nota": "strofa iniziale, si ferma prima del ritornello col titolo"
+  "nota": "strofa iniziale, si ferma prima del ritornello col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    19,
+    34
+   ],
+   "medio": [
+    4,
+    20
+   ],
+   "difficile": [
+    4,
+    10
+   ]
+  }
  },
  {
   "id": "B97ZS",
@@ -77,7 +137,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 40,
-  "nota": "seconda parte di strofa, evita le righe col titolo"
+  "nota": "seconda parte di strofa, evita le righe col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    80,
+    95
+   ],
+   "medio": [
+    25,
+    40
+   ],
+   "difficile": [
+    25,
+    31
+   ]
+  }
  },
  {
   "id": "HKUA9",
@@ -91,7 +166,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 73,
-  "nota": "strofa parlata, si ferma prima del ritornello col titolo"
+  "nota": "strofa parlata, si ferma prima del ritornello col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    72,
+    87
+   ],
+   "medio": [
+    58,
+    73
+   ],
+   "difficile": [
+    58,
+    64
+   ]
+  }
  },
  {
   "id": "7H495",
@@ -107,7 +197,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 54,
-  "nota": "strofa centrale, stop prima che ritorni il titolo"
+  "nota": "strofa centrale, stop prima che ritorni il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    53,
+    68
+   ],
+   "medio": [
+    39,
+    54
+   ],
+   "difficile": [
+    39,
+    45
+   ]
+  }
  },
  {
   "id": "SZKX9",
@@ -123,7 +228,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 91,
-  "nota": "prima strofa cantata, salta il lungo intro orchestrale"
+  "nota": "prima strofa cantata, salta il lungo intro orchestrale",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    142,
+    157
+   ],
+   "medio": [
+    76,
+    91
+   ],
+   "difficile": [
+    76,
+    82
+   ]
+  }
  },
  {
   "id": "9YU62",
@@ -139,7 +259,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 17,
-  "nota": "intro gridata e attacco, stop prima del ritornello famoso"
+  "nota": "intro gridata e attacco, stop prima del ritornello famoso",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    0,
+    17
+   ],
+   "medio": [
+    3,
+    17
+   ],
+   "difficile": [
+    11,
+    17
+   ]
+  }
  },
  {
   "id": "3AH48",
@@ -156,7 +291,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 31,
-  "nota": "strofa tra due richiami del titolo"
+  "nota": "strofa tra due richiami del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    7,
+    22
+   ],
+   "medio": [
+    18,
+    31
+   ],
+   "difficile": [
+    18,
+    24
+   ]
+  }
  },
  {
   "id": "3QYR6",
@@ -173,7 +323,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 87,
-  "nota": "seconda strofa, si ferma prima del ritornello col titolo"
+  "nota": "seconda strofa, si ferma prima del ritornello col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    86,
+    101
+   ],
+   "medio": [
+    72,
+    87
+   ],
+   "difficile": [
+    72,
+    78
+   ]
+  }
  },
  {
   "id": "XAT3X",
@@ -187,7 +352,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 17,
-  "nota": "strofa d'attacco, stop prima della frase del titolo"
+  "nota": "strofa d'attacco, stop prima della frase del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    0,
+    17
+   ],
+   "medio": [
+    3,
+    17
+   ],
+   "difficile": [
+    11,
+    17
+   ]
+  }
  },
  {
   "id": "DA8C6",
@@ -204,7 +384,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 39,
-  "nota": "strofa dopo il primo ritornello, tempi stimati (+5 s)"
+  "nota": "strofa dopo il primo ritornello, tempi stimati (+5 s)",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    15,
+    30
+   ],
+   "medio": [
+    24,
+    39
+   ],
+   "difficile": [
+    24,
+    30
+   ]
+  }
  },
  {
   "id": "GU2KK",
@@ -220,7 +415,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 44,
-  "nota": "strofa dopo il ritornello, senza il titolo"
+  "nota": "strofa dopo il ritornello, senza il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    8,
+    23
+   ],
+   "medio": [
+    29,
+    44
+   ],
+   "difficile": [
+    29,
+    35
+   ]
+  }
  },
  {
   "id": "GS9TG",
@@ -236,7 +446,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 29,
-  "nota": "testo mancante: spezzone attorno al punto più riascoltato"
+  "nota": "testo mancante: spezzone attorno al punto più riascoltato",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    21,
+    36
+   ],
+   "medio": [
+    14,
+    29
+   ],
+   "difficile": [
+    14,
+    20
+   ]
+  }
  },
  {
   "id": "XX55B",
@@ -250,7 +475,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 21,
-  "nota": "strofa iniziale, stop prima della frase del ritornello"
+  "nota": "strofa iniziale, stop prima della frase del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    1,
+    21
+   ],
+   "medio": [
+    7,
+    21
+   ],
+   "difficile": [
+    15,
+    21
+   ]
+  }
  },
  {
   "id": "V57UG",
@@ -264,7 +504,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 31,
-  "nota": "strofa che segue l'apertura, niente titolo"
+  "nota": "strofa che segue l'apertura, niente titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    111,
+    126
+   ],
+   "medio": [
+    16,
+    31
+   ],
+   "difficile": [
+    16,
+    22
+   ]
+  }
  },
  {
   "id": "ABG29",
@@ -280,7 +535,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 28,
-  "nota": "strofa d'apertura, stop prima del verso col titolo"
+  "nota": "strofa d'apertura, stop prima del verso col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    8,
+    28
+   ],
+   "medio": [
+    15,
+    28
+   ],
+   "difficile": [
+    22,
+    28
+   ]
+  }
  },
  {
   "id": "F6JDW",
@@ -297,7 +567,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 35,
-  "nota": "strofa centrale, lontana dalla frase del titolo"
+  "nota": "strofa centrale, lontana dalla frase del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    56,
+    71
+   ],
+   "medio": [
+    20,
+    35
+   ],
+   "difficile": [
+    20,
+    26
+   ]
+  }
  },
  {
   "id": "EZK7D",
@@ -313,7 +598,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 77,
-  "nota": "fine strofa, stop prima del ritornello celebre"
+  "nota": "fine strofa, stop prima del ritornello celebre",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    57,
+    77
+   ],
+   "medio": [
+    64,
+    77
+   ],
+   "difficile": [
+    71,
+    77
+   ]
+  }
  },
  {
   "id": "5KX7D",
@@ -329,7 +629,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 36,
-  "nota": "strofa narrativa, dopo l'attacco col nome"
+  "nota": "strofa narrativa, dopo l'attacco col nome",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    155,
+    170
+   ],
+   "medio": [
+    21,
+    36
+   ],
+   "difficile": [
+    21,
+    27
+   ]
+  }
  },
  {
   "id": "M63SW",
@@ -345,7 +660,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 48,
-  "nota": "pre-ritornello, si ferma prima del titolo"
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    47,
+    62
+   ],
+   "medio": [
+    33,
+    48
+   ],
+   "difficile": [
+    33,
+    39
+   ]
+  }
  },
  {
   "id": "798S2",
@@ -361,7 +691,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 43,
-  "nota": "strofa raccontata, stop prima del ritornello famoso"
+  "nota": "strofa raccontata, stop prima del ritornello famoso",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    23,
+    43
+   ],
+   "medio": [
+    33,
+    43
+   ],
+   "difficile": [
+    37,
+    43
+   ]
+  }
  },
  {
   "id": "D26YG",
@@ -377,7 +722,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 29,
-  "nota": "strofa iniziale, si ferma prima del ritornello"
+  "nota": "strofa iniziale, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    26,
+    41
+   ],
+   "medio": [
+    14,
+    29
+   ],
+   "difficile": [
+    14,
+    20
+   ]
+  }
  },
  {
   "id": "5K7PT",
@@ -393,7 +753,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 72,
-  "nota": "strofa dopo il titolo, tempi stimati (+28 s)"
+  "nota": "strofa dopo il titolo, tempi stimati (+28 s)",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    49,
+    64
+   ],
+   "medio": [
+    57,
+    72
+   ],
+   "difficile": [
+    57,
+    63
+   ]
+  }
  },
  {
   "id": "JB5TB",
@@ -407,7 +782,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 49,
-  "nota": "versione corta: spezzone attorno al picco di ascolto"
+  "nota": "versione corta: spezzone attorno al picco di ascolto",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    34,
+    49
+   ],
+   "difficile": [
+    34,
+    40
+   ]
+  }
  },
  {
   "id": "GT9BY",
@@ -423,7 +813,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 47,
-  "nota": "strofa iniziale dopo l'intro, tempi stimati (+22 s)"
+  "nota": "strofa iniziale dopo l'intro, tempi stimati (+22 s)",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    156,
+    171
+   ],
+   "medio": [
+    32,
+    47
+   ],
+   "difficile": [
+    32,
+    38
+   ]
+  }
  },
  {
   "id": "BRXHS",
@@ -437,7 +842,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 27,
-  "nota": "strofa, stop prima del ritornello da cantare"
+  "nota": "strofa, stop prima del ritornello da cantare",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    7,
+    27
+   ],
+   "medio": [
+    14,
+    27
+   ],
+   "difficile": [
+    21,
+    27
+   ]
+  }
  },
  {
   "id": "FQKQY",
@@ -453,7 +873,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 18,
-  "nota": "attacco, stop prima della frase più citata"
+  "nota": "attacco, stop prima della frase più citata",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    0,
+    18
+   ],
+   "medio": [
+    5,
+    18
+   ],
+   "difficile": [
+    12,
+    18
+   ]
+  }
  },
  {
   "id": "3QKRN",
@@ -469,7 +904,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 48,
-  "nota": "seconda strofa, si ferma prima del titolo"
+  "nota": "seconda strofa, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    14,
+    29
+   ],
+   "medio": [
+    34,
+    48
+   ],
+   "difficile": [
+    34,
+    40
+   ]
+  }
  },
  {
   "id": "XGD3B",
@@ -485,7 +935,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 31,
-  "nota": "strofa elenco, si ferma prima del botta e risposta"
+  "nota": "strofa elenco, si ferma prima del botta e risposta",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    14,
+    29
+   ],
+   "medio": [
+    18,
+    31
+   ],
+   "difficile": [
+    18,
+    24
+   ]
+  }
  },
  {
   "id": "HKXG4",
@@ -501,7 +966,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 32,
-  "nota": "fine strofa, stop prima del ritornello celeberrimo"
+  "nota": "fine strofa, stop prima del ritornello celeberrimo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    12,
+    32
+   ],
+   "medio": [
+    18,
+    32
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "Y4HNV",
@@ -517,7 +997,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 37,
-  "nota": "strofa iniziale, lontana dal titolo"
+  "nota": "strofa iniziale, lontana dal titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    28,
+    43
+   ],
+   "medio": [
+    22,
+    37
+   ],
+   "difficile": [
+    22,
+    28
+   ]
+  }
  },
  {
   "id": "7Y5RM",
@@ -531,7 +1026,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 49,
-  "nota": "pre-ritornello sul picco, senza il titolo"
+  "nota": "pre-ritornello sul picco, senza il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    12,
+    27
+   ],
+   "medio": [
+    34,
+    49
+   ],
+   "difficile": [
+    34,
+    40
+   ]
+  }
  },
  {
   "id": "GV49D",
@@ -545,7 +1055,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 33,
-  "nota": "strofa che porta al ritornello, stop prima del titolo"
+  "nota": "strofa che porta al ritornello, stop prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    26,
+    41
+   ],
+   "medio": [
+    18,
+    33
+   ],
+   "difficile": [
+    18,
+    24
+   ]
+  }
  },
  {
   "id": "56SSU",
@@ -559,7 +1084,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 38,
-  "nota": "strofa tra i richiami del titolo"
+  "nota": "strofa tra i richiami del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    39,
+    54
+   ],
+   "medio": [
+    23,
+    38
+   ],
+   "difficile": [
+    23,
+    29
+   ]
+  }
  },
  {
   "id": "8E3Q4",
@@ -575,7 +1115,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 32,
-  "nota": "strofa, stop prima del ritornello col titolo"
+  "nota": "strofa, stop prima del ritornello col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    12,
+    32
+   ],
+   "medio": [
+    18,
+    32
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "M8FAC",
@@ -591,7 +1146,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 42,
-  "nota": "strofa centrale, lontana dal titolo"
+  "nota": "strofa centrale, lontana dal titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    5,
+    20
+   ],
+   "medio": [
+    27,
+    42
+   ],
+   "difficile": [
+    27,
+    33
+   ]
+  }
  },
  {
   "id": "Q9RTH",
@@ -607,7 +1177,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 44,
-  "nota": "pre-ritornello, stop prima del ritornello celebre"
+  "nota": "pre-ritornello, stop prima del ritornello celebre",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    24,
+    44
+   ],
+   "medio": [
+    30,
+    44
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
  },
  {
   "id": "FRZ2M",
@@ -623,7 +1208,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 41,
-  "nota": "strofa dopo il primo titolo, prima del secondo"
+  "nota": "strofa dopo il primo titolo, prima del secondo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    15,
+    30
+   ],
+   "medio": [
+    26,
+    41
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "F2DCZ",
@@ -640,7 +1240,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 114,
-  "nota": "pre-ritornello, stop prima della frase più famosa"
+  "nota": "pre-ritornello, stop prima della frase più famosa",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    94,
+    114
+   ],
+   "medio": [
+    101,
+    114
+   ],
+   "difficile": [
+    108,
+    114
+   ]
+  }
  },
  {
   "id": "ZBAB6",
@@ -656,7 +1271,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 30,
-  "nota": "strofa iniziale, tempi stimati (video più corto)"
+  "nota": "strofa iniziale, tempi stimati (video più corto)",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    1,
+    16
+   ],
+   "medio": [
+    15,
+    30
+   ],
+   "difficile": [
+    15,
+    21
+   ]
+  }
  },
  {
   "id": "FV59P",
@@ -672,7 +1302,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 85,
-  "nota": "pre-ritornello, si ferma prima del ritornello"
+  "nota": "pre-ritornello, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    99,
+    114
+   ],
+   "medio": [
+    70,
+    85
+   ],
+   "difficile": [
+    70,
+    76
+   ]
+  }
  },
  {
   "id": "YPVWY",
@@ -688,7 +1333,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 116,
-  "nota": "strofa narrativa, tempi incerti (+70 s)"
+  "nota": "strofa narrativa, tempi incerti (+70 s)",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    99,
+    114
+   ],
+   "medio": [
+    101,
+    116
+   ],
+   "difficile": [
+    101,
+    107
+   ]
+  }
  },
  {
   "id": "R5NH2",
@@ -704,7 +1364,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 36,
-  "nota": "dialogo a due voci della strofa"
+  "nota": "dialogo a due voci della strofa",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    71,
+    86
+   ],
+   "medio": [
+    21,
+    36
+   ],
+   "difficile": [
+    21,
+    27
+   ]
+  }
  },
  {
   "id": "NUMKC",
@@ -720,7 +1395,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 98,
-  "nota": "fine strofa, stop prima del ritornello celeberrimo"
+  "nota": "fine strofa, stop prima del ritornello celeberrimo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    78,
+    98
+   ],
+   "medio": [
+    85,
+    98
+   ],
+   "difficile": [
+    92,
+    98
+   ]
+  }
  },
  {
   "id": "N4X6F",
@@ -737,7 +1427,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 72,
-  "nota": "seconda strofa narrativa, titolo mai cantato"
+  "nota": "seconda strofa narrativa, titolo mai cantato",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    159,
+    174
+   ],
+   "medio": [
+    57,
+    72
+   ],
+   "difficile": [
+    57,
+    63
+   ]
+  }
  },
  {
   "id": "N95KM",
@@ -753,7 +1458,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 29,
-  "nota": "strofa iniziale, si ferma prima del nome del ballo"
+  "nota": "strofa iniziale, si ferma prima del nome del ballo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    14,
+    29
+   ],
+   "difficile": [
+    14,
+    20
+   ]
+  }
  },
  {
   "id": "XCUJ3",
@@ -769,7 +1489,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 53,
-  "nota": "strofa centrale, evita l'attacco col titolo"
+  "nota": "strofa centrale, evita l'attacco col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    14,
+    29
+   ],
+   "medio": [
+    38,
+    53
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
  },
  {
   "id": "WZN84",
@@ -783,7 +1518,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 46,
-  "nota": "fine strofa, stop prima del ritornello col titolo"
+  "nota": "fine strofa, stop prima del ritornello col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    26,
+    46
+   ],
+   "medio": [
+    33,
+    46
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
  },
  {
   "id": "4AB4J",
@@ -799,7 +1549,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 70,
-  "nota": "fine prima strofa, stop prima del ritornello col titolo"
+  "nota": "fine prima strofa, stop prima del ritornello col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    50,
+    70
+   ],
+   "medio": [
+    57,
+    70
+   ],
+   "difficile": [
+    64,
+    70
+   ]
+  }
  },
  {
   "id": "HY828",
@@ -815,7 +1580,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 61,
-  "nota": "seconda strofa, lontana dal titolo"
+  "nota": "seconda strofa, lontana dal titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    71,
+    86
+   ],
+   "medio": [
+    46,
+    61
+   ],
+   "difficile": [
+    46,
+    52
+   ]
+  }
  },
  {
   "id": "TR54C",
@@ -831,7 +1611,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 95,
-  "nota": "strofa, stop prima della domanda più famosa"
+  "nota": "strofa, stop prima della domanda più famosa",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    75,
+    95
+   ],
+   "medio": [
+    81,
+    95
+   ],
+   "difficile": [
+    89,
+    95
+   ]
+  }
  },
  {
   "id": "UAC2H",
@@ -847,7 +1642,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 85,
-  "nota": "strofa dei ricordi d'estate, prima del ritornello"
+  "nota": "strofa dei ricordi d'estate, prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    95,
+    110
+   ],
+   "medio": [
+    70,
+    85
+   ],
+   "difficile": [
+    70,
+    76
+   ]
+  }
  },
  {
   "id": "VQ2S4",
@@ -863,7 +1673,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 68,
-  "nota": "seconda strofa, tempi stimati (video più corto)"
+  "nota": "seconda strofa, tempi stimati (video più corto)",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    83,
+    98
+   ],
+   "medio": [
+    53,
+    68
+   ],
+   "difficile": [
+    53,
+    59
+   ]
+  }
  },
  {
   "id": "BGSWN",
@@ -879,7 +1704,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 56,
-  "nota": "strofa centrale, evita le righe col titolo"
+  "nota": "strofa centrale, evita le righe col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    41,
+    61
+   ],
+   "medio": [
+    41,
+    56
+   ],
+   "difficile": [
+    41,
+    47
+   ]
+  }
  },
  {
   "id": "FBVU5",
@@ -895,7 +1735,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 59,
-  "nota": "seconda strofa narrativa, prima del titolo"
+  "nota": "seconda strofa narrativa, prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    30,
+    45
+   ],
+   "medio": [
+    44,
+    59
+   ],
+   "difficile": [
+    44,
+    50
+   ]
+  }
  },
  {
   "id": "SQ5QE",
@@ -911,7 +1766,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 70,
-  "nota": "pre-ritornello, stop prima del ritornello col titolo"
+  "nota": "pre-ritornello, stop prima del ritornello col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    50,
+    70
+   ],
+   "medio": [
+    56,
+    70
+   ],
+   "difficile": [
+    64,
+    70
+   ]
+  }
  },
  {
   "id": "XP4M9",
@@ -927,7 +1797,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 78,
-  "nota": "testo mancante: spezzone attorno al picco di ascolto"
+  "nota": "testo mancante: spezzone attorno al picco di ascolto",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    70,
+    85
+   ],
+   "medio": [
+    63,
+    78
+   ],
+   "difficile": [
+    63,
+    69
+   ]
+  }
  },
  {
   "id": "XN4Q3",
@@ -943,7 +1828,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 41,
-  "nota": "strofa dopo l'attacco, senza il titolo"
+  "nota": "strofa dopo l'attacco, senza il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    26,
+    46
+   ],
+   "medio": [
+    26,
+    41
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "VSVX9",
@@ -959,7 +1859,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 79,
-  "nota": "fine strofa, stop prima del ritornello celebre"
+  "nota": "fine strofa, stop prima del ritornello celebre",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    59,
+    79
+   ],
+   "medio": [
+    65,
+    79
+   ],
+   "difficile": [
+    73,
+    79
+   ]
+  }
  },
  {
   "id": "78D4V",
@@ -973,7 +1888,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 36,
-  "nota": "strofa in finto inglese sul picco, senza il ritornello"
+  "nota": "strofa in finto inglese sul picco, senza il ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    21,
+    36
+   ],
+   "difficile": [
+    21,
+    27
+   ]
+  }
  },
  {
   "id": "8NGS5",
@@ -989,7 +1919,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 42,
-  "nota": "seconda parte di strofa, prima del tema strumentale"
+  "nota": "seconda parte di strofa, prima del tema strumentale",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    44,
+    59
+   ],
+   "medio": [
+    27,
+    42
+   ],
+   "difficile": [
+    27,
+    33
+   ]
+  }
  },
  {
   "id": "ETM77",
@@ -1005,7 +1950,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 49,
-  "nota": "strofa che porta al ritornello, si ferma prima"
+  "nota": "strofa che porta al ritornello, si ferma prima",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    47,
+    62
+   ],
+   "medio": [
+    34,
+    49
+   ],
+   "difficile": [
+    34,
+    40
+   ]
+  }
  },
  {
   "id": "BJYMK",
@@ -1021,7 +1981,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 63,
-  "nota": "pre-ritornello, stop prima del verso col titolo"
+  "nota": "pre-ritornello, stop prima del verso col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    43,
+    63
+   ],
+   "medio": [
+    50,
+    63
+   ],
+   "difficile": [
+    57,
+    63
+   ]
+  }
  },
  {
   "id": "5BMHF",
@@ -1038,7 +2013,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 59,
-  "nota": "strofa centrale tra due richiami del titolo"
+  "nota": "strofa centrale tra due richiami del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    61,
+    76
+   ],
+   "medio": [
+    44,
+    59
+   ],
+   "difficile": [
+    44,
+    50
+   ]
+  }
  },
  {
   "id": "7CASW",
@@ -1054,7 +2044,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 79,
-  "nota": "strofa della festa, lontana dal titolo"
+  "nota": "strofa della festa, lontana dal titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    28,
+    43
+   ],
+   "medio": [
+    64,
+    79
+   ],
+   "difficile": [
+    64,
+    70
+   ]
+  }
  },
  {
   "id": "BGW4N",
@@ -1070,7 +2075,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 130,
-  "nota": "fine strofa e richiamo, stop prima del ritornello"
+  "nota": "fine strofa e richiamo, stop prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    110,
+    130
+   ],
+   "medio": [
+    116,
+    130
+   ],
+   "difficile": [
+    124,
+    130
+   ]
+  }
  },
  {
   "id": "2X5SH",
@@ -1086,7 +2106,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 41,
-  "nota": "strofa iniziale, prima del verso col titolo"
+  "nota": "strofa iniziale, prima del verso col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    66,
+    81
+   ],
+   "medio": [
+    26,
+    41
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "5R9TN",
@@ -1102,7 +2137,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 79,
-  "nota": "strofa parlata-cantata, lontana dal ritornello"
+  "nota": "strofa parlata-cantata, lontana dal ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    113,
+    128
+   ],
+   "medio": [
+    64,
+    79
+   ],
+   "difficile": [
+    64,
+    70
+   ]
+  }
  },
  {
   "id": "5N9NT",
@@ -1118,7 +2168,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 59,
-  "nota": "strofa dopo l'attacco, senza il titolo"
+  "nota": "strofa dopo l'attacco, senza il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    44,
+    59
+   ],
+   "medio": [
+    44,
+    59
+   ],
+   "difficile": [
+    44,
+    50
+   ]
+  }
  },
  {
   "id": "8RYG4",
@@ -1134,7 +2199,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 67,
-  "nota": "strofa che porta al ritornello, si ferma prima"
+  "nota": "strofa che porta al ritornello, si ferma prima",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    66,
+    81
+   ],
+   "medio": [
+    52,
+    67
+   ],
+   "difficile": [
+    52,
+    58
+   ]
+  }
  },
  {
   "id": "RWWFU",
@@ -1150,7 +2230,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 98,
-  "nota": "fine strofa, stop prima del ritornello col titolo"
+  "nota": "fine strofa, stop prima del ritornello col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    78,
+    98
+   ],
+   "medio": [
+    85,
+    98
+   ],
+   "difficile": [
+    92,
+    98
+   ]
+  }
  },
  {
   "id": "6UMHB",
@@ -1166,7 +2261,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 65,
-  "nota": "elenco della strofa, stop prima del ritornello"
+  "nota": "elenco della strofa, stop prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    45,
+    65
+   ],
+   "medio": [
+    52,
+    65
+   ],
+   "difficile": [
+    59,
+    65
+   ]
+  }
  },
  {
   "id": "49PHV",
@@ -1182,7 +2292,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 51,
-  "nota": "dialogo della strofa, dopo i richiami del titolo"
+  "nota": "dialogo della strofa, dopo i richiami del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    16,
+    31
+   ],
+   "medio": [
+    36,
+    51
+   ],
+   "difficile": [
+    36,
+    42
+   ]
+  }
  },
  {
   "id": "6PRMA",
@@ -1198,7 +2323,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 81,
-  "nota": "strofa centrale, prima che arrivi il nome"
+  "nota": "strofa centrale, prima che arrivi il nome",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    153,
+    168
+   ],
+   "medio": [
+    66,
+    81
+   ],
+   "difficile": [
+    66,
+    72
+   ]
+  }
  },
  {
   "id": "5CYTS",
@@ -1214,7 +2354,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 47,
-  "nota": "strofa tra due ritornelli, senza il titolo"
+  "nota": "strofa tra due ritornelli, senza il titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    13,
+    28
+   ],
+   "medio": [
+    33,
+    47
+   ],
+   "difficile": [
+    33,
+    39
+   ]
+  }
  },
  {
   "id": "UCMDW",
@@ -1230,7 +2385,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 56,
-  "nota": "filastrocca cumulativa, stop prima del nuovo anello"
+  "nota": "filastrocca cumulativa, stop prima del nuovo anello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    36,
+    56
+   ],
+   "medio": [
+    43,
+    56
+   ],
+   "difficile": [
+    50,
+    56
+   ]
+  }
  },
  {
   "id": "S6JC6",
@@ -1246,7 +2416,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 57,
-  "nota": "strofa sul picco, si ferma prima del titolo"
+  "nota": "strofa sul picco, si ferma prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    57,
+    72
+   ],
+   "medio": [
+    42,
+    57
+   ],
+   "difficile": [
+    42,
+    48
+   ]
+  }
  },
  {
   "id": "TG9YB",
@@ -1262,7 +2447,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 58,
-  "nota": "strofa tra i ritornelli, si ferma prima del titolo"
+  "nota": "strofa tra i ritornelli, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    82,
+    97
+   ],
+   "medio": [
+    43,
+    58
+   ],
+   "difficile": [
+    43,
+    49
+   ]
+  }
  },
  {
   "id": "6MDN6",
@@ -1278,7 +2478,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 54,
-  "nota": "pre-ritornello, stop prima del ritornello celebre"
+  "nota": "pre-ritornello, stop prima del ritornello celebre",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    34,
+    54
+   ],
+   "medio": [
+    40,
+    54
+   ],
+   "difficile": [
+    48,
+    54
+   ]
+  }
  },
  {
   "id": "PZK8M",
@@ -1294,7 +2509,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 39,
-  "nota": "strofa, si ferma prima del ritorno del titolo"
+  "nota": "strofa, si ferma prima del ritorno del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    46,
+    61
+   ],
+   "medio": [
+    24,
+    39
+   ],
+   "difficile": [
+    24,
+    30
+   ]
+  }
  },
  {
   "id": "8URQQ",
@@ -1310,7 +2540,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 65,
-  "nota": "chiusura di strofa e ponte, senza il titolo"
+  "nota": "chiusura di strofa e ponte, senza il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    29,
+    44
+   ],
+   "medio": [
+    50,
+    65
+   ],
+   "difficile": [
+    50,
+    56
+   ]
+  }
  },
  {
   "id": "VQKJA",
@@ -1326,7 +2571,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 145,
-  "nota": "ritornello finale, stop prima della ripresa iniziale"
+  "nota": "ritornello finale, stop prima della ripresa iniziale",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    125,
+    145
+   ],
+   "medio": [
+    131,
+    145
+   ],
+   "difficile": [
+    139,
+    145
+   ]
+  }
  },
  {
   "id": "7WFU6",
@@ -1340,7 +2600,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 61,
-  "nota": "seconda strofa, lontana dal titolo"
+  "nota": "seconda strofa, lontana dal titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    146,
+    161
+   ],
+   "medio": [
+    46,
+    61
+   ],
+   "difficile": [
+    46,
+    52
+   ]
+  }
  },
  {
   "id": "JGPUH",
@@ -1356,7 +2631,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 57,
-  "nota": "strofa che porta al ritornello, si ferma prima"
+  "nota": "strofa che porta al ritornello, si ferma prima",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    51,
+    66
+   ],
+   "medio": [
+    42,
+    57
+   ],
+   "difficile": [
+    42,
+    48
+   ]
+  }
  },
  {
   "id": "7BNJV",
@@ -1372,7 +2662,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 110,
-  "nota": "corsa del racconto, stop prima del grido più famoso"
+  "nota": "corsa del racconto, stop prima del grido più famoso",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    90,
+    110
+   ],
+   "medio": [
+    97,
+    110
+   ],
+   "difficile": [
+    104,
+    110
+   ]
+  }
  },
  {
   "id": "RUYVP",
@@ -1386,7 +2691,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 52,
-  "nota": "fine strofa, stop prima della frase del titolo"
+  "nota": "fine strofa, stop prima della frase del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    32,
+    52
+   ],
+   "medio": [
+    38,
+    52
+   ],
+   "difficile": [
+    46,
+    52
+   ]
+  }
  },
  {
   "id": "3PWH8",
@@ -1402,7 +2722,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 41,
-  "nota": "strofa veloce, titolo breve inevitabile"
+  "nota": "strofa veloce, titolo breve inevitabile",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    56,
+    71
+   ],
+   "medio": [
+    26,
+    41
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "GDXH9",
@@ -1418,7 +2753,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 47,
-  "nota": "strofa, stop prima del verso più cantato"
+  "nota": "strofa, stop prima del verso più cantato",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    27,
+    47
+   ],
+   "medio": [
+    33,
+    47
+   ],
+   "difficile": [
+    41,
+    47
+   ]
+  }
  },
  {
   "id": "EBBE3",
@@ -1435,7 +2785,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 56,
-  "nota": "ponte senza nome, tempi stimati (video più corto)"
+  "nota": "ponte senza nome, tempi stimati (video più corto)",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    39,
+    54
+   ],
+   "medio": [
+    41,
+    56
+   ],
+   "difficile": [
+    41,
+    47
+   ]
+  }
  },
  {
   "id": "HDHAG",
@@ -1451,7 +2816,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 39,
-  "nota": "strofa descrittiva, dopo il richiamo iniziale"
+  "nota": "strofa descrittiva, dopo il richiamo iniziale",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    17,
+    32
+   ],
+   "medio": [
+    24,
+    39
+   ],
+   "difficile": [
+    24,
+    30
+   ]
+  }
  },
  {
   "id": "59CRP",
@@ -1465,7 +2845,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 79,
-  "nota": "testo non allineato: spezzone a circa un terzo"
+  "nota": "testo non allineato: spezzone a circa un terzo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    64,
+    79
+   ],
+   "difficile": [
+    64,
+    70
+   ]
+  }
  },
  {
   "id": "M4SXR",
@@ -1481,7 +2876,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 67,
-  "nota": "pre-ritornello, si ferma prima del titolo"
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    67,
+    82
+   ],
+   "medio": [
+    52,
+    67
+   ],
+   "difficile": [
+    52,
+    58
+   ]
+  }
  },
  {
   "id": "7GVCH",
@@ -1497,7 +2907,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 75,
-  "nota": "strofa che porta al ritornello, stop prima"
+  "nota": "strofa che porta al ritornello, stop prima",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    97,
+    112
+   ],
+   "medio": [
+    60,
+    75
+   ],
+   "difficile": [
+    60,
+    66
+   ]
+  }
  },
  {
   "id": "2ZA4F",
@@ -1511,7 +2936,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 41,
-  "nota": "strofa dopo il primo grido, senza il nome"
+  "nota": "strofa dopo il primo grido, senza il nome",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    20,
+    35
+   ],
+   "medio": [
+    26,
+    41
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "5A6FW",
@@ -1527,7 +2967,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 63,
-  "nota": "strofa della lettera, lontana dal titolo"
+  "nota": "strofa della lettera, lontana dal titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    154,
+    169
+   ],
+   "medio": [
+    48,
+    63
+   ],
+   "difficile": [
+    48,
+    54
+   ]
+  }
  },
  {
   "id": "NF7K7",
@@ -1543,7 +2998,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 84,
-  "nota": "assolo e ripresa, stop prima del verso famoso"
+  "nota": "assolo e ripresa, stop prima del verso famoso",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    64,
+    84
+   ],
+   "medio": [
+    70,
+    84
+   ],
+   "difficile": [
+    78,
+    84
+   ]
+  }
  },
  {
   "id": "24QHS",
@@ -1559,7 +3029,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 40,
-  "nota": "strofa iniziale, prima del ritornello"
+  "nota": "strofa iniziale, prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    49,
+    64
+   ],
+   "medio": [
+    25,
+    40
+   ],
+   "difficile": [
+    25,
+    31
+   ]
+  }
  },
  {
   "id": "KNEFR",
@@ -1575,7 +3060,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 67,
-  "nota": "strofa dopo il ritornello, senza il titolo"
+  "nota": "strofa dopo il ritornello, senza il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    36,
+    51
+   ],
+   "medio": [
+    52,
+    67
+   ],
+   "difficile": [
+    52,
+    58
+   ]
+  }
  },
  {
   "id": "2V7VW",
@@ -1591,7 +3091,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 42,
-  "nota": "fine strofa, stop prima del ritornello celeberrimo"
+  "nota": "fine strofa, stop prima del ritornello celeberrimo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    22,
+    42
+   ],
+   "medio": [
+    29,
+    42
+   ],
+   "difficile": [
+    36,
+    42
+   ]
+  }
  },
  {
   "id": "Q73JD",
@@ -1605,7 +3120,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 33,
-  "nota": "strofa tra due richiami del titolo"
+  "nota": "strofa tra due richiami del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    13,
+    28
+   ],
+   "medio": [
+    18,
+    33
+   ],
+   "difficile": [
+    18,
+    24
+   ]
+  }
  },
  {
   "id": "D7WDC",
@@ -1619,7 +3149,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 44,
-  "nota": "elenco della strofa, stop prima del ritornello"
+  "nota": "elenco della strofa, stop prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    24,
+    44
+   ],
+   "medio": [
+    30,
+    44
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
  },
  {
   "id": "5TJNM",
@@ -1635,7 +3180,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 52,
-  "nota": "seconda strofa, evita l'attacco e il titolo"
+  "nota": "seconda strofa, evita l'attacco e il titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    12,
+    27
+   ],
+   "medio": [
+    37,
+    52
+   ],
+   "difficile": [
+    37,
+    43
+   ]
+  }
  },
  {
   "id": "UAGYA",
@@ -1651,7 +3211,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 104,
-  "nota": "strofa che porta al nome, si ferma prima"
+  "nota": "strofa che porta al nome, si ferma prima",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    65,
+    80
+   ],
+   "medio": [
+    89,
+    104
+   ],
+   "difficile": [
+    89,
+    95
+   ]
+  }
  },
  {
   "id": "P5DWA",
@@ -1667,7 +3242,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 61,
-  "nota": "strofa centrale, lontana dal ritornello"
+  "nota": "strofa centrale, lontana dal ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    36,
+    51
+   ],
+   "medio": [
+    46,
+    61
+   ],
+   "difficile": [
+    46,
+    52
+   ]
+  }
  },
  {
   "id": "H2GA2",
@@ -1684,7 +3274,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 71,
-  "nota": "ponte dopo i ritornelli, tempi stimati (+7 s)"
+  "nota": "ponte dopo i ritornelli, tempi stimati (+7 s)",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    43,
+    58
+   ],
+   "medio": [
+    56,
+    71
+   ],
+   "difficile": [
+    56,
+    62
+   ]
+  }
  },
  {
   "id": "XEQQY",
@@ -1698,7 +3303,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 54,
-  "nota": "strofa veloce, si ferma prima del ritornello"
+  "nota": "strofa veloce, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    20,
+    35
+   ],
+   "medio": [
+    39,
+    54
+   ],
+   "difficile": [
+    39,
+    45
+   ]
+  }
  },
  {
   "id": "YUD48",
@@ -1712,7 +3332,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 26,
-  "nota": "strofa tra due richiami del titolo"
+  "nota": "strofa tra due richiami del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    6,
+    21
+   ],
+   "medio": [
+    12,
+    26
+   ],
+   "difficile": [
+    12,
+    18
+   ]
+  }
  },
  {
   "id": "DJX55",
@@ -1728,7 +3363,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 34,
-  "nota": "strofa di navigazione, stop prima del ritornello"
+  "nota": "strofa di navigazione, stop prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    14,
+    34
+   ],
+   "medio": [
+    20,
+    34
+   ],
+   "difficile": [
+    28,
+    34
+   ]
+  }
  },
  {
   "id": "AS56G",
@@ -1744,7 +3394,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 84,
-  "nota": "pre-ritornello, stop prima della frase del titolo"
+  "nota": "pre-ritornello, stop prima della frase del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    64,
+    84
+   ],
+   "medio": [
+    70,
+    84
+   ],
+   "difficile": [
+    78,
+    84
+   ]
+  }
  },
  {
   "id": "NB3DU",
@@ -1760,7 +3425,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 62,
-  "nota": "fine dell'elenco, stop prima del ritornello celebre"
+  "nota": "fine dell'elenco, stop prima del ritornello celebre",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    42,
+    62
+   ],
+   "medio": [
+    48,
+    62
+   ],
+   "difficile": [
+    56,
+    62
+   ]
+  }
  },
  {
   "id": "WTWSN",
@@ -1776,7 +3456,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 45,
-  "nota": "strofa dei ricordi, senza il ritornello"
+  "nota": "strofa dei ricordi, senza il ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    8,
+    23
+   ],
+   "medio": [
+    30,
+    45
+   ],
+   "difficile": [
+    30,
+    36
+   ]
+  }
  },
  {
   "id": "NPNCF",
@@ -1792,7 +3487,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 118,
-  "nota": "strofa finale prima del ritornello, tempi +5 s"
+  "nota": "strofa finale prima del ritornello, tempi +5 s",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    127,
+    142
+   ],
+   "medio": [
+    103,
+    118
+   ],
+   "difficile": [
+    103,
+    109
+   ]
+  }
  },
  {
   "id": "ZWP3J",
@@ -1809,7 +3519,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 48,
-  "nota": "strofa veloce, stop prima del ritornello da cantare"
+  "nota": "strofa veloce, stop prima del ritornello da cantare",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    28,
+    48
+   ],
+   "medio": [
+    34,
+    48
+   ],
+   "difficile": [
+    42,
+    48
+   ]
+  }
  },
  {
   "id": "988AU",
@@ -1823,7 +3548,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 129,
-  "nota": "pre-ritornello, stop prima della frase del titolo"
+  "nota": "pre-ritornello, stop prima della frase del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    109,
+    129
+   ],
+   "medio": [
+    116,
+    129
+   ],
+   "difficile": [
+    123,
+    129
+   ]
+  }
  },
  {
   "id": "C3RNN",
@@ -1837,7 +3577,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 88,
-  "nota": "pre-ritornello, si ferma prima del titolo"
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    22,
+    37
+   ],
+   "medio": [
+    73,
+    88
+   ],
+   "difficile": [
+    73,
+    79
+   ]
+  }
  },
  {
   "id": "ZGR23",
@@ -1853,7 +3608,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 33,
-  "nota": "strofa breve tra i richiami del nome"
+  "nota": "strofa breve tra i richiami del nome",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    12,
+    27
+   ],
+   "medio": [
+    21,
+    33
+   ],
+   "difficile": [
+    21,
+    27
+   ]
+  }
  },
  {
   "id": "TKAMR",
@@ -1869,7 +3639,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 104,
-  "nota": "chitarra e strofa, stop prima del ritornello"
+  "nota": "chitarra e strofa, stop prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    84,
+    104
+   ],
+   "medio": [
+    91,
+    104
+   ],
+   "difficile": [
+    98,
+    104
+   ]
+  }
  },
  {
   "id": "48A8Z",
@@ -1885,7 +3670,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 27,
-  "nota": "strofa d'attacco, stop prima del verso in inglese"
+  "nota": "strofa d'attacco, stop prima del verso in inglese",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    7,
+    27
+   ],
+   "medio": [
+    13,
+    27
+   ],
+   "difficile": [
+    21,
+    27
+   ]
+  }
  },
  {
   "id": "Q7S7X",
@@ -1901,7 +3701,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 95,
-  "nota": "strofa centrale, evita il ritornello col titolo"
+  "nota": "strofa centrale, evita il ritornello col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    25,
+    40
+   ],
+   "medio": [
+    80,
+    95
+   ],
+   "difficile": [
+    80,
+    86
+   ]
+  }
  },
  {
   "id": "TU68H",
@@ -1917,7 +3732,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 39,
-  "nota": "elenco della strofa, titolo ovunque; tempi stimati"
+  "nota": "elenco della strofa, titolo ovunque; tempi stimati",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    2,
+    17
+   ],
+   "medio": [
+    24,
+    39
+   ],
+   "difficile": [
+    24,
+    30
+   ]
+  }
  },
  {
   "id": "4NYJJ",
@@ -1931,7 +3761,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 35,
-  "nota": "fine strofa, stop prima del ritornello col nome"
+  "nota": "fine strofa, stop prima del ritornello col nome",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    15,
+    35
+   ],
+   "medio": [
+    21,
+    35
+   ],
+   "difficile": [
+    29,
+    35
+   ]
+  }
  },
  {
   "id": "5QU9Y",
@@ -1947,7 +3792,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 75,
-  "nota": "pre-ritornello, stop prima della frase del titolo"
+  "nota": "pre-ritornello, stop prima della frase del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    55,
+    75
+   ],
+   "medio": [
+    61,
+    75
+   ],
+   "difficile": [
+    69,
+    75
+   ]
+  }
  },
  {
   "id": "AHGFK",
@@ -1964,7 +3824,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 53,
-  "nota": "strofa dopo l'attacco, senza il titolo"
+  "nota": "strofa dopo l'attacco, senza il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    13,
+    28
+   ],
+   "medio": [
+    38,
+    53
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
  },
  {
   "id": "J9GJ6",
@@ -1980,7 +3855,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 201,
-  "nota": "chiusura senza il titolo, ripetuto in ogni strofa"
+  "nota": "chiusura senza il titolo, ripetuto in ogni strofa",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    72,
+    87
+   ],
+   "medio": [
+    186,
+    201
+   ],
+   "difficile": [
+    186,
+    192
+   ]
+  }
  },
  {
   "id": "NWYEH",
@@ -1996,7 +3886,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 53,
-  "nota": "strofa della gita, tempi stimati (+17 s)"
+  "nota": "strofa della gita, tempi stimati (+17 s)",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    93,
+    108
+   ],
+   "medio": [
+    38,
+    53
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
  },
  {
   "id": "8DSW4",
@@ -2010,7 +3915,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 50,
-  "nota": "strofa dopo l'attacco col titolo"
+  "nota": "strofa dopo l'attacco col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    48,
+    63
+   ],
+   "medio": [
+    35,
+    50
+   ],
+   "difficile": [
+    35,
+    41
+   ]
+  }
  },
  {
   "id": "8TSQU",
@@ -2026,7 +3946,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 32,
-  "nota": "prima strofa, dopo l'attacco col titolo"
+  "nota": "prima strofa, dopo l'attacco col titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    17,
+    32
+   ],
+   "difficile": [
+    17,
+    23
+   ]
+  }
  },
  {
   "id": "KUCFP",
@@ -2043,7 +3978,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 51,
-  "nota": "fine strofa, stop prima del ritornello celebre"
+  "nota": "fine strofa, stop prima del ritornello celebre",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    31,
+    51
+   ],
+   "medio": [
+    38,
+    51
+   ],
+   "difficile": [
+    45,
+    51
+   ]
+  }
  },
  {
   "id": "RJQ34",
@@ -2060,7 +4010,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 29,
-  "nota": "strofa tra due richiami del titolo"
+  "nota": "strofa tra due richiami del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    136,
+    151
+   ],
+   "medio": [
+    14,
+    29
+   ],
+   "difficile": [
+    14,
+    20
+   ]
+  }
  },
  {
   "id": "EQEYX",
@@ -2076,7 +4041,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 38,
-  "nota": "strofa d'apertura, lontana dal titolo"
+  "nota": "strofa d'apertura, lontana dal titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    51,
+    66
+   ],
+   "medio": [
+    23,
+    38
+   ],
+   "difficile": [
+    23,
+    29
+   ]
+  }
  },
  {
   "id": "5A7K3",
@@ -2093,7 +4073,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 59,
-  "nota": "strofa tra i ritornelli, senza il titolo"
+  "nota": "strofa tra i ritornelli, senza il titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    21,
+    36
+   ],
+   "medio": [
+    44,
+    59
+   ],
+   "difficile": [
+    44,
+    50
+   ]
+  }
  },
  {
   "id": "KS5T6",
@@ -2109,7 +4104,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 94,
-  "nota": "fine strofa, stop prima del ritornello celebre"
+  "nota": "fine strofa, stop prima del ritornello celebre",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    74,
+    94
+   ],
+   "medio": [
+    80,
+    94
+   ],
+   "difficile": [
+    88,
+    94
+   ]
+  }
  },
  {
   "id": "ACTPG",
@@ -2125,7 +4135,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 57,
-  "nota": "pre-ritornello, stop prima della frase del titolo"
+  "nota": "pre-ritornello, stop prima della frase del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    37,
+    57
+   ],
+   "medio": [
+    43,
+    57
+   ],
+   "difficile": [
+    51,
+    57
+   ]
+  }
  },
  {
   "id": "5P3TQ",
@@ -2139,7 +4164,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 35,
-  "nota": "strofa iniziale, si ferma prima del ritornello"
+  "nota": "strofa iniziale, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    48,
+    63
+   ],
+   "medio": [
+    20,
+    35
+   ],
+   "difficile": [
+    20,
+    26
+   ]
+  }
  },
  {
   "id": "BUT9Q",
@@ -2156,7 +4196,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 53,
-  "nota": "strofa in inglese, si ferma prima del titolo"
+  "nota": "strofa in inglese, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    52,
+    67
+   ],
+   "medio": [
+    38,
+    53
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
  },
  {
   "id": "EHD5Z",
@@ -2174,7 +4229,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 78,
-  "nota": "ritornello senza le parole del titolo"
+  "nota": "ritornello senza le parole del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    61,
+    76
+   ],
+   "medio": [
+    63,
+    78
+   ],
+   "difficile": [
+    63,
+    69
+   ]
+  }
  },
  {
   "id": "2MJ9U",
@@ -2190,7 +4260,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 144,
-  "nota": "fine strofa, stop prima del ritornello col titolo"
+  "nota": "fine strofa, stop prima del ritornello col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    124,
+    144
+   ],
+   "medio": [
+    131,
+    144
+   ],
+   "difficile": [
+    138,
+    144
+   ]
+  }
  },
  {
   "id": "SNXNY",
@@ -2207,7 +4292,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 71,
-  "nota": "pre-ritornello, stop prima della frase del titolo"
+  "nota": "pre-ritornello, stop prima della frase del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    51,
+    71
+   ],
+   "medio": [
+    57,
+    71
+   ],
+   "difficile": [
+    65,
+    71
+   ]
+  }
  },
  {
   "id": "YKQWC",
@@ -2223,7 +4323,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 67,
-  "nota": "seconda strofa, si ferma prima del ritornello"
+  "nota": "seconda strofa, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    17,
+    32
+   ],
+   "medio": [
+    52,
+    67
+   ],
+   "difficile": [
+    52,
+    58
+   ]
+  }
  },
  {
   "id": "PPB4H",
@@ -2240,7 +4355,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 57,
-  "nota": "strofa iniziale, tempi stimati (+15 s)"
+  "nota": "strofa iniziale, tempi stimati (+15 s)",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    40,
+    55
+   ],
+   "medio": [
+    42,
+    57
+   ],
+   "difficile": [
+    42,
+    48
+   ]
+  }
  },
  {
   "id": "TJ3BU",
@@ -2256,7 +4386,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 75,
-  "nota": "seconda strofa, prima del ritornello"
+  "nota": "seconda strofa, prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    18,
+    33
+   ],
+   "medio": [
+    60,
+    75
+   ],
+   "difficile": [
+    60,
+    66
+   ]
+  }
  },
  {
   "id": "8R9MU",
@@ -2272,7 +4417,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 58,
-  "nota": "fine strofa, stop prima del ritornello celebre"
+  "nota": "fine strofa, stop prima del ritornello celebre",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    38,
+    58
+   ],
+   "medio": [
+    45,
+    58
+   ],
+   "difficile": [
+    52,
+    58
+   ]
+  }
  },
  {
   "id": "6AGWA",
@@ -2288,7 +4448,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 66,
-  "nota": "strofa tra due richiami del titolo"
+  "nota": "strofa tra due richiami del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    43,
+    58
+   ],
+   "medio": [
+    51,
+    66
+   ],
+   "difficile": [
+    51,
+    57
+   ]
+  }
  },
  {
   "id": "3MUPY",
@@ -2305,7 +4480,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 25,
-  "nota": "strofa, tempi molto incerti (video più corto)"
+  "nota": "strofa, tempi molto incerti (video più corto)",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    60,
+    75
+   ],
+   "medio": [
+    10,
+    25
+   ],
+   "difficile": [
+    10,
+    16
+   ]
+  }
  },
  {
   "id": "3SUMF",
@@ -2322,7 +4512,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 46,
-  "nota": "seconda strofa, si ferma prima del ritornello"
+  "nota": "seconda strofa, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    13,
+    28
+   ],
+   "medio": [
+    31,
+    46
+   ],
+   "difficile": [
+    31,
+    37
+   ]
+  }
  },
  {
   "id": "J7V8A",
@@ -2336,7 +4541,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 55,
-  "nota": "strofa tra due richiami del titolo"
+  "nota": "strofa tra due richiami del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    29,
+    44
+   ],
+   "medio": [
+    40,
+    55
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
  },
  {
   "id": "8P4XA",
@@ -2350,7 +4570,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 44,
-  "nota": "strofa motivazionale, stop prima del titolo"
+  "nota": "strofa motivazionale, stop prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    24,
+    44
+   ],
+   "medio": [
+    30,
+    44
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
  },
  {
   "id": "FJ4ZB",
@@ -2364,7 +4599,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 25,
-  "nota": "strofa iniziale, tempi stimati (video più corto)"
+  "nota": "strofa iniziale, tempi stimati (video più corto)",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    19,
+    34
+   ],
+   "medio": [
+    10,
+    25
+   ],
+   "difficile": [
+    10,
+    16
+   ]
+  }
  },
  {
   "id": "AQW7B",
@@ -2380,7 +4630,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 40,
-  "nota": "fine strofa, stop prima del ritornello col titolo"
+  "nota": "fine strofa, stop prima del ritornello col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    20,
+    40
+   ],
+   "medio": [
+    26,
+    40
+   ],
+   "difficile": [
+    34,
+    40
+   ]
+  }
  },
  {
   "id": "75SG7",
@@ -2396,7 +4661,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 82,
-  "nota": "seconda strofa narrativa, si ferma prima del ritornello"
+  "nota": "seconda strofa narrativa, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    27,
+    42
+   ],
+   "medio": [
+    70,
+    82
+   ],
+   "difficile": [
+    70,
+    76
+   ]
+  }
  },
  {
   "id": "ZZ4V6",
@@ -2413,7 +4693,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 58,
-  "nota": "strofa iniziale, tempi stimati (+20 s)"
+  "nota": "strofa iniziale, tempi stimati (+20 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    74,
+    89
+   ],
+   "medio": [
+    43,
+    58
+   ],
+   "difficile": [
+    43,
+    49
+   ]
+  }
  },
  {
   "id": "YHHX4",
@@ -2430,7 +4725,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 97,
-  "nota": "fine strofa, stop prima del verso col titolo"
+  "nota": "fine strofa, stop prima del verso col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    77,
+    97
+   ],
+   "medio": [
+    83,
+    97
+   ],
+   "difficile": [
+    91,
+    97
+   ]
+  }
  },
  {
   "id": "UKC42",
@@ -2446,7 +4756,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 60,
-  "nota": "strofa dopo i ritornelli, senza il titolo"
+  "nota": "strofa dopo i ritornelli, senza il titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    45,
+    60
+   ],
+   "difficile": [
+    45,
+    51
+   ]
+  }
  },
  {
   "id": "349T6",
@@ -2462,7 +4787,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 27,
-  "nota": "strofa d'apertura, si ferma prima del titolo"
+  "nota": "strofa d'apertura, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    14,
+    29
+   ],
+   "medio": [
+    12,
+    27
+   ],
+   "difficile": [
+    12,
+    18
+   ]
+  }
  },
  {
   "id": "483P7",
@@ -2479,7 +4819,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 90,
-  "nota": "strofa in inglese, si ferma prima del ritornello"
+  "nota": "strofa in inglese, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    49,
+    64
+   ],
+   "medio": [
+    75,
+    90
+   ],
+   "difficile": [
+    75,
+    81
+   ]
+  }
  },
  {
   "id": "TEVBX",
@@ -2495,7 +4850,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 64,
-  "nota": "pre-ritornello, stop prima della frase del titolo"
+  "nota": "pre-ritornello, stop prima della frase del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    44,
+    64
+   ],
+   "medio": [
+    50,
+    64
+   ],
+   "difficile": [
+    58,
+    64
+   ]
+  }
  },
  {
   "id": "ZZXS9",
@@ -2511,7 +4881,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 105,
-  "nota": "ritornello, stop prima della sua frase più nota"
+  "nota": "ritornello, stop prima della sua frase più nota",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    85,
+    105
+   ],
+   "medio": [
+    91,
+    105
+   ],
+   "difficile": [
+    99,
+    105
+   ]
+  }
  },
  {
   "id": "2534S",
@@ -2527,7 +4912,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 132,
-  "nota": "testo mancante: spezzone attorno al picco di ascolto"
+  "nota": "testo mancante: spezzone attorno al picco di ascolto",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    124,
+    139
+   ],
+   "medio": [
+    117,
+    132
+   ],
+   "difficile": [
+    117,
+    123
+   ]
+  }
  },
  {
   "id": "ZRG2Y",
@@ -2544,7 +4944,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 79,
-  "nota": "strofa dei ricordi, prima del nome"
+  "nota": "strofa dei ricordi, prima del nome",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    38,
+    53
+   ],
+   "medio": [
+    64,
+    79
+   ],
+   "difficile": [
+    64,
+    70
+   ]
+  }
  },
  {
   "id": "BTS5U",
@@ -2560,7 +4975,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 69,
-  "nota": "seconda strofa, si ferma prima del titolo"
+  "nota": "seconda strofa, si ferma prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    41,
+    56
+   ],
+   "medio": [
+    54,
+    69
+   ],
+   "difficile": [
+    54,
+    60
+   ]
+  }
  },
  {
   "id": "863H9",
@@ -2578,7 +5008,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 60,
-  "nota": "strofa e pre-ritornello, senza il grido iniziale"
+  "nota": "strofa e pre-ritornello, senza il grido iniziale",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    9,
+    24
+   ],
+   "medio": [
+    45,
+    60
+   ],
+   "difficile": [
+    45,
+    51
+   ]
+  }
  },
  {
   "id": "N7RH5",
@@ -2595,7 +5040,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 42,
-  "nota": "fine strofa, stop prima del ritornello celebre"
+  "nota": "fine strofa, stop prima del ritornello celebre",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    22,
+    42
+   ],
+   "medio": [
+    28,
+    42
+   ],
+   "difficile": [
+    36,
+    42
+   ]
+  }
  },
  {
   "id": "G5EC8",
@@ -2611,7 +5071,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 154,
-  "nota": "ritornello senza titolo, tempi incerti (+63 s)"
+  "nota": "ritornello senza titolo, tempi incerti (+63 s)",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    130,
+    145
+   ],
+   "medio": [
+    139,
+    154
+   ],
+   "difficile": [
+    139,
+    145
+   ]
+  }
  },
  {
   "id": "ZK644",
@@ -2628,7 +5103,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 145,
-  "nota": "strofa rap, tempi molto incerti (+102 s)"
+  "nota": "strofa rap, tempi molto incerti (+102 s)",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    162,
+    177
+   ],
+   "medio": [
+    130,
+    145
+   ],
+   "difficile": [
+    130,
+    136
+   ]
+  }
  },
  {
   "id": "538AK",
@@ -2644,7 +5134,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 67,
-  "nota": "prima strofa dopo il lungo intro"
+  "nota": "prima strofa dopo il lungo intro",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    167,
+    182
+   ],
+   "medio": [
+    52,
+    67
+   ],
+   "difficile": [
+    52,
+    58
+   ]
+  }
  },
  {
   "id": "Z4Q92",
@@ -2658,7 +5163,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 62,
-  "nota": "fine strofa, stop prima della domanda del titolo"
+  "nota": "fine strofa, stop prima della domanda del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    42,
+    62
+   ],
+   "medio": [
+    48,
+    62
+   ],
+   "difficile": [
+    56,
+    62
+   ]
+  }
  },
  {
   "id": "BH749",
@@ -2675,7 +5195,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 88,
-  "nota": "fine strofa, stop prima del ritornello celebre"
+  "nota": "fine strofa, stop prima del ritornello celebre",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    68,
+    88
+   ],
+   "medio": [
+    75,
+    88
+   ],
+   "difficile": [
+    82,
+    88
+   ]
+  }
  },
  {
   "id": "B62E9",
@@ -2692,7 +5227,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 43,
-  "nota": "strofa tra due richiami del titolo"
+  "nota": "strofa tra due richiami del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    91,
+    106
+   ],
+   "medio": [
+    28,
+    43
+   ],
+   "difficile": [
+    28,
+    34
+   ]
+  }
  },
  {
   "id": "5XPF9",
@@ -2708,7 +5258,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 76,
-  "nota": "fine strofa, stop prima dell'invocazione famosa"
+  "nota": "fine strofa, stop prima dell'invocazione famosa",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    56,
+    76
+   ],
+   "medio": [
+    62,
+    76
+   ],
+   "difficile": [
+    70,
+    76
+   ]
+  }
  },
  {
   "id": "3T6M5",
@@ -2725,7 +5290,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 82,
-  "nota": "fine strofa, stop prima del ritornello celeberrimo"
+  "nota": "fine strofa, stop prima del ritornello celeberrimo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    62,
+    82
+   ],
+   "medio": [
+    68,
+    82
+   ],
+   "difficile": [
+    76,
+    82
+   ]
+  }
  },
  {
   "id": "GMSVM",
@@ -2739,7 +5319,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 105,
-  "nota": "strofa della favola, tempi incerti (+36 s)"
+  "nota": "strofa della favola, tempi incerti (+36 s)",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    110,
+    125
+   ],
+   "medio": [
+    90,
+    105
+   ],
+   "difficile": [
+    90,
+    96
+   ]
+  }
  },
  {
   "id": "YDUZM",
@@ -2755,7 +5350,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 72,
-  "nota": "seconda parte di strofa, senza il titolo"
+  "nota": "seconda parte di strofa, senza il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    30,
+    45
+   ],
+   "medio": [
+    57,
+    72
+   ],
+   "difficile": [
+    57,
+    63
+   ]
+  }
  },
  {
   "id": "MR2NY",
@@ -2771,7 +5381,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 48,
-  "nota": "strofa, stop prima del ritornello col titolo"
+  "nota": "strofa, stop prima del ritornello col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    28,
+    48
+   ],
+   "medio": [
+    34,
+    48
+   ],
+   "difficile": [
+    42,
+    48
+   ]
+  }
  },
  {
   "id": "EJ4BP",
@@ -2788,7 +5413,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 86,
-  "nota": "strofa iniziale, tempi stimati (+45 s)"
+  "nota": "strofa iniziale, tempi stimati (+45 s)",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    93,
+    108
+   ],
+   "medio": [
+    71,
+    86
+   ],
+   "difficile": [
+    71,
+    77
+   ]
+  }
  },
  {
   "id": "DZJUS",
@@ -2804,7 +5444,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 56,
-  "nota": "strofa del racconto, lontana dal titolo"
+  "nota": "strofa del racconto, lontana dal titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    98,
+    113
+   ],
+   "medio": [
+    41,
+    56
+   ],
+   "difficile": [
+    41,
+    47
+   ]
+  }
  },
  {
   "id": "FU66Y",
@@ -2820,7 +5475,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 55,
-  "nota": "strofa, stop prima del verso col titolo"
+  "nota": "strofa, stop prima del verso col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    35,
+    55
+   ],
+   "medio": [
+    41,
+    55
+   ],
+   "difficile": [
+    49,
+    55
+   ]
+  }
  },
  {
   "id": "NBANH",
@@ -2837,7 +5507,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 45,
-  "nota": "dialogo della strofa, tempi stimati (+12 s)"
+  "nota": "dialogo della strofa, tempi stimati (+12 s)",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    13,
+    28
+   ],
+   "medio": [
+    30,
+    45
+   ],
+   "difficile": [
+    30,
+    36
+   ]
+  }
  },
  {
   "id": "BCWHY",
@@ -2854,7 +5539,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 100,
-  "nota": "fine strofa, si ferma prima del ritornello"
+  "nota": "fine strofa, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    85,
+    100
+   ],
+   "medio": [
+    85,
+    100
+   ],
+   "difficile": [
+    85,
+    91
+   ]
+  }
  },
  {
   "id": "4P7FA",
@@ -2870,7 +5570,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 76,
-  "nota": "seconda strofa, dopo il richiamo del titolo"
+  "nota": "seconda strofa, dopo il richiamo del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    11,
+    26
+   ],
+   "medio": [
+    61,
+    76
+   ],
+   "difficile": [
+    61,
+    67
+   ]
+  }
  },
  {
   "id": "SD8AX",
@@ -2887,7 +5602,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 56,
-  "nota": "strofa tra due ritornelli col titolo"
+  "nota": "strofa tra due ritornelli col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    10,
+    25
+   ],
+   "medio": [
+    44,
+    56
+   ],
+   "difficile": [
+    44,
+    50
+   ]
+  }
  },
  {
   "id": "9KUVY",
@@ -2903,7 +5633,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 45,
-  "nota": "strofa centrale, lontana dal titolo"
+  "nota": "strofa centrale, lontana dal titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    64,
+    79
+   ],
+   "medio": [
+    30,
+    45
+   ],
+   "difficile": [
+    30,
+    36
+   ]
+  }
  },
  {
   "id": "FKFP2",
@@ -2919,7 +5664,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 41,
-  "nota": "strofa iniziale, si ferma prima del ritornello"
+  "nota": "strofa iniziale, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    114,
+    129
+   ],
+   "medio": [
+    26,
+    41
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "975VU",
@@ -2935,7 +5695,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 47,
-  "nota": "racconto della strofa, stop prima del ritornello"
+  "nota": "racconto della strofa, stop prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    27,
+    47
+   ],
+   "medio": [
+    33,
+    47
+   ],
+   "difficile": [
+    41,
+    47
+   ]
+  }
  },
  {
   "id": "TUVP4",
@@ -2951,7 +5726,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 80,
-  "nota": "pre-ritornello, stop prima della frase del titolo"
+  "nota": "pre-ritornello, stop prima della frase del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    60,
+    80
+   ],
+   "medio": [
+    66,
+    80
+   ],
+   "difficile": [
+    74,
+    80
+   ]
+  }
  },
  {
   "id": "6JWK9",
@@ -2967,7 +5757,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 81,
-  "nota": "seconda strofa di viaggio, prima del ritornello"
+  "nota": "seconda strofa di viaggio, prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    111,
+    126
+   ],
+   "medio": [
+    66,
+    81
+   ],
+   "difficile": [
+    66,
+    72
+   ]
+  }
  },
  {
   "id": "FHC8D",
@@ -2983,7 +5788,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 77,
-  "nota": "fine strofa, stop prima del ritornello col titolo"
+  "nota": "fine strofa, stop prima del ritornello col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    57,
+    77
+   ],
+   "medio": [
+    63,
+    77
+   ],
+   "difficile": [
+    71,
+    77
+   ]
+  }
  },
  {
   "id": "UGH3Z",
@@ -2997,7 +5817,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 56,
-  "nota": "strofa parlata, si ferma prima del ritornello"
+  "nota": "strofa parlata, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    58,
+    73
+   ],
+   "medio": [
+    41,
+    56
+   ],
+   "difficile": [
+    41,
+    47
+   ]
+  }
  },
  {
   "id": "UY7VX",
@@ -3013,7 +5848,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 53,
-  "nota": "strofa sul picco, prima del ritornello"
+  "nota": "strofa sul picco, prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    35,
+    50
+   ],
+   "medio": [
+    38,
+    53
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
  },
  {
   "id": "5X2AQ",
@@ -3029,7 +5879,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 91,
-  "nota": "pre-ritornello, stop prima della domanda del titolo"
+  "nota": "pre-ritornello, stop prima della domanda del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    71,
+    91
+   ],
+   "medio": [
+    77,
+    91
+   ],
+   "difficile": [
+    85,
+    91
+   ]
+  }
  },
  {
   "id": "6VBGT",
@@ -3045,7 +5910,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 60,
-  "nota": "strofa dell'appuntamento, prima del ritornello"
+  "nota": "strofa dell'appuntamento, prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    63,
+    78
+   ],
+   "medio": [
+    45,
+    60
+   ],
+   "difficile": [
+    45,
+    51
+   ]
+  }
  },
  {
   "id": "3QDPZ",
@@ -3062,7 +5942,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 56,
-  "nota": "strofa centrale, lontana dal ritornello"
+  "nota": "strofa centrale, lontana dal ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    158,
+    173
+   ],
+   "medio": [
+    41,
+    56
+   ],
+   "difficile": [
+    41,
+    47
+   ]
+  }
  },
  {
   "id": "KJWJW",
@@ -3078,7 +5973,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 41,
-  "nota": "strofa iniziale, si ferma prima del ritornello"
+  "nota": "strofa iniziale, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    68,
+    83
+   ],
+   "medio": [
+    26,
+    41
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "VF3A7",
@@ -3092,7 +6002,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 52,
-  "nota": "prima strofa, lontana dal titolo"
+  "nota": "prima strofa, lontana dal titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    53,
+    68
+   ],
+   "medio": [
+    37,
+    52
+   ],
+   "difficile": [
+    37,
+    43
+   ]
+  }
  },
  {
   "id": "HMTQQ",
@@ -3109,7 +6034,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 45,
-  "nota": "pre-ritornello, si ferma prima del titolo"
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    38,
+    53
+   ],
+   "medio": [
+    30,
+    45
+   ],
+   "difficile": [
+    30,
+    36
+   ]
+  }
  },
  {
   "id": "YVCQS",
@@ -3123,7 +6063,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 38,
-  "nota": "coda del ritornello, senza le parole del titolo"
+  "nota": "coda del ritornello, senza le parole del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    74,
+    89
+   ],
+   "medio": [
+    23,
+    38
+   ],
+   "difficile": [
+    23,
+    29
+   ]
+  }
  },
  {
   "id": "NN86F",
@@ -3140,7 +6095,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 74,
-  "nota": "seconda strofa, stop prima del ritornello"
+  "nota": "seconda strofa, stop prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    54,
+    74
+   ],
+   "medio": [
+    60,
+    74
+   ],
+   "difficile": [
+    68,
+    74
+   ]
+  }
  },
  {
   "id": "ZYB7F",
@@ -3157,7 +6127,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 41,
-  "nota": "strofa tra i ritornelli, senza il titolo"
+  "nota": "strofa tra i ritornelli, senza il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    26,
+    41
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "KACBE",
@@ -3173,7 +6158,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 55,
-  "nota": "strofa veloce dopo il ritornello, senza titolo"
+  "nota": "strofa veloce dopo il ritornello, senza titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    14,
+    29
+   ],
+   "medio": [
+    40,
+    55
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
  },
  {
   "id": "WVH6Z",
@@ -3190,7 +6190,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 55,
-  "nota": "strofa rap della serenata, tempi stimati (-21 s)"
+  "nota": "strofa rap della serenata, tempi stimati (-21 s)",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    64,
+    79
+   ],
+   "medio": [
+    40,
+    55
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
  },
  {
   "id": "H3DFN",
@@ -3206,7 +6221,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 68,
-  "nota": "strofa centrale, tempi stimati (+5 s)"
+  "nota": "strofa centrale, tempi stimati (+5 s)",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    85,
+    100
+   ],
+   "medio": [
+    53,
+    68
+   ],
+   "difficile": [
+    53,
+    59
+   ]
+  }
  },
  {
   "id": "DX333",
@@ -3222,7 +6252,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 85,
-  "nota": "seconda strofa, prima del ritornello"
+  "nota": "seconda strofa, prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    55,
+    70
+   ],
+   "medio": [
+    70,
+    85
+   ],
+   "difficile": [
+    70,
+    76
+   ]
+  }
  },
  {
   "id": "F5JMS",
@@ -3236,7 +6281,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 35,
-  "nota": "strofa d'attacco, stop prima del ritornello celebre"
+  "nota": "strofa d'attacco, stop prima del ritornello celebre",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    15,
+    35
+   ],
+   "medio": [
+    21,
+    35
+   ],
+   "difficile": [
+    29,
+    35
+   ]
+  }
  },
  {
   "id": "VTVJZ",
@@ -3252,7 +6312,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 73,
-  "nota": "pre-ritornello, stop prima della frase del titolo"
+  "nota": "pre-ritornello, stop prima della frase del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    53,
+    73
+   ],
+   "medio": [
+    59,
+    73
+   ],
+   "difficile": [
+    67,
+    73
+   ]
+  }
  },
  {
   "id": "8VZ2V",
@@ -3268,7 +6343,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 102,
-  "nota": "fine strofa, stop prima del verso più citato"
+  "nota": "fine strofa, stop prima del verso più citato",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    82,
+    102
+   ],
+   "medio": [
+    89,
+    102
+   ],
+   "difficile": [
+    96,
+    102
+   ]
+  }
  },
  {
   "id": "VCUWN",
@@ -3284,7 +6374,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 63,
-  "nota": "strofa rap tra i ritornelli, senza il titolo"
+  "nota": "strofa rap tra i ritornelli, senza il titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    30,
+    45
+   ],
+   "medio": [
+    48,
+    63
+   ],
+   "difficile": [
+    48,
+    54
+   ]
+  }
  },
  {
   "id": "Z84J8",
@@ -3301,7 +6406,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 55,
-  "nota": "strofa centrale, lontana dal titolo"
+  "nota": "strofa centrale, lontana dal titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    14,
+    29
+   ],
+   "medio": [
+    40,
+    55
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
  },
  {
   "id": "VQPUJ",
@@ -3318,7 +6438,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 51,
-  "nota": "strofa centrale, tempi stimati (-9 s)"
+  "nota": "strofa centrale, tempi stimati (-9 s)",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    72,
+    87
+   ],
+   "medio": [
+    36,
+    51
+   ],
+   "difficile": [
+    36,
+    42
+   ]
+  }
  },
  {
   "id": "UQDYR",
@@ -3334,7 +6469,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 42,
-  "nota": "prima strofa, prima del ritornello"
+  "nota": "prima strofa, prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    30,
+    45
+   ],
+   "medio": [
+    27,
+    42
+   ],
+   "difficile": [
+    27,
+    33
+   ]
+  }
  },
  {
   "id": "YURYD",
@@ -3348,7 +6498,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 93,
-  "nota": "pre-ritornello, stop prima del ritornello col titolo"
+  "nota": "pre-ritornello, stop prima del ritornello col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    73,
+    93
+   ],
+   "medio": [
+    79,
+    93
+   ],
+   "difficile": [
+    87,
+    93
+   ]
+  }
  },
  {
   "id": "FXSPA",
@@ -3362,7 +6527,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 133,
-  "nota": "strofa finale, stop prima della ripresa iniziale"
+  "nota": "strofa finale, stop prima della ripresa iniziale",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    113,
+    133
+   ],
+   "medio": [
+    120,
+    133
+   ],
+   "difficile": [
+    127,
+    133
+   ]
+  }
  },
  {
   "id": "5ZU8X",
@@ -3378,7 +6558,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 56,
-  "nota": "elenco satirico, stop prima del ritornello"
+  "nota": "elenco satirico, stop prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    36,
+    56
+   ],
+   "medio": [
+    42,
+    56
+   ],
+   "difficile": [
+    50,
+    56
+   ]
+  }
  },
  {
   "id": "TD6C8",
@@ -3394,7 +6589,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 69,
-  "nota": "strofa soul, si ferma prima del ritornello"
+  "nota": "strofa soul, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    74,
+    89
+   ],
+   "medio": [
+    54,
+    69
+   ],
+   "difficile": [
+    54,
+    60
+   ]
+  }
  },
  {
   "id": "ZTQYK",
@@ -3410,7 +6620,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 98,
-  "nota": "strofa rap dei ricordi, evita il ritornello"
+  "nota": "strofa rap dei ricordi, evita il ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    14,
+    29
+   ],
+   "medio": [
+    83,
+    98
+   ],
+   "difficile": [
+    83,
+    89
+   ]
+  }
  },
  {
   "id": "MRCXB",
@@ -3426,7 +6651,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 69,
-  "nota": "strofa senza il nome, prima del ritornello"
+  "nota": "strofa senza il nome, prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    74,
+    89
+   ],
+   "medio": [
+    54,
+    69
+   ],
+   "difficile": [
+    54,
+    60
+   ]
+  }
  },
  {
   "id": "TJTSE",
@@ -3442,7 +6682,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 47,
-  "nota": "strofa iniziale, lontana dal titolo"
+  "nota": "strofa iniziale, lontana dal titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    62,
+    77
+   ],
+   "medio": [
+    32,
+    47
+   ],
+   "difficile": [
+    32,
+    38
+   ]
+  }
  },
  {
   "id": "AC2KR",
@@ -3458,7 +6713,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 101,
-  "nota": "pre-ritornello, stop prima della frase del titolo"
+  "nota": "pre-ritornello, stop prima della frase del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    81,
+    101
+   ],
+   "medio": [
+    88,
+    101
+   ],
+   "difficile": [
+    95,
+    101
+   ]
+  }
  },
  {
   "id": "AJF9N",
@@ -3475,7 +6745,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 53,
-  "nota": "strofa e pre-ritornello, senza il titolo"
+  "nota": "strofa e pre-ritornello, senza il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    45,
+    60
+   ],
+   "medio": [
+    38,
+    53
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
  },
  {
   "id": "HWR2S",
@@ -3492,7 +6777,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 78,
-  "nota": "fine strofa, stop prima del verso più famoso"
+  "nota": "fine strofa, stop prima del verso più famoso",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    58,
+    78
+   ],
+   "medio": [
+    64,
+    78
+   ],
+   "difficile": [
+    72,
+    78
+   ]
+  }
  },
  {
   "id": "AGTY8",
@@ -3509,7 +6809,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 34,
-  "nota": "strofa tra due richiami del nome"
+  "nota": "strofa tra due richiami del nome",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    62,
+    77
+   ],
+   "medio": [
+    19,
+    34
+   ],
+   "difficile": [
+    19,
+    25
+   ]
+  }
  },
  {
   "id": "T2E8U",
@@ -3525,7 +6840,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 39,
-  "nota": "strofa d'attacco, stop prima del ritornello"
+  "nota": "strofa d'attacco, stop prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    19,
+    39
+   ],
+   "medio": [
+    25,
+    39
+   ],
+   "difficile": [
+    33,
+    39
+   ]
+  }
  },
  {
   "id": "H3YSN",
@@ -3542,7 +6872,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 63,
-  "nota": "pre-ritornello, si ferma prima del titolo"
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    48,
+    63
+   ],
+   "difficile": [
+    48,
+    54
+   ]
+  }
  },
  {
   "id": "RZJUN",
@@ -3558,7 +6903,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 52,
-  "nota": "seconda parte di strofa, prima del ritornello"
+  "nota": "seconda parte di strofa, prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    26,
+    41
+   ],
+   "medio": [
+    37,
+    52
+   ],
+   "difficile": [
+    37,
+    43
+   ]
+  }
  },
  {
   "id": "6XSCJ",
@@ -3576,7 +6936,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 50,
-  "nota": "strofa in inglese, lontana dal ritornello"
+  "nota": "strofa in inglese, lontana dal ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    2,
+    17
+   ],
+   "medio": [
+    35,
+    50
+   ],
+   "difficile": [
+    35,
+    41
+   ]
+  }
  },
  {
   "id": "JDM8H",
@@ -3592,7 +6967,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 75,
-  "nota": "strofa della notte al mare, tempi stimati (+33 s)"
+  "nota": "strofa della notte al mare, tempi stimati (+33 s)",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    85,
+    100
+   ],
+   "medio": [
+    60,
+    75
+   ],
+   "difficile": [
+    60,
+    66
+   ]
+  }
  },
  {
   "id": "UGA6Y",
@@ -3608,7 +6998,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 59,
-  "nota": "elenco del ritornello, stop prima del verso chiave"
+  "nota": "elenco del ritornello, stop prima del verso chiave",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    39,
+    59
+   ],
+   "medio": [
+    46,
+    59
+   ],
+   "difficile": [
+    53,
+    59
+   ]
+  }
  },
  {
   "id": "JXACJ",
@@ -3624,7 +7029,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 43,
-  "nota": "strofa tra due richiami del nome"
+  "nota": "strofa tra due richiami del nome",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    32,
+    47
+   ],
+   "medio": [
+    28,
+    43
+   ],
+   "difficile": [
+    28,
+    34
+   ]
+  }
  },
  {
   "id": "XB9NX",
@@ -3640,7 +7060,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 86,
-  "nota": "duetto, stop prima del ritornello col titolo"
+  "nota": "duetto, stop prima del ritornello col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    66,
+    86
+   ],
+   "medio": [
+    72,
+    86
+   ],
+   "difficile": [
+    80,
+    86
+   ]
+  }
  },
  {
   "id": "4AXF5",
@@ -3657,7 +7092,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 33,
-  "nota": "strofa parlata, stop prima del ritornello celebre"
+  "nota": "strofa parlata, stop prima del ritornello celebre",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    13,
+    33
+   ],
+   "medio": [
+    19,
+    33
+   ],
+   "difficile": [
+    27,
+    33
+   ]
+  }
  },
  {
   "id": "TWW4D",
@@ -3673,7 +7123,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 36,
-  "nota": "strofa d'apertura, stop prima del ritornello"
+  "nota": "strofa d'apertura, stop prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    16,
+    36
+   ],
+   "medio": [
+    23,
+    36
+   ],
+   "difficile": [
+    30,
+    36
+   ]
+  }
  },
  {
   "id": "RM2AX",
@@ -3689,7 +7154,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 80,
-  "nota": "seconda strofa, lontana dal ritornello"
+  "nota": "seconda strofa, lontana dal ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    48,
+    63
+   ],
+   "medio": [
+    65,
+    80
+   ],
+   "difficile": [
+    65,
+    71
+   ]
+  }
  },
  {
   "id": "FJ82U",
@@ -3705,7 +7185,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 75,
-  "nota": "strofa centrale, prima del ritornello"
+  "nota": "strofa centrale, prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    83,
+    98
+   ],
+   "medio": [
+    60,
+    75
+   ],
+   "difficile": [
+    60,
+    66
+   ]
+  }
  },
  {
   "id": "4T42J",
@@ -3722,7 +7217,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 71,
-  "nota": "prima strofa cantata, evita il riff iniziale"
+  "nota": "prima strofa cantata, evita il riff iniziale",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    65,
+    80
+   ],
+   "medio": [
+    56,
+    71
+   ],
+   "difficile": [
+    56,
+    62
+   ]
+  }
  },
  {
   "id": "CKNVM",
@@ -3739,7 +7249,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 53,
-  "nota": "strofa dopo il primo richiamo del titolo"
+  "nota": "strofa dopo il primo richiamo del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    18,
+    33
+   ],
+   "medio": [
+    38,
+    53
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
  },
  {
   "id": "8UA7C",
@@ -3756,7 +7281,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 66,
-  "nota": "pre-ritornello, stop prima del ritornello col titolo"
+  "nota": "pre-ritornello, stop prima del ritornello col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    46,
+    66
+   ],
+   "medio": [
+    52,
+    66
+   ],
+   "difficile": [
+    60,
+    66
+   ]
+  }
  },
  {
   "id": "9VEF5",
@@ -3772,7 +7312,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 44,
-  "nota": "strofa tra due ritornelli col titolo"
+  "nota": "strofa tra due ritornelli col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    19,
+    34
+   ],
+   "medio": [
+    29,
+    44
+   ],
+   "difficile": [
+    29,
+    35
+   ]
+  }
  },
  {
   "id": "J92ZW",
@@ -3788,7 +7343,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 74,
-  "nota": "strofa che porta al ritornello, si ferma prima"
+  "nota": "strofa che porta al ritornello, si ferma prima",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    71,
+    86
+   ],
+   "medio": [
+    59,
+    74
+   ],
+   "difficile": [
+    59,
+    65
+   ]
+  }
  },
  {
   "id": "RTBYN",
@@ -3802,7 +7372,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 59,
-  "nota": "strofa tra i ritornelli, senza il titolo"
+  "nota": "strofa tra i ritornelli, senza il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    20,
+    35
+   ],
+   "medio": [
+    44,
+    59
+   ],
+   "difficile": [
+    44,
+    50
+   ]
+  }
  },
  {
   "id": "36YUY",
@@ -3816,7 +7401,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 87,
-  "nota": "seconda strofa, si ferma prima del ritornello"
+  "nota": "seconda strofa, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    22,
+    37
+   ],
+   "medio": [
+    72,
+    87
+   ],
+   "difficile": [
+    72,
+    78
+   ]
+  }
  },
  {
   "id": "ZCN98",
@@ -3832,7 +7432,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 52,
-  "nota": "strofa centrale, senza il titolo"
+  "nota": "strofa centrale, senza il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    56,
+    71
+   ],
+   "medio": [
+    37,
+    52
+   ],
+   "difficile": [
+    37,
+    43
+   ]
+  }
  },
  {
   "id": "BMSGJ",
@@ -3848,7 +7463,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 50,
-  "nota": "strofa, lontana dal ritornello col titolo"
+  "nota": "strofa, lontana dal ritornello col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    50,
+    65
+   ],
+   "medio": [
+    35,
+    50
+   ],
+   "difficile": [
+    35,
+    41
+   ]
+  }
  },
  {
   "id": "WKUWE",
@@ -3865,7 +7495,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 61,
-  "nota": "strofa dopo il ritornello, senza il titolo"
+  "nota": "strofa dopo il ritornello, senza il titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    17,
+    32
+   ],
+   "medio": [
+    46,
+    61
+   ],
+   "difficile": [
+    46,
+    52
+   ]
+  }
  },
  {
   "id": "828AX",
@@ -3881,7 +7526,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 61,
-  "nota": "strofa rap, si ferma prima del ritornello"
+  "nota": "strofa rap, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    3,
+    18
+   ],
+   "medio": [
+    46,
+    61
+   ],
+   "difficile": [
+    46,
+    52
+   ]
+  }
  },
  {
   "id": "HJW8C",
@@ -3897,7 +7557,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 62,
-  "nota": "strofa narrativa, senza il nome"
+  "nota": "strofa narrativa, senza il nome",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    7,
+    22
+   ],
+   "medio": [
+    47,
+    62
+   ],
+   "difficile": [
+    47,
+    53
+   ]
+  }
  },
  {
   "id": "4JQ8B",
@@ -3913,7 +7588,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 61,
-  "nota": "strofa tra due richiami del titolo"
+  "nota": "strofa tra due richiami del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    42,
+    57
+   ],
+   "medio": [
+    46,
+    61
+   ],
+   "difficile": [
+    46,
+    52
+   ]
+  }
  },
  {
   "id": "3G468",
@@ -3929,7 +7619,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 63,
-  "nota": "strofa, stop prima del ritornello col titolo"
+  "nota": "strofa, stop prima del ritornello col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    43,
+    63
+   ],
+   "medio": [
+    49,
+    63
+   ],
+   "difficile": [
+    57,
+    63
+   ]
+  }
  },
  {
   "id": "8F46Y",
@@ -3945,7 +7650,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 49,
-  "nota": "strofa iniziale, lontana dal titolo"
+  "nota": "strofa iniziale, lontana dal titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    15,
+    30
+   ],
+   "medio": [
+    34,
+    49
+   ],
+   "difficile": [
+    34,
+    40
+   ]
+  }
  },
  {
   "id": "E83MK",
@@ -3961,7 +7681,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 24,
-  "nota": "strofa d'apertura, si ferma prima del titolo"
+  "nota": "strofa d'apertura, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    27,
+    42
+   ],
+   "medio": [
+    9,
+    24
+   ],
+   "difficile": [
+    9,
+    15
+   ]
+  }
  },
  {
   "id": "K8UGJ",
@@ -3977,7 +7712,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 67,
-  "nota": "strofa rap a scioglilingua, senza il ritornello"
+  "nota": "strofa rap a scioglilingua, senza il ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    19,
+    34
+   ],
+   "medio": [
+    52,
+    67
+   ],
+   "difficile": [
+    52,
+    58
+   ]
+  }
  },
  {
   "id": "SATMD",
@@ -3993,7 +7743,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 51,
-  "nota": "ritornello a domanda, stop prima della risposta"
+  "nota": "ritornello a domanda, stop prima della risposta",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    31,
+    51
+   ],
+   "medio": [
+    38,
+    51
+   ],
+   "difficile": [
+    45,
+    51
+   ]
+  }
  },
  {
   "id": "WTFS9",
@@ -4009,7 +7774,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 46,
-  "nota": "pre-ritornello, si ferma prima del titolo"
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    9,
+    24
+   ],
+   "medio": [
+    31,
+    46
+   ],
+   "difficile": [
+    31,
+    37
+   ]
+  }
  },
  {
   "id": "XYXE5",
@@ -4025,7 +7805,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 39,
-  "nota": "fine strofa, stop prima del ritornello col titolo"
+  "nota": "fine strofa, stop prima del ritornello col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    19,
+    39
+   ],
+   "medio": [
+    25,
+    39
+   ],
+   "difficile": [
+    33,
+    39
+   ]
+  }
  },
  {
   "id": "2HBST",
@@ -4042,7 +7837,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 87,
-  "nota": "seconda strofa, lontana dal titolo"
+  "nota": "seconda strofa, lontana dal titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    38,
+    53
+   ],
+   "medio": [
+    72,
+    87
+   ],
+   "difficile": [
+    72,
+    78
+   ]
+  }
  },
  {
   "id": "28JUU",
@@ -4059,7 +7869,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 41,
-  "nota": "strofa che porta al ritornello, si ferma prima"
+  "nota": "strofa che porta al ritornello, si ferma prima",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    46,
+    61
+   ],
+   "medio": [
+    26,
+    41
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "N2C22",
@@ -4073,7 +7898,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 76,
-  "nota": "elenco della strofa, stop prima del ritornello"
+  "nota": "elenco della strofa, stop prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    56,
+    76
+   ],
+   "medio": [
+    62,
+    76
+   ],
+   "difficile": [
+    70,
+    76
+   ]
+  }
  },
  {
   "id": "Q639M",
@@ -4090,7 +7930,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 32,
-  "nota": "strofa iniziale, tempi stimati (+13 s)"
+  "nota": "strofa iniziale, tempi stimati (+13 s)",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    26,
+    41
+   ],
+   "medio": [
+    17,
+    32
+   ],
+   "difficile": [
+    17,
+    23
+   ]
+  }
  },
  {
   "id": "B98Q3",
@@ -4106,7 +7961,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 40,
-  "nota": "strofa rap dopo l'intro, senza il titolo"
+  "nota": "strofa rap dopo l'intro, senza il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    9,
+    24
+   ],
+   "medio": [
+    25,
+    40
+   ],
+   "difficile": [
+    25,
+    31
+   ]
+  }
  },
  {
   "id": "QRUQW",
@@ -4123,7 +7993,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 73,
-  "nota": "pre-ritornello, stop prima del ritornello col titolo"
+  "nota": "pre-ritornello, stop prima del ritornello col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    53,
+    73
+   ],
+   "medio": [
+    59,
+    73
+   ],
+   "difficile": [
+    67,
+    73
+   ]
+  }
  },
  {
   "id": "B92FD",
@@ -4139,7 +8024,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 184,
-  "nota": "strofa centrale, tempi molto incerti (+115 s)"
+  "nota": "strofa centrale, tempi molto incerti (+115 s)",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    147,
+    162
+   ],
+   "medio": [
+    169,
+    184
+   ],
+   "difficile": [
+    169,
+    175
+   ]
+  }
  },
  {
   "id": "X9W2R",
@@ -4155,7 +8055,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 30,
-  "nota": "seconda strofa, tempi stimati (video più corto)"
+  "nota": "seconda strofa, tempi stimati (video più corto)",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    45,
+    60
+   ],
+   "medio": [
+    15,
+    30
+   ],
+   "difficile": [
+    15,
+    21
+   ]
+  }
  },
  {
   "id": "W3GZC",
@@ -4169,7 +8084,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 77,
-  "nota": "fine strofa, stop prima del ritornello col titolo"
+  "nota": "fine strofa, stop prima del ritornello col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    57,
+    77
+   ],
+   "medio": [
+    63,
+    77
+   ],
+   "difficile": [
+    71,
+    77
+   ]
+  }
  },
  {
   "id": "SYUFA",
@@ -4185,7 +8115,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 62,
-  "nota": "strofa che porta al ritornello, si ferma prima"
+  "nota": "strofa che porta al ritornello, si ferma prima",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    74,
+    89
+   ],
+   "medio": [
+    47,
+    62
+   ],
+   "difficile": [
+    47,
+    53
+   ]
+  }
  },
  {
   "id": "BDSFJ",
@@ -4201,7 +8146,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 58,
-  "nota": "strofa dedica, tempi stimati (+6 s)"
+  "nota": "strofa dedica, tempi stimati (+6 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    61,
+    76
+   ],
+   "medio": [
+    43,
+    58
+   ],
+   "difficile": [
+    43,
+    49
+   ]
+  }
  },
  {
   "id": "XX7GF",
@@ -4218,7 +8178,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 88,
-  "nota": "strofa ironica, stop prima del ritornello"
+  "nota": "strofa ironica, stop prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    68,
+    88
+   ],
+   "medio": [
+    75,
+    88
+   ],
+   "difficile": [
+    82,
+    88
+   ]
+  }
  },
  {
   "id": "ZSF39",
@@ -4234,7 +8209,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 45,
-  "nota": "strofa rap, si ferma prima del ritornello"
+  "nota": "strofa rap, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    47,
+    62
+   ],
+   "medio": [
+    30,
+    45
+   ],
+   "difficile": [
+    30,
+    36
+   ]
+  }
  },
  {
   "id": "RMPTB",
@@ -4250,7 +8240,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 41,
-  "nota": "telefonata della strofa, prima del ritornello"
+  "nota": "telefonata della strofa, prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    39,
+    54
+   ],
+   "medio": [
+    26,
+    41
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "CH9RR",
@@ -4266,7 +8271,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 38,
-  "nota": "strofa dopo i richiami del titolo"
+  "nota": "strofa dopo i richiami del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    3,
+    18
+   ],
+   "medio": [
+    23,
+    38
+   ],
+   "difficile": [
+    23,
+    29
+   ]
+  }
  },
  {
   "id": "9YMEY",
@@ -4282,7 +8302,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 60,
-  "nota": "elenco della strofa, stop prima del ritornello"
+  "nota": "elenco della strofa, stop prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    40,
+    60
+   ],
+   "medio": [
+    46,
+    60
+   ],
+   "difficile": [
+    54,
+    60
+   ]
+  }
  },
  {
   "id": "HBR7Z",
@@ -4298,7 +8333,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 50,
-  "nota": "strofa dopo i richiami del titolo"
+  "nota": "strofa dopo i richiami del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    14,
+    29
+   ],
+   "medio": [
+    35,
+    50
+   ],
+   "difficile": [
+    35,
+    41
+   ]
+  }
  },
  {
   "id": "JE3QG",
@@ -4315,7 +8365,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 57,
-  "nota": "fine strofa, stop prima del ritornello col titolo"
+  "nota": "fine strofa, stop prima del ritornello col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    37,
+    57
+   ],
+   "medio": [
+    43,
+    57
+   ],
+   "difficile": [
+    51,
+    57
+   ]
+  }
  },
  {
   "id": "KJXJN",
@@ -4329,7 +8394,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 100,
-  "nota": "strofa a botta e risposta, senza il titolo"
+  "nota": "strofa a botta e risposta, senza il titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    14,
+    29
+   ],
+   "medio": [
+    85,
+    100
+   ],
+   "difficile": [
+    85,
+    91
+   ]
+  }
  },
  {
   "id": "5EQBG",
@@ -4345,7 +8425,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 42,
-  "nota": "strofa iniziale, si ferma prima dei colori"
+  "nota": "strofa iniziale, si ferma prima dei colori",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    40,
+    55
+   ],
+   "medio": [
+    28,
+    42
+   ],
+   "difficile": [
+    28,
+    34
+   ]
+  }
  },
  {
   "id": "ZMJCP",
@@ -4362,7 +8457,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 40,
-  "nota": "strofa che porta al ritornello, si ferma prima"
+  "nota": "strofa che porta al ritornello, si ferma prima",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    48,
+    63
+   ],
+   "medio": [
+    25,
+    40
+   ],
+   "difficile": [
+    25,
+    31
+   ]
+  }
  },
  {
   "id": "ZWPTU",
@@ -4378,7 +8488,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 61,
-  "nota": "strofa centrale, prima del ritornello"
+  "nota": "strofa centrale, prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    72,
+    87
+   ],
+   "medio": [
+    46,
+    61
+   ],
+   "difficile": [
+    46,
+    52
+   ]
+  }
  },
  {
   "id": "M2CA8",
@@ -4395,7 +8520,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 52,
-  "nota": "fine strofa, stop prima del ritornello celebre"
+  "nota": "fine strofa, stop prima del ritornello celebre",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    32,
+    52
+   ],
+   "medio": [
+    38,
+    52
+   ],
+   "difficile": [
+    46,
+    52
+   ]
+  }
  },
  {
   "id": "D8UT3",
@@ -4409,7 +8549,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 49,
-  "nota": "strofa centrale, lontana dal titolo"
+  "nota": "strofa centrale, lontana dal titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    14,
+    29
+   ],
+   "medio": [
+    34,
+    49
+   ],
+   "difficile": [
+    34,
+    40
+   ]
+  }
  },
  {
   "id": "45TPM",
@@ -4423,7 +8578,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 81,
-  "nota": "pre-ritornello, dopo il richiamo del titolo"
+  "nota": "pre-ritornello, dopo il richiamo del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    46,
+    61
+   ],
+   "medio": [
+    66,
+    81
+   ],
+   "difficile": [
+    66,
+    72
+   ]
+  }
  },
  {
   "id": "QE8TY",
@@ -4437,7 +8607,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 34,
-  "nota": "strofa epica, stop prima della frase del titolo"
+  "nota": "strofa epica, stop prima della frase del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    14,
+    34
+   ],
+   "medio": [
+    20,
+    34
+   ],
+   "difficile": [
+    28,
+    34
+   ]
+  }
  },
  {
   "id": "4KAGA",
@@ -4454,7 +8639,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 29,
-  "nota": "strofa iniziale, si ferma prima del ritornello"
+  "nota": "strofa iniziale, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    52,
+    67
+   ],
+   "medio": [
+    14,
+    29
+   ],
+   "difficile": [
+    14,
+    20
+   ]
+  }
  },
  {
   "id": "8U32Z",
@@ -4470,7 +8670,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 45,
-  "nota": "pre-ritornello, lontano dal titolo"
+  "nota": "pre-ritornello, lontano dal titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    42,
+    57
+   ],
+   "medio": [
+    30,
+    45
+   ],
+   "difficile": [
+    30,
+    36
+   ]
+  }
  },
  {
   "id": "R86UN",
@@ -4487,7 +8702,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 64,
-  "nota": "testo mancante: spezzone attorno al picco di ascolto"
+  "nota": "testo mancante: spezzone attorno al picco di ascolto",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    56,
+    71
+   ],
+   "medio": [
+    49,
+    64
+   ],
+   "difficile": [
+    49,
+    55
+   ]
+  }
  },
  {
   "id": "3HEBW",
@@ -4503,7 +8733,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 35,
-  "nota": "strofa satirica, si ferma prima del ritornello"
+  "nota": "strofa satirica, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    44,
+    59
+   ],
+   "medio": [
+    20,
+    35
+   ],
+   "difficile": [
+    20,
+    26
+   ]
+  }
  },
  {
   "id": "9EXTU",
@@ -4520,7 +8765,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 53,
-  "nota": "strofa parlata, stop prima del ritornello celebre"
+  "nota": "strofa parlata, stop prima del ritornello celebre",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    33,
+    53
+   ],
+   "medio": [
+    40,
+    53
+   ],
+   "difficile": [
+    47,
+    53
+   ]
+  }
  },
  {
   "id": "4GU6G",
@@ -4536,7 +8796,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 60,
-  "nota": "pre-ritornello, stop prima del grido del titolo"
+  "nota": "pre-ritornello, stop prima del grido del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    40,
+    60
+   ],
+   "medio": [
+    46,
+    60
+   ],
+   "difficile": [
+    54,
+    60
+   ]
+  }
  },
  {
   "id": "MPSVU",
@@ -4552,7 +8827,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 45,
-  "nota": "fine strofa, stop prima del ritornello col titolo"
+  "nota": "fine strofa, stop prima del ritornello col titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    25,
+    45
+   ],
+   "medio": [
+    31,
+    45
+   ],
+   "difficile": [
+    39,
+    45
+   ]
+  }
  },
  {
   "id": "NXEJE",
@@ -4568,7 +8858,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 33,
-  "nota": "strofa estiva, si ferma prima del ritornello"
+  "nota": "strofa estiva, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    14,
+    29
+   ],
+   "medio": [
+    18,
+    33
+   ],
+   "difficile": [
+    18,
+    24
+   ]
+  }
  },
  {
   "id": "J2BN5",
@@ -4584,7 +8889,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 58,
-  "nota": "strofa centrale, titolo quasi mai cantato"
+  "nota": "strofa centrale, titolo quasi mai cantato",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    22,
+    37
+   ],
+   "medio": [
+    43,
+    58
+   ],
+   "difficile": [
+    43,
+    49
+   ]
+  }
  },
  {
   "id": "N2VYD",
@@ -4601,7 +8921,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 39,
-  "nota": "strofa e pre-ritornello, senza il titolo"
+  "nota": "strofa e pre-ritornello, senza il titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    33,
+    48
+   ],
+   "medio": [
+    24,
+    39
+   ],
+   "difficile": [
+    24,
+    30
+   ]
+  }
  },
  {
   "id": "EQ6VB",
@@ -4617,7 +8952,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 46,
-  "nota": "elenco della strofa, stop prima del ritornello"
+  "nota": "elenco della strofa, stop prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    26,
+    46
+   ],
+   "medio": [
+    32,
+    46
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
  },
  {
   "id": "45S27",
@@ -4633,7 +8983,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 41,
-  "nota": "strofa ripetuta, si ferma prima del titolo"
+  "nota": "strofa ripetuta, si ferma prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    11,
+    26
+   ],
+   "medio": [
+    26,
+    41
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "47G64",
@@ -4649,7 +9014,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 65,
-  "nota": "strofa rap, prima del ritornello"
+  "nota": "strofa rap, prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    82,
+    97
+   ],
+   "medio": [
+    50,
+    65
+   ],
+   "difficile": [
+    50,
+    56
+   ]
+  }
  },
  {
   "id": "C7VZQ",
@@ -4666,7 +9046,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 49,
-  "nota": "testo mancante: spezzone attorno al picco di ascolto"
+  "nota": "testo mancante: spezzone attorno al picco di ascolto",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    41,
+    56
+   ],
+   "medio": [
+    34,
+    49
+   ],
+   "difficile": [
+    34,
+    40
+   ]
+  }
  },
  {
   "id": "ZTWKT",
@@ -4682,7 +9077,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 61,
-  "nota": "pre-ritornello, stop prima del ritornello col nome"
+  "nota": "pre-ritornello, stop prima del ritornello col nome",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    41,
+    61
+   ],
+   "medio": [
+    47,
+    61
+   ],
+   "difficile": [
+    55,
+    61
+   ]
+  }
  },
  {
   "id": "95FQD",
@@ -4699,7 +9109,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 49,
-  "nota": "pre-ritornello, stop prima del ritornello col titolo"
+  "nota": "pre-ritornello, stop prima del ritornello col titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    29,
+    49
+   ],
+   "medio": [
+    35,
+    49
+   ],
+   "difficile": [
+    43,
+    49
+   ]
+  }
  },
  {
   "id": "MHTP4",
@@ -4715,7 +9140,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 55,
-  "nota": "elenco di miti, evita il ritornello col titolo"
+  "nota": "elenco di miti, evita il ritornello col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    11,
+    26
+   ],
+   "medio": [
+    40,
+    55
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
  },
  {
   "id": "PAN7K",
@@ -4732,7 +9172,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 29,
-  "nota": "strofa iniziale, si ferma prima del titolo"
+  "nota": "strofa iniziale, si ferma prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    30,
+    45
+   ],
+   "medio": [
+    14,
+    29
+   ],
+   "difficile": [
+    14,
+    20
+   ]
+  }
  },
  {
   "id": "STQKZ",
@@ -4748,7 +9203,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 39,
-  "nota": "strofa tra due ritornelli col titolo"
+  "nota": "strofa tra due ritornelli col titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    24,
+    39
+   ],
+   "difficile": [
+    24,
+    30
+   ]
+  }
  },
  {
   "id": "AKK6Y",
@@ -4765,7 +9235,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 47,
-  "nota": "strofa rock, stop prima del ritornello"
+  "nota": "strofa rock, stop prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    27,
+    47
+   ],
+   "medio": [
+    33,
+    47
+   ],
+   "difficile": [
+    41,
+    47
+   ]
+  }
  },
  {
   "id": "S3R4R",
@@ -4782,7 +9267,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 58,
-  "nota": "testo mancante: spezzone attorno al picco di ascolto"
+  "nota": "testo mancante: spezzone attorno al picco di ascolto",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    50,
+    65
+   ],
+   "medio": [
+    43,
+    58
+   ],
+   "difficile": [
+    43,
+    49
+   ]
+  }
  },
  {
   "id": "3SE2M",
@@ -4796,7 +9296,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 37,
-  "nota": "strofa che porta al ritornello, si ferma prima"
+  "nota": "strofa che porta al ritornello, si ferma prima",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    29,
+    44
+   ],
+   "medio": [
+    22,
+    37
+   ],
+   "difficile": [
+    22,
+    28
+   ]
+  }
  },
  {
   "id": "4VQPR",
@@ -4813,7 +9328,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 38,
-  "nota": "fine strofa, stop prima del ritornello col titolo"
+  "nota": "fine strofa, stop prima del ritornello col titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    18,
+    38
+   ],
+   "medio": [
+    24,
+    38
+   ],
+   "difficile": [
+    32,
+    38
+   ]
+  }
  },
  {
   "id": "Q67AQ",
@@ -4830,7 +9360,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 50,
-  "nota": "pre-ritornello, stop prima del ritornello celebre"
+  "nota": "pre-ritornello, stop prima del ritornello celebre",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    30,
+    50
+   ],
+   "medio": [
+    37,
+    50
+   ],
+   "difficile": [
+    44,
+    50
+   ]
+  }
  },
  {
   "id": "3AEAE",
@@ -4846,7 +9391,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 75,
-  "nota": "pre-ritornello, stop prima del verso col titolo"
+  "nota": "pre-ritornello, stop prima del verso col titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    55,
+    75
+   ],
+   "medio": [
+    62,
+    75
+   ],
+   "difficile": [
+    69,
+    75
+   ]
+  }
  },
  {
   "id": "UGKH5",
@@ -4863,7 +9423,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 34,
-  "nota": "strofa centrale, prima del ritornello"
+  "nota": "strofa centrale, prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    1,
+    16
+   ],
+   "medio": [
+    19,
+    34
+   ],
+   "difficile": [
+    19,
+    25
+   ]
+  }
  },
  {
   "id": "3GM8S",
@@ -4880,7 +9455,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 42,
-  "nota": "ritornello, si ferma prima della parola titolo"
+  "nota": "ritornello, si ferma prima della parola titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    18,
+    33
+   ],
+   "medio": [
+    27,
+    42
+   ],
+   "difficile": [
+    27,
+    33
+   ]
+  }
  },
  {
   "id": "SW94N",
@@ -4897,7 +9487,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 32,
-  "nota": "strofa veloce, stop prima del verso più famoso"
+  "nota": "strofa veloce, stop prima del verso più famoso",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    12,
+    32
+   ],
+   "medio": [
+    19,
+    32
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "A3SSY",
@@ -4913,7 +9518,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 27,
-  "nota": "strofa rapida, si ferma prima del titolo"
+  "nota": "strofa rapida, si ferma prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    26,
+    41
+   ],
+   "medio": [
+    12,
+    27
+   ],
+   "difficile": [
+    12,
+    18
+   ]
+  }
  },
  {
   "id": "8KCV9",
@@ -4930,7 +9550,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 62,
-  "nota": "pre-ritornello in napoletano, prima del titolo"
+  "nota": "pre-ritornello in napoletano, prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    37,
+    52
+   ],
+   "medio": [
+    47,
+    62
+   ],
+   "difficile": [
+    47,
+    53
+   ]
+  }
  },
  {
   "id": "6HGSK",
@@ -4947,7 +9582,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 44,
-  "nota": "pre-ritornello, stop prima della parola titolo"
+  "nota": "pre-ritornello, stop prima della parola titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    24,
+    44
+   ],
+   "medio": [
+    30,
+    44
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
  },
  {
   "id": "T99UY",
@@ -4963,7 +9613,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 41,
-  "nota": "strofa del racconto, prima del ritornello"
+  "nota": "strofa del racconto, prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    7,
+    22
+   ],
+   "medio": [
+    26,
+    41
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "AYA54",
@@ -4980,7 +9645,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 35,
-  "nota": "strofa elenco, dopo l'attacco col titolo"
+  "nota": "strofa elenco, dopo l'attacco col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    20,
+    35
+   ],
+   "difficile": [
+    20,
+    26
+   ]
+  }
  },
  {
   "id": "BCSF9",
@@ -4996,7 +9676,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 38,
-  "nota": "brano anni '50: strofa e inizio ritornello"
+  "nota": "brano anni '50: strofa e inizio ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    5,
+    20
+   ],
+   "medio": [
+    23,
+    38
+   ],
+   "difficile": [
+    23,
+    29
+   ]
+  }
  },
  {
   "id": "RXRRT",
@@ -5012,7 +9707,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 63,
-  "nota": "brano anni '50: strofa con accenno del titolo in coda"
+  "nota": "brano anni '50: strofa con accenno del titolo in coda",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    15,
+    30
+   ],
+   "medio": [
+    50,
+    63
+   ],
+   "difficile": [
+    50,
+    56
+   ]
+  }
  },
  {
   "id": "HH6U5",
@@ -5028,7 +9738,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 65,
-  "nota": "seconda strofa, si ferma prima del coro"
+  "nota": "seconda strofa, si ferma prima del coro",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    32,
+    47
+   ],
+   "medio": [
+    50,
+    65
+   ],
+   "difficile": [
+    50,
+    56
+   ]
+  }
  },
  {
   "id": "PMWPV",
@@ -5042,7 +9767,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 38,
-  "nota": "strofa a botta e risposta, senza il titolo"
+  "nota": "strofa a botta e risposta, senza il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    3,
+    18
+   ],
+   "medio": [
+    26,
+    38
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  },
  {
   "id": "T8GE2",
@@ -5058,7 +9798,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 31,
-  "nota": "prima strofa, si ferma prima del ritornello"
+  "nota": "prima strofa, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    38,
+    53
+   ],
+   "medio": [
+    16,
+    31
+   ],
+   "difficile": [
+    16,
+    22
+   ]
+  }
  },
  {
   "id": "2TF4P",
@@ -5074,7 +9829,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 50,
-  "nota": "strofa centrale, si ferma prima del titolo"
+  "nota": "strofa centrale, si ferma prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    25,
+    40
+   ],
+   "medio": [
+    35,
+    50
+   ],
+   "difficile": [
+    35,
+    41
+   ]
+  }
  },
  {
   "id": "UYF3B",
@@ -5090,7 +9860,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 34,
-  "nota": "strofa centrale, si ferma prima del titolo"
+  "nota": "strofa centrale, si ferma prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    1,
+    16
+   ],
+   "medio": [
+    21,
+    34
+   ],
+   "difficile": [
+    21,
+    27
+   ]
+  }
  },
  {
   "id": "9C3WA",
@@ -5106,7 +9891,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 56,
-  "nota": "strofa dopo il ritornello, senza il titolo"
+  "nota": "strofa dopo il ritornello, senza il titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    13,
+    28
+   ],
+   "medio": [
+    41,
+    56
+   ],
+   "difficile": [
+    41,
+    47
+   ]
+  }
  },
  {
   "id": "3MF6K",
@@ -5122,7 +9922,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 46,
-  "nota": "strofa centrale, lontana dal ritornello"
+  "nota": "strofa centrale, lontana dal ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    56,
+    71
+   ],
+   "medio": [
+    31,
+    46
+   ],
+   "difficile": [
+    31,
+    37
+   ]
+  }
  },
  {
   "id": "T4JNN",
@@ -5138,7 +9953,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 20,
-  "nota": "strofa iniziale, si ferma prima del ritornello"
+  "nota": "strofa iniziale, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    23,
+    38
+   ],
+   "medio": [
+    5,
+    20
+   ],
+   "difficile": [
+    5,
+    11
+   ]
+  }
  },
  {
   "id": "R3S74",
@@ -5152,7 +9982,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 37,
-  "nota": "coretti e strofa, si ferma prima del titolo"
+  "nota": "coretti e strofa, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    22,
+    37
+   ],
+   "medio": [
+    22,
+    37
+   ],
+   "difficile": [
+    22,
+    28
+   ]
+  }
  },
  {
   "id": "62GEF",
@@ -5166,7 +10011,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 52,
-  "nota": "seconda strofa, tempi stimati (+6 s)"
+  "nota": "seconda strofa, tempi stimati (+6 s)",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    23,
+    38
+   ],
+   "medio": [
+    37,
+    52
+   ],
+   "difficile": [
+    37,
+    43
+   ]
+  }
  },
  {
   "id": "WHJ3M",
@@ -5182,7 +10042,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 51,
-  "nota": "strofa dopo il ritornello, senza il titolo"
+  "nota": "strofa dopo il ritornello, senza il titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    7,
+    22
+   ],
+   "medio": [
+    36,
+    51
+   ],
+   "difficile": [
+    36,
+    42
+   ]
+  }
  },
  {
   "id": "7KFT8",
@@ -5198,7 +10073,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 29,
-  "nota": "strofa del duetto, si ferma prima del ritornello"
+  "nota": "strofa del duetto, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    27,
+    42
+   ],
+   "medio": [
+    16,
+    29
+   ],
+   "difficile": [
+    16,
+    22
+   ]
+  }
  },
  {
   "id": "HS4RP",
@@ -5212,7 +10102,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 104,
-  "nota": "seconda strofa, tempi incerti (+57 s)"
+  "nota": "seconda strofa, tempi incerti (+57 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    55,
+    70
+   ],
+   "medio": [
+    89,
+    104
+   ],
+   "difficile": [
+    89,
+    95
+   ]
+  }
  },
  {
   "id": "2C7ND",
@@ -5226,7 +10131,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 72,
-  "nota": "strofa narrativa, lontana dal ritornello"
+  "nota": "strofa narrativa, lontana dal ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    34,
+    49
+   ],
+   "medio": [
+    57,
+    72
+   ],
+   "difficile": [
+    57,
+    63
+   ]
+  }
  },
  {
   "id": "C8VDF",
@@ -5240,7 +10160,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 45,
-  "nota": "strofa iniziale, si ferma prima del titolo"
+  "nota": "strofa iniziale, si ferma prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    41,
+    56
+   ],
+   "medio": [
+    30,
+    45
+   ],
+   "difficile": [
+    30,
+    36
+   ]
+  }
  },
  {
   "id": "JZD83",
@@ -5256,7 +10191,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 45,
-  "nota": "strofa tra due ritornelli, tempi stimati (+5 s)"
+  "nota": "strofa tra due ritornelli, tempi stimati (+5 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    17,
+    32
+   ],
+   "medio": [
+    30,
+    45
+   ],
+   "difficile": [
+    30,
+    36
+   ]
+  }
  },
  {
   "id": "D43CQ",
@@ -5270,7 +10220,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 65,
-  "nota": "seconda strofa al piano, titolo inevitabile"
+  "nota": "seconda strofa al piano, titolo inevitabile",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    14,
+    29
+   ],
+   "medio": [
+    50,
+    65
+   ],
+   "difficile": [
+    50,
+    56
+   ]
+  }
  },
  {
   "id": "T7ATW",
@@ -5286,7 +10251,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 29,
-  "nota": "strofa iniziale, tempi stimati (video più corto)"
+  "nota": "strofa iniziale, tempi stimati (video più corto)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    60,
+    75
+   ],
+   "medio": [
+    14,
+    29
+   ],
+   "difficile": [
+    14,
+    20
+   ]
+  }
  },
  {
   "id": "JEC2T",
@@ -5300,7 +10280,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 50,
-  "nota": "seconda strofa, prima del ritornello"
+  "nota": "seconda strofa, prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    59,
+    74
+   ],
+   "medio": [
+    35,
+    50
+   ],
+   "difficile": [
+    35,
+    41
+   ]
+  }
  },
  {
   "id": "9292C",
@@ -5314,7 +10309,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 63,
-  "nota": "seconda strofa, si ferma prima del titolo"
+  "nota": "seconda strofa, si ferma prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    27,
+    42
+   ],
+   "medio": [
+    48,
+    63
+   ],
+   "difficile": [
+    48,
+    54
+   ]
+  }
  },
  {
   "id": "24G9U",
@@ -5330,7 +10340,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 30,
-  "nota": "strofa tra due richiami del titolo"
+  "nota": "strofa tra due richiami del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    13,
+    28
+   ],
+   "medio": [
+    15,
+    30
+   ],
+   "difficile": [
+    15,
+    21
+   ]
+  }
  },
  {
   "id": "G2B82",
@@ -5346,7 +10371,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 51,
-  "nota": "fine introduzione, stop prima della frase famosa"
+  "nota": "fine introduzione, stop prima della frase famosa",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    31,
+    51
+   ],
+   "medio": [
+    38,
+    51
+   ],
+   "difficile": [
+    45,
+    51
+   ]
+  }
  },
  {
   "id": "S8QG5",
@@ -5362,7 +10402,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 43,
-  "nota": "pre-ritornello, si ferma prima del titolo"
+  "nota": "pre-ritornello, si ferma prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    40,
+    55
+   ],
+   "medio": [
+    28,
+    43
+   ],
+   "difficile": [
+    28,
+    34
+   ]
+  }
  },
  {
   "id": "GT26T",
@@ -5378,7 +10433,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 64,
-  "nota": "strofa centrale, lontana dal titolo"
+  "nota": "strofa centrale, lontana dal titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    23,
+    38
+   ],
+   "medio": [
+    49,
+    64
+   ],
+   "difficile": [
+    49,
+    55
+   ]
+  }
  },
  {
   "id": "7XSGZ",
@@ -5394,7 +10464,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 29,
-  "nota": "strofa, stop prima del coro celeberrimo"
+  "nota": "strofa, stop prima del coro celeberrimo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    9,
+    29
+   ],
+   "medio": [
+    16,
+    29
+   ],
+   "difficile": [
+    23,
+    29
+   ]
+  }
  },
  {
   "id": "XGB8B",
@@ -5410,7 +10495,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 32,
-  "nota": "strofa iniziale, si ferma prima del titolo"
+  "nota": "strofa iniziale, si ferma prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    12,
+    27
+   ],
+   "medio": [
+    17,
+    32
+   ],
+   "difficile": [
+    17,
+    23
+   ]
+  }
  },
  {
   "id": "2EPPZ",
@@ -5426,7 +10526,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 60,
-  "nota": "prima parte vocale, tempi stimati (+11 s)"
+  "nota": "prima parte vocale, tempi stimati (+11 s)",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    74,
+    89
+   ],
+   "medio": [
+    45,
+    60
+   ],
+   "difficile": [
+    45,
+    51
+   ]
+  }
  },
  {
   "id": "S2CRG",
@@ -5442,7 +10557,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 37,
-  "nota": "testo non sincronizzato: spezzone sul picco"
+  "nota": "testo non sincronizzato: spezzone sul picco",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    22,
+    37
+   ],
+   "difficile": [
+    22,
+    28
+   ]
+  }
  },
  {
   "id": "CKJM9",
@@ -5458,7 +10588,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 69,
-  "nota": "seconda strofa, tempi stimati (-32 s)"
+  "nota": "seconda strofa, tempi stimati (-32 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    2,
+    17
+   ],
+   "medio": [
+    54,
+    69
+   ],
+   "difficile": [
+    54,
+    60
+   ]
+  }
  },
  {
   "id": "ZYSK7",
@@ -5474,7 +10619,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 27,
-  "nota": "strofa iniziale, si ferma prima del ritornello"
+  "nota": "strofa iniziale, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    41,
+    56
+   ],
+   "medio": [
+    12,
+    27
+   ],
+   "difficile": [
+    12,
+    18
+   ]
+  }
  },
  {
   "id": "YYBDB",
@@ -5490,7 +10650,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 76,
-  "nota": "strofa narrativa, si ferma prima del nome"
+  "nota": "strofa narrativa, si ferma prima del nome",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    28,
+    43
+   ],
+   "medio": [
+    61,
+    76
+   ],
+   "difficile": [
+    61,
+    67
+   ]
+  }
  },
  {
   "id": "3P4PJ",
@@ -5506,7 +10681,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 39,
-  "nota": "strofa dopo l'attacco, senza il titolo"
+  "nota": "strofa dopo l'attacco, senza il titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    16,
+    31
+   ],
+   "medio": [
+    24,
+    39
+   ],
+   "difficile": [
+    24,
+    30
+   ]
+  }
  },
  {
   "id": "2M7PD",
@@ -5522,7 +10712,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 35,
-  "nota": "strofa iniziale, titolo arriva molto dopo"
+  "nota": "strofa iniziale, titolo arriva molto dopo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    25,
+    40
+   ],
+   "medio": [
+    20,
+    35
+   ],
+   "difficile": [
+    20,
+    26
+   ]
+  }
  },
  {
   "id": "DPB8X",
@@ -5538,7 +10743,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 52,
-  "nota": "strofa dopo il primo ritornello, senza titolo"
+  "nota": "strofa dopo il primo ritornello, senza titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    55,
+    70
+   ],
+   "medio": [
+    37,
+    52
+   ],
+   "difficile": [
+    37,
+    43
+   ]
+  }
  },
  {
   "id": "Q9VG9",
@@ -5554,7 +10774,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 45,
-  "nota": "strofa notturna, tempi stimati (-14 s)"
+  "nota": "strofa notturna, tempi stimati (-14 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    42,
+    57
+   ],
+   "medio": [
+    30,
+    45
+   ],
+   "difficile": [
+    30,
+    36
+   ]
+  }
  },
  {
   "id": "3P8KT",
@@ -5570,7 +10805,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 61,
-  "nota": "seconda strofa, tempi stimati (-30 s)"
+  "nota": "seconda strofa, tempi stimati (-30 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    46,
+    61
+   ],
+   "difficile": [
+    46,
+    52
+   ]
+  }
  },
  {
   "id": "VQMD3",
@@ -5586,7 +10836,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 52,
-  "nota": "fine strofa, stop prima del ritornello celebre"
+  "nota": "fine strofa, stop prima del ritornello celebre",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    32,
+    52
+   ],
+   "medio": [
+    38,
+    52
+   ],
+   "difficile": [
+    46,
+    52
+   ]
+  }
  },
  {
   "id": "MUUSC",
@@ -5602,7 +10867,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 36,
-  "nota": "strofa dopo il giro di basso, prima del titolo"
+  "nota": "strofa dopo il giro di basso, prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    32,
+    47
+   ],
+   "medio": [
+    21,
+    36
+   ],
+   "difficile": [
+    21,
+    27
+   ]
+  }
  },
  {
   "id": "QA4QW",
@@ -5618,7 +10898,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 46,
-  "nota": "strofa centrale, si ferma prima del ritornello"
+  "nota": "strofa centrale, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    45,
+    60
+   ],
+   "medio": [
+    31,
+    46
+   ],
+   "difficile": [
+    31,
+    37
+   ]
+  }
  },
  {
   "id": "798JZ",
@@ -5634,7 +10929,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 82,
-  "nota": "coro festoso, tempi incerti (+33 s)"
+  "nota": "coro festoso, tempi incerti (+33 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    65,
+    80
+   ],
+   "medio": [
+    67,
+    82
+   ],
+   "difficile": [
+    67,
+    73
+   ]
+  }
  },
  {
   "id": "XX78P",
@@ -5650,7 +10960,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 70,
-  "nota": "strofa reggae, si ferma prima del ritornello"
+  "nota": "strofa reggae, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    18,
+    33
+   ],
+   "medio": [
+    55,
+    70
+   ],
+   "difficile": [
+    55,
+    61
+   ]
+  }
  },
  {
   "id": "N94MA",
@@ -5666,7 +10991,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 82,
-  "nota": "fine strofa, stop prima del ritornello celebre"
+  "nota": "fine strofa, stop prima del ritornello celebre",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    62,
+    82
+   ],
+   "medio": [
+    68,
+    82
+   ],
+   "difficile": [
+    76,
+    82
+   ]
+  }
  },
  {
   "id": "CHRPU",
@@ -5680,7 +11020,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 78,
-  "nota": "pre-ritornello, stop prima del verso più cantato"
+  "nota": "pre-ritornello, stop prima del verso più cantato",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    58,
+    78
+   ],
+   "medio": [
+    64,
+    78
+   ],
+   "difficile": [
+    72,
+    78
+   ]
+  }
  },
  {
   "id": "PHCPD",
@@ -5696,7 +11051,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 29,
-  "nota": "strofa ipnotica, dopo l'attacco col titolo"
+  "nota": "strofa ipnotica, dopo l'attacco col titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    6,
+    21
+   ],
+   "medio": [
+    14,
+    29
+   ],
+   "difficile": [
+    14,
+    20
+   ]
+  }
  },
  {
   "id": "TS9ZQ",
@@ -5712,7 +11082,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 38,
-  "nota": "ponte della canzone, tempi stimati (-22 s)"
+  "nota": "ponte della canzone, tempi stimati (-22 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    2,
+    17
+   ],
+   "medio": [
+    25,
+    38
+   ],
+   "difficile": [
+    25,
+    31
+   ]
+  }
  },
  {
   "id": "KWVJ7",
@@ -5728,7 +11113,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 52,
-  "nota": "seconda strofa, si ferma prima del ritornello"
+  "nota": "seconda strofa, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    56,
+    71
+   ],
+   "medio": [
+    37,
+    52
+   ],
+   "difficile": [
+    37,
+    43
+   ]
+  }
  },
  {
   "id": "MNPZV",
@@ -5744,7 +11144,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 66,
-  "nota": "strofa centrale, senza il titolo"
+  "nota": "strofa centrale, senza il titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    51,
+    66
+   ],
+   "difficile": [
+    51,
+    57
+   ]
+  }
  },
  {
   "id": "ZVWWU",
@@ -5760,7 +11175,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 90,
-  "nota": "strofa d'amore, tempi stimati (+5 s)"
+  "nota": "strofa d'amore, tempi stimati (+5 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    58,
+    73
+   ],
+   "medio": [
+    75,
+    90
+   ],
+   "difficile": [
+    75,
+    81
+   ]
+  }
  },
  {
   "id": "GVT2E",
@@ -5776,7 +11206,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 40,
-  "nota": "strofa iniziale, tempi stimati (+11 s)"
+  "nota": "strofa iniziale, tempi stimati (+11 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    52,
+    67
+   ],
+   "medio": [
+    25,
+    40
+   ],
+   "difficile": [
+    25,
+    31
+   ]
+  }
  },
  {
   "id": "A42R5",
@@ -5790,7 +11235,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 87,
-  "nota": "seconda strofa, lontana dal ritornello"
+  "nota": "seconda strofa, lontana dal ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    16,
+    31
+   ],
+   "medio": [
+    72,
+    87
+   ],
+   "difficile": [
+    72,
+    78
+   ]
+  }
  },
  {
   "id": "JS3Y3",
@@ -5806,7 +11266,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 27,
-  "nota": "strofa veloce, si ferma prima del titolo"
+  "nota": "strofa veloce, si ferma prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    12,
+    27
+   ],
+   "difficile": [
+    12,
+    18
+   ]
+  }
  },
  {
   "id": "55FY2",
@@ -5822,7 +11297,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 65,
-  "nota": "seconda strofa, senza il ritornello"
+  "nota": "seconda strofa, senza il ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    32,
+    47
+   ],
+   "medio": [
+    50,
+    65
+   ],
+   "difficile": [
+    50,
+    56
+   ]
+  }
  },
  {
   "id": "A7SAP",
@@ -5838,7 +11328,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 55,
-  "nota": "strofa centrale, tempi incerti (video più corto)"
+  "nota": "strofa centrale, tempi incerti (video più corto)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    40,
+    55
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
  },
  {
   "id": "K2HEX",
@@ -5854,7 +11359,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 46,
-  "nota": "elenco della strofa, tempi stimati (+8 s)"
+  "nota": "elenco della strofa, tempi stimati (+8 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    21,
+    36
+   ],
+   "medio": [
+    31,
+    46
+   ],
+   "difficile": [
+    31,
+    37
+   ]
+  }
  },
  {
   "id": "GTGVJ",
@@ -5870,7 +11390,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 51,
-  "nota": "strofa, stop prima del ritornello in falsetto"
+  "nota": "strofa, stop prima del ritornello in falsetto",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    31,
+    51
+   ],
+   "medio": [
+    37,
+    51
+   ],
+   "difficile": [
+    45,
+    51
+   ]
+  }
  },
  {
   "id": "5HJNC",
@@ -5886,7 +11421,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 90,
-  "nota": "prima strofa, tempi stimati (-14 s)"
+  "nota": "prima strofa, tempi stimati (-14 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    101,
+    116
+   ],
+   "medio": [
+    75,
+    90
+   ],
+   "difficile": [
+    75,
+    81
+   ]
+  }
  },
  {
   "id": "JBXQ4",
@@ -5902,7 +11452,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 92,
-  "nota": "pre-ritornello, stop prima del verso più cantato"
+  "nota": "pre-ritornello, stop prima del verso più cantato",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    72,
+    92
+   ],
+   "medio": [
+    78,
+    92
+   ],
+   "difficile": [
+    86,
+    92
+   ]
+  }
  },
  {
   "id": "B88QU",
@@ -5918,7 +11483,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 38,
-  "nota": "strofa iniziale, si ferma prima del ritornello"
+  "nota": "strofa iniziale, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    36,
+    51
+   ],
+   "medio": [
+    23,
+    38
+   ],
+   "difficile": [
+    23,
+    29
+   ]
+  }
  },
  {
   "id": "FX35B",
@@ -5934,7 +11514,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 47,
-  "nota": "strofa, lontana dal ritornello col titolo"
+  "nota": "strofa, lontana dal ritornello col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    61,
+    76
+   ],
+   "medio": [
+    32,
+    47
+   ],
+   "difficile": [
+    32,
+    38
+   ]
+  }
  },
  {
   "id": "NDVVP",
@@ -5951,7 +11546,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 47,
-  "nota": "strofa lenta, si ferma prima del titolo"
+  "nota": "strofa lenta, si ferma prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    59,
+    74
+   ],
+   "medio": [
+    32,
+    47
+   ],
+   "difficile": [
+    32,
+    38
+   ]
+  }
  },
  {
   "id": "AVZHV",
@@ -5967,7 +11577,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 58,
-  "nota": "strofa, si ferma prima del ritornello"
+  "nota": "strofa, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    58,
+    73
+   ],
+   "medio": [
+    43,
+    58
+   ],
+   "difficile": [
+    43,
+    49
+   ]
+  }
  },
  {
   "id": "B32G3",
@@ -5983,7 +11608,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 42,
-  "nota": "pre-ritornello, stop prima del ritornello celebre"
+  "nota": "pre-ritornello, stop prima del ritornello celebre",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    22,
+    42
+   ],
+   "medio": [
+    28,
+    42
+   ],
+   "difficile": [
+    36,
+    42
+   ]
+  }
  },
  {
   "id": "Y9HGT",
@@ -5999,7 +11639,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 30,
-  "nota": "strofa flamenca, tempi stimati (-10 s)"
+  "nota": "strofa flamenca, tempi stimati (-10 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    3,
+    18
+   ],
+   "medio": [
+    15,
+    30
+   ],
+   "difficile": [
+    15,
+    21
+   ]
+  }
  },
  {
   "id": "CWNQ2",
@@ -6015,7 +11670,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 46,
-  "nota": "strofa narrativa, stop prima della domanda famosa"
+  "nota": "strofa narrativa, stop prima della domanda famosa",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    26,
+    46
+   ],
+   "medio": [
+    32,
+    46
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
  },
  {
   "id": "U48M7",
@@ -6032,7 +11702,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 77,
-  "nota": "strofa centrale, lontana dal titolo"
+  "nota": "strofa centrale, lontana dal titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    31,
+    46
+   ],
+   "medio": [
+    62,
+    77
+   ],
+   "difficile": [
+    62,
+    68
+   ]
+  }
  },
  {
   "id": "QS8MC",
@@ -6048,7 +11733,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 51,
-  "nota": "strofa che porta al ritornello, si ferma prima"
+  "nota": "strofa che porta al ritornello, si ferma prima",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    61,
+    76
+   ],
+   "medio": [
+    36,
+    51
+   ],
+   "difficile": [
+    36,
+    42
+   ]
+  }
  },
  {
   "id": "KCNXV",
@@ -6064,7 +11764,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 98,
-  "nota": "strofa dopo il ritornello, senza il titolo"
+  "nota": "strofa dopo il ritornello, senza il titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    116,
+    131
+   ],
+   "medio": [
+    83,
+    98
+   ],
+   "difficile": [
+    83,
+    89
+   ]
+  }
  },
  {
   "id": "U84VV",
@@ -6080,7 +11795,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 78,
-  "nota": "ritornello senza titolo, tempi stimati (+12 s)"
+  "nota": "ritornello senza titolo, tempi stimati (+12 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    62,
+    77
+   ],
+   "medio": [
+    63,
+    78
+   ],
+   "difficile": [
+    63,
+    69
+   ]
+  }
  },
  {
   "id": "CD2ES",
@@ -6096,7 +11826,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 60,
-  "nota": "pre-ritornello, stop prima del grido più famoso"
+  "nota": "pre-ritornello, stop prima del grido più famoso",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    40,
+    60
+   ],
+   "medio": [
+    46,
+    60
+   ],
+   "difficile": [
+    54,
+    60
+   ]
+  }
  },
  {
   "id": "GWQSE",
@@ -6112,7 +11857,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 55,
-  "nota": "prima strofa, si ferma prima del ritornello"
+  "nota": "prima strofa, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    57,
+    72
+   ],
+   "medio": [
+    40,
+    55
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
  },
  {
   "id": "B7D97",
@@ -6128,7 +11888,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 34,
-  "nota": "strofa dopo il riff, si ferma prima del titolo"
+  "nota": "strofa dopo il riff, si ferma prima del titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    34,
+    49
+   ],
+   "medio": [
+    19,
+    34
+   ],
+   "difficile": [
+    19,
+    25
+   ]
+  }
  },
  {
   "id": "88KHK",
@@ -6144,7 +11919,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 42,
-  "nota": "fine strofa a cappella, stop prima del ritornello"
+  "nota": "fine strofa a cappella, stop prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    22,
+    42
+   ],
+   "medio": [
+    28,
+    42
+   ],
+   "difficile": [
+    36,
+    42
+   ]
+  }
  },
  {
   "id": "E2QXB",
@@ -6160,7 +11950,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 55,
-  "nota": "seguito del ritornello, senza il titolo"
+  "nota": "seguito del ritornello, senza il titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    29,
+    44
+   ],
+   "medio": [
+    40,
+    55
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
  },
  {
   "id": "9KCUU",
@@ -6176,7 +11981,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 59,
-  "nota": "strofa e domanda, stop prima della supplica famosa"
+  "nota": "strofa e domanda, stop prima della supplica famosa",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    39,
+    59
+   ],
+   "medio": [
+    45,
+    59
+   ],
+   "difficile": [
+    53,
+    59
+   ]
+  }
  },
  {
   "id": "36P52",
@@ -6194,7 +12014,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 53,
-  "nota": "strofa dopo l'attacco col titolo"
+  "nota": "strofa dopo l'attacco col titolo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    38,
+    53
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
  },
  {
   "id": "M4RQK",
@@ -6210,7 +12045,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 99,
-  "nota": "pre-ritornello, stop prima del grido del titolo"
+  "nota": "pre-ritornello, stop prima del grido del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    79,
+    99
+   ],
+   "medio": [
+    85,
+    99
+   ],
+   "difficile": [
+    93,
+    99
+   ]
+  }
  },
  {
   "id": "QVX8X",
@@ -6226,7 +12076,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 53,
-  "nota": "prima strofa, lontana dal titolo"
+  "nota": "prima strofa, lontana dal titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    41,
+    56
+   ],
+   "medio": [
+    38,
+    53
+   ],
+   "difficile": [
+    38,
+    44
+   ]
+  }
  },
  {
   "id": "WCNQT",
@@ -6243,7 +12108,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 132,
-  "nota": "testo mancante: spezzone attorno al picco di ascolto"
+  "nota": "testo mancante: spezzone attorno al picco di ascolto",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    124,
+    139
+   ],
+   "medio": [
+    117,
+    132
+   ],
+   "difficile": [
+    117,
+    123
+   ]
+  }
  },
  {
   "id": "AQ3S7",
@@ -6259,7 +12139,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 57,
-  "nota": "botta e risposta, stop prima del verso cult"
+  "nota": "botta e risposta, stop prima del verso cult",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    37,
+    57
+   ],
+   "medio": [
+    43,
+    57
+   ],
+   "difficile": [
+    51,
+    57
+   ]
+  }
  },
  {
   "id": "WX6B8",
@@ -6277,7 +12172,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 28,
-  "nota": "strofa iniziale, si ferma prima del ritornello"
+  "nota": "strofa iniziale, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    11,
+    26
+   ],
+   "medio": [
+    13,
+    28
+   ],
+   "difficile": [
+    13,
+    19
+   ]
+  }
  },
  {
   "id": "DKC9A",
@@ -6293,7 +12203,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 173,
-  "nota": "strofa, tempi molto incerti (+72 s)"
+  "nota": "strofa, tempi molto incerti (+72 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    123,
+    138
+   ],
+   "medio": [
+    158,
+    173
+   ],
+   "difficile": [
+    158,
+    164
+   ]
+  }
  },
  {
   "id": "UP5MX",
@@ -6309,7 +12234,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 54,
-  "nota": "seconda strofa, si ferma prima del ritornello"
+  "nota": "seconda strofa, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    56,
+    71
+   ],
+   "medio": [
+    39,
+    54
+   ],
+   "difficile": [
+    39,
+    45
+   ]
+  }
  },
  {
   "id": "MBE4M",
@@ -6325,7 +12265,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 34,
-  "nota": "strofa dopo l'attacco, lontana dal titolo"
+  "nota": "strofa dopo l'attacco, lontana dal titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    19,
+    34
+   ],
+   "difficile": [
+    19,
+    25
+   ]
+  }
  },
  {
   "id": "QFT8F",
@@ -6342,7 +12297,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 38,
-  "nota": "strofa, si ferma prima del ritornello"
+  "nota": "strofa, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    40,
+    55
+   ],
+   "medio": [
+    23,
+    38
+   ],
+   "difficile": [
+    23,
+    29
+   ]
+  }
  },
  {
   "id": "5TE8F",
@@ -6359,7 +12329,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 49,
-  "nota": "strofa rapida, stop prima dell'elenco celebre"
+  "nota": "strofa rapida, stop prima dell'elenco celebre",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    29,
+    49
+   ],
+   "medio": [
+    35,
+    49
+   ],
+   "difficile": [
+    43,
+    49
+   ]
+  }
  },
  {
   "id": "9K7CB",
@@ -6375,7 +12360,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 47,
-  "nota": "strofa e titolo, stop prima del ritornello"
+  "nota": "strofa e titolo, stop prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    27,
+    47
+   ],
+   "medio": [
+    34,
+    47
+   ],
+   "difficile": [
+    41,
+    47
+   ]
+  }
  },
  {
   "id": "VX3FT",
@@ -6391,7 +12391,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 63,
-  "nota": "strofa, si ferma prima della parola titolo"
+  "nota": "strofa, si ferma prima della parola titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    31,
+    46
+   ],
+   "medio": [
+    49,
+    63
+   ],
+   "difficile": [
+    49,
+    55
+   ]
+  }
  },
  {
   "id": "ENDD9",
@@ -6408,7 +12423,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 36,
-  "nota": "strofa in spagnolo, stop prima del ritornello cult"
+  "nota": "strofa in spagnolo, stop prima del ritornello cult",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    16,
+    36
+   ],
+   "medio": [
+    22,
+    36
+   ],
+   "difficile": [
+    30,
+    36
+   ]
+  }
  },
  {
   "id": "MV8X9",
@@ -6424,7 +12454,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 69,
-  "nota": "prima strofa rap, lontana dal ritornello"
+  "nota": "prima strofa rap, lontana dal ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    97,
+    112
+   ],
+   "medio": [
+    54,
+    69
+   ],
+   "difficile": [
+    54,
+    60
+   ]
+  }
  },
  {
   "id": "T2WHN",
@@ -6440,7 +12485,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 65,
-  "nota": "strofa iniziale, tempi incerti (+42 s)"
+  "nota": "strofa iniziale, tempi incerti (+42 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    76,
+    91
+   ],
+   "medio": [
+    50,
+    65
+   ],
+   "difficile": [
+    50,
+    56
+   ]
+  }
  },
  {
   "id": "EHUVT",
@@ -6456,7 +12516,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 45,
-  "nota": "prima strofa, si ferma prima del ritornello"
+  "nota": "prima strofa, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    16,
+    31
+   ],
+   "medio": [
+    30,
+    45
+   ],
+   "difficile": [
+    30,
+    36
+   ]
+  }
  },
  {
   "id": "AZYGB",
@@ -6472,7 +12547,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 85,
-  "nota": "strofa dopo il ritornello, senza il titolo"
+  "nota": "strofa dopo il ritornello, senza il titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    3,
+    18
+   ],
+   "medio": [
+    70,
+    85
+   ],
+   "difficile": [
+    70,
+    76
+   ]
+  }
  },
  {
   "id": "3NCXK",
@@ -6489,7 +12579,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 54,
-  "nota": "strofa rap iniziale, prima del ritornello"
+  "nota": "strofa rap iniziale, prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    3,
+    18
+   ],
+   "medio": [
+    39,
+    54
+   ],
+   "difficile": [
+    39,
+    45
+   ]
+  }
  },
  {
   "id": "8ZN6R",
@@ -6503,7 +12608,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 42,
-  "nota": "strofa dopo il ritornello d'apertura"
+  "nota": "strofa dopo il ritornello d'apertura",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    27,
+    42
+   ],
+   "difficile": [
+    27,
+    33
+   ]
+  }
  },
  {
   "id": "XVMVV",
@@ -6517,7 +12637,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 48,
-  "nota": "prima strofa cantata, prima del ritornello"
+  "nota": "prima strofa cantata, prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    53,
+    68
+   ],
+   "medio": [
+    33,
+    48
+   ],
+   "difficile": [
+    33,
+    39
+   ]
+  }
  },
  {
   "id": "EEQPJ",
@@ -6533,7 +12668,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 59,
-  "nota": "seconda strofa, prima del ritornello"
+  "nota": "seconda strofa, prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    67,
+    82
+   ],
+   "medio": [
+    44,
+    59
+   ],
+   "difficile": [
+    44,
+    50
+   ]
+  }
  },
  {
   "id": "S8APW",
@@ -6549,7 +12699,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 39,
-  "nota": "strofa, si ferma prima del ritornello"
+  "nota": "strofa, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    24,
+    39
+   ],
+   "difficile": [
+    24,
+    30
+   ]
+  }
  },
  {
   "id": "H7SFP",
@@ -6565,7 +12730,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 54,
-  "nota": "strofa degli elenchi, senza il titolo"
+  "nota": "strofa degli elenchi, senza il titolo",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    0,
+    15
+   ],
+   "medio": [
+    39,
+    54
+   ],
+   "difficile": [
+    39,
+    45
+   ]
+  }
  },
  {
   "id": "PQSTF",
@@ -6581,7 +12761,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 108,
-  "nota": "strofa rap della festa, senza il ritornello"
+  "nota": "strofa rap della festa, senza il ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    32,
+    47
+   ],
+   "medio": [
+    93,
+    108
+   ],
+   "difficile": [
+    93,
+    99
+   ]
+  }
  },
  {
   "id": "CM6KQ",
@@ -6598,7 +12793,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 47,
-  "nota": "strofa, stop prima del coro celeberrimo"
+  "nota": "strofa, stop prima del coro celeberrimo",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    27,
+    47
+   ],
+   "medio": [
+    33,
+    47
+   ],
+   "difficile": [
+    41,
+    47
+   ]
+  }
  },
  {
   "id": "CQCYX",
@@ -6614,7 +12824,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 49,
-  "nota": "strofa, si ferma prima del ritornello"
+  "nota": "strofa, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    25,
+    40
+   ],
+   "medio": [
+    34,
+    49
+   ],
+   "difficile": [
+    34,
+    40
+   ]
+  }
  },
  {
   "id": "XNHVH",
@@ -6628,7 +12853,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 58,
-  "nota": "fine strofa, stop prima del verso più cantato"
+  "nota": "fine strofa, stop prima del verso più cantato",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    38,
+    58
+   ],
+   "medio": [
+    44,
+    58
+   ],
+   "difficile": [
+    52,
+    58
+   ]
+  }
  },
  {
   "id": "JR8NB",
@@ -6644,7 +12884,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 73,
-  "nota": "pre-ritornello, stop prima del verso col titolo"
+  "nota": "pre-ritornello, stop prima del verso col titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    53,
+    73
+   ],
+   "medio": [
+    59,
+    73
+   ],
+   "difficile": [
+    67,
+    73
+   ]
+  }
  },
  {
   "id": "AYHAN",
@@ -6658,7 +12913,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 34,
-  "nota": "prima strofa, lontana dal ritornello"
+  "nota": "prima strofa, lontana dal ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    95,
+    110
+   ],
+   "medio": [
+    19,
+    34
+   ],
+   "difficile": [
+    19,
+    25
+   ]
+  }
  },
  {
   "id": "4CAKX",
@@ -6675,7 +12945,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 27,
-  "nota": "strofa in coreano, dopo il grido iniziale"
+  "nota": "strofa in coreano, dopo il grido iniziale",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    8,
+    23
+   ],
+   "medio": [
+    12,
+    27
+   ],
+   "difficile": [
+    12,
+    18
+   ]
+  }
  },
  {
   "id": "733T3",
@@ -6689,7 +12974,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 85,
-  "nota": "seconda parte di strofa, senza il titolo"
+  "nota": "seconda parte di strofa, senza il titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    38,
+    53
+   ],
+   "medio": [
+    70,
+    85
+   ],
+   "difficile": [
+    70,
+    76
+   ]
+  }
  },
  {
   "id": "JWMJX",
@@ -6706,7 +13006,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 34,
-  "nota": "prima strofa, si ferma prima del ritornello"
+  "nota": "prima strofa, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    31,
+    46
+   ],
+   "medio": [
+    19,
+    34
+   ],
+   "difficile": [
+    19,
+    25
+   ]
+  }
  },
  {
   "id": "QVJVG",
@@ -6722,7 +13037,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 24,
-  "nota": "strofa iniziale, tempi stimati (-5 s)"
+  "nota": "strofa iniziale, tempi stimati (-5 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    32,
+    47
+   ],
+   "medio": [
+    9,
+    24
+   ],
+   "difficile": [
+    9,
+    15
+   ]
+  }
  },
  {
   "id": "SVVFX",
@@ -6738,7 +13068,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 37,
-  "nota": "strofa, stop prima del ritornello celebre"
+  "nota": "strofa, stop prima del ritornello celebre",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    17,
+    37
+   ],
+   "medio": [
+    23,
+    37
+   ],
+   "difficile": [
+    31,
+    37
+   ]
+  }
  },
  {
   "id": "XNQUB",
@@ -6752,7 +13097,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 34,
-  "nota": "prima strofa, lontana dal ritornello"
+  "nota": "prima strofa, lontana dal ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    48,
+    63
+   ],
+   "medio": [
+    19,
+    34
+   ],
+   "difficile": [
+    19,
+    25
+   ]
+  }
  },
  {
   "id": "AMZY3",
@@ -6768,7 +13128,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 15,
-  "nota": "testo mancante: spezzone attorno al picco di ascolto"
+  "nota": "testo mancante: spezzone attorno al picco di ascolto",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    4,
+    19
+   ],
+   "medio": [
+    0,
+    15
+   ],
+   "difficile": [
+    0,
+    6
+   ]
+  }
  },
  {
   "id": "YKYRC",
@@ -6784,7 +13159,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 31,
-  "nota": "strofa, si ferma prima del ritornello"
+  "nota": "strofa, si ferma prima del ritornello",
+  "difficolta": 2,
+  "spezzoni": {
+   "facile": [
+    9,
+    24
+   ],
+   "medio": [
+    16,
+    31
+   ],
+   "difficile": [
+    16,
+    22
+   ]
+  }
  },
  {
   "id": "6HMGY",
@@ -6798,7 +13188,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 33,
-  "nota": "pre-ritornello, stop prima del ritornello celebre"
+  "nota": "pre-ritornello, stop prima del ritornello celebre",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    13,
+    33
+   ],
+   "medio": [
+    20,
+    33
+   ],
+   "difficile": [
+    27,
+    33
+   ]
+  }
  },
  {
   "id": "D63DA",
@@ -6814,7 +13219,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 51,
-  "nota": "strofa dei ricordi, senza il titolo"
+  "nota": "strofa dei ricordi, senza il titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    76,
+    91
+   ],
+   "medio": [
+    36,
+    51
+   ],
+   "difficile": [
+    36,
+    42
+   ]
+  }
  },
  {
   "id": "MKEVH",
@@ -6830,7 +13250,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 23,
-  "nota": "prima strofa, lontana dal ritornello"
+  "nota": "prima strofa, lontana dal ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    25,
+    40
+   ],
+   "medio": [
+    8,
+    23
+   ],
+   "difficile": [
+    8,
+    14
+   ]
+  }
  },
  {
   "id": "FDDFN",
@@ -6846,7 +13281,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 25,
-  "nota": "prima strofa, si ferma prima del ritornello"
+  "nota": "prima strofa, si ferma prima del ritornello",
+  "difficolta": 3,
+  "spezzoni": {
+   "facile": [
+    28,
+    43
+   ],
+   "medio": [
+    10,
+    25
+   ],
+   "difficile": [
+    10,
+    16
+   ]
+  }
  },
  {
   "id": "UQUTA",
@@ -6863,7 +13313,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 111,
-  "nota": "pre-ritornello in spagnolo, tempi incerti (+52 s)"
+  "nota": "pre-ritornello in spagnolo, tempi incerti (+52 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    112,
+    127
+   ],
+   "medio": [
+    96,
+    111
+   ],
+   "difficile": [
+    96,
+    102
+   ]
+  }
  },
  {
   "id": "9S8UC",
@@ -6879,7 +13344,22 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 54,
-  "nota": "strofa veloce, stop prima del grido del ritornello"
+  "nota": "strofa veloce, stop prima del grido del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    34,
+    54
+   ],
+   "medio": [
+    40,
+    54
+   ],
+   "difficile": [
+    48,
+    54
+   ]
+  }
  },
  {
   "id": "4JU2T",
@@ -6893,7 +13373,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 54,
-  "nota": "strofa sussurrata, tempi incerti (+12 s)"
+  "nota": "strofa sussurrata, tempi incerti (+12 s)",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    52,
+    67
+   ],
+   "medio": [
+    40,
+    54
+   ],
+   "difficile": [
+    40,
+    46
+   ]
+  }
  },
  {
   "id": "GC7RZ",
@@ -6909,7 +13404,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 45,
-  "nota": "strofa dopo l'intro, prima del ritornello"
+  "nota": "strofa dopo l'intro, prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    52,
+    67
+   ],
+   "medio": [
+    30,
+    45
+   ],
+   "difficile": [
+    30,
+    36
+   ]
+  }
  },
  {
   "id": "URYUU",
@@ -6925,7 +13435,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 26,
-  "nota": "prima strofa, si ferma prima del ritornello"
+  "nota": "prima strofa, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    23,
+    38
+   ],
+   "medio": [
+    11,
+    26
+   ],
+   "difficile": [
+    11,
+    17
+   ]
+  }
  },
  {
   "id": "UYFKF",
@@ -6941,7 +13466,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 24,
-  "nota": "strofa iniziale, si ferma prima del titolo"
+  "nota": "strofa iniziale, si ferma prima del titolo",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    20,
+    35
+   ],
+   "medio": [
+    9,
+    24
+   ],
+   "difficile": [
+    9,
+    15
+   ]
+  }
  },
  {
   "id": "SGGRE",
@@ -6955,7 +13495,22 @@
   "daVerificare": true,
   "tipo": "indovina",
   "fine": 31,
-  "nota": "prima strofa, si ferma prima del ritornello"
+  "nota": "prima strofa, si ferma prima del ritornello",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    32,
+    47
+   ],
+   "medio": [
+    16,
+    31
+   ],
+   "difficile": [
+    16,
+    22
+   ]
+  }
  },
  {
   "id": "MBUDM",
@@ -6969,6 +13524,21 @@
   "daVerificare": true,
   "tipo": "continua",
   "fine": 32,
-  "nota": "fine strofa, stop prima del ritornello celebre"
+  "nota": "fine strofa, stop prima del ritornello celebre",
+  "difficolta": 1,
+  "spezzoni": {
+   "facile": [
+    12,
+    32
+   ],
+   "medio": [
+    19,
+    32
+   ],
+   "difficile": [
+    26,
+    32
+   ]
+  }
  }
 ]

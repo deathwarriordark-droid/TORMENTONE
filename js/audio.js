@@ -7,6 +7,7 @@ let guardia = null;
 let ascoltatore = () => {};
 let corrente = null; // { videoId, inizio, fine }
 let aFine = false; // la pausa l'abbiamo data noi a fine spezzone
+let sbloccando = false; // riproduzione muta di sblocco in corso
 
 export let statoAudio = 'vuoto';
 
@@ -28,6 +29,7 @@ export function initAudio() {
   imposta('vuoto');
   window.onYouTubeIframeAPIReady = () => {
     player = new YT.Player('yt', {
+      host: 'https://www.youtube-nocookie.com',
       width: 240,
       height: 240,
       playerVars: { controls: 0, disablekb: 1, fs: 0, rel: 0, iv_load_policy: 3, playsinline: 1, origin: location.origin },
@@ -38,6 +40,10 @@ export function initAudio() {
         },
         onStateChange: (e) => {
           nascondiTitolo();
+          if (sbloccando) { // primo tocco: il player ha suonato in muto, ora è sbloccato
+            if (e.data === 1) { sbloccando = false; player.pauseVideo(); player.unMute(); }
+            return;
+          }
           if (e.data === 1) { clearTimeout(guardia); imposta('suona'); }
           else if (e.data === 2) { imposta(aFine ? 'fine' : 'pausa'); aFine = false; }
           else if (e.data === 0) imposta('fine');
@@ -60,8 +66,23 @@ setInterval(() => {
   }
 }, 150);
 
+/**
+ * Da chiamare DENTRO un tocco dell'utente, una volta sola: fa partire il player in muto e lo ferma.
+ * Dopo, i brani delle carte scansionate partono subito senza altri tocchi.
+ */
+export function sblocca(videoId) {
+  if (!pronto) { inCoda = null; return false; }
+  sbloccando = true;
+  player.mute();
+  player.loadVideoById({ videoId, startSeconds: 0 });
+  setTimeout(() => { if (sbloccando) { sbloccando = false; player.unMute(); } }, 6000);
+  return true;
+}
+
 /** Va chiamata dentro un tocco dell'utente (i telefoni bloccano l'audio automatico). */
 export function suona(videoId, inizio = 0, fine = null) {
+  sbloccando = false;
+  if (pronto) player.unMute();
   corrente = { videoId, inizio, fine };
   imposta('carica');
   if (!pronto) { inCoda = corrente; return; }

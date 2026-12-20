@@ -75,3 +75,61 @@ export async function apriScanner(onCodice) {
   };
   ciclo();
 }
+
+// ---------- Scanner continuo del lettore carte ----------
+// La fotocamera resta accesa per tutta la partita: tra una carta e l'altra si ferma solo la ricerca.
+let flussoL = null;
+let cercando = false;
+const rilevatoreL = 'BarcodeDetector' in window ? new BarcodeDetector({ formats: ['qr_code'] }) : null;
+
+export async function accendiCamera() {
+  if (flussoL?.active) return true;
+  try {
+    flussoL = await navigator.mediaDevices.getUserMedia({
+      video: { facingMode: 'environment', width: { ideal: 640 }, height: { ideal: 480 } }, audio: false,
+    });
+    return true;
+  } catch {
+    flussoL = null;
+    return false;
+  }
+}
+
+export function spegniCamera() {
+  cercando = false;
+  flussoL?.getTracks().forEach((t) => t.stop());
+  flussoL = null;
+}
+
+export const cameraAccesa = () => !!flussoL?.active;
+
+/** Collega la fotocamera a un <video> della pagina e cerca un QR del gioco; onId viene chiamata una volta. */
+export async function cercaCarta(video, onId) {
+  if (!flussoL?.active || !video) return;
+  video.srcObject = flussoL;
+  await video.play().catch(() => {});
+  cercando = true;
+  const tela = document.createElement('canvas');
+  const c2d = tela.getContext('2d', { willReadFrequently: true });
+  const ciclo = async () => {
+    if (!cercando || !video.isConnected) return;
+    let testo = null;
+    if (video.readyState >= 2) {
+      try {
+        if (rilevatoreL) testo = (await rilevatoreL.detect(video))[0]?.rawValue ?? null;
+        else if (window.jsQR) {
+          const w = (tela.width = video.videoWidth);
+          const h = (tela.height = video.videoHeight);
+          c2d.drawImage(video, 0, 0, w, h);
+          testo = window.jsQR(c2d.getImageData(0, 0, w, h).data, w, h, { inversionAttempts: 'dontInvert' })?.data ?? null;
+        }
+      } catch { /* frame non leggibile */ }
+    }
+    const id = testo && idDaTesto(testo);
+    if (id) { cercando = false; navigator.vibrate?.(50); onId(id); return; }
+    requestAnimationFrame(() => setTimeout(ciclo, 60));
+  };
+  ciclo();
+}
+
+export const fermaRicerca = () => { cercando = false; };

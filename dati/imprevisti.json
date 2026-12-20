@@ -1,0 +1,20 @@
+[
+ {"titolo": "Doppio o niente", "testo": "La prossima carta vale doppio per chi indovina. Se sbagli, perdi 1 punto."},
+ {"titolo": "Ruba palla", "testo": "Prendi 1 punto dal giocatore in testa alla classifica."},
+ {"titolo": "Muto!", "testo": "Scegli un avversario: al prossimo giro non può prenotarsi."},
+ {"titolo": "Karaoke obbligatorio", "testo": "Canta 10 secondi di una canzone a tua scelta. Se il tavolo applaude, +1 punto."},
+ {"titolo": "Difficile!", "testo": "La prossima carta si ascolta in modalità Difficile per tutti."},
+ {"titolo": "Facile facile", "testo": "La prossima carta si ascolta in modalità Facile: vale però solo mezzo punto."},
+ {"titolo": "Scambio", "testo": "Scambia il tuo punteggio con quello del giocatore alla tua destra."},
+ {"titolo": "Jolly", "testo": "Tieni questa carta: annulla una tua risposta sbagliata quando vuoi."},
+ {"titolo": "Tutti in piedi", "testo": "Al prossimo giro chi si prenota deve prima alzarsi in piedi. Chi resta seduto non vale."},
+ {"titolo": "Dedica", "testo": "Dedica la prossima canzone a qualcuno al tavolo e spiega perché. +1 punto se ridono."},
+ {"titolo": "Coro", "testo": "La prossima 'continua il testo' la cantano tutti insieme: +1 a tutti se è giusta."},
+ {"titolo": "Indovina l'anno", "testo": "Alla prossima carta, dopo titolo e artista, chi indovina l'anno esatto prende +1 extra."},
+ {"titolo": "Alla cieca", "testo": "Chi risponde alla prossima carta deve farlo a occhi chiusi."},
+ {"titolo": "Il DJ", "testo": "Scegli tu la prossima carta dal mazzo, senza guardare il QR."},
+ {"titolo": "Sfida a due", "testo": "Sfida un avversario: la prossima carta è solo per voi due. Chi vince prende 2 punti."},
+ {"titolo": "Bonus ballerino", "testo": "Balla per tutto lo spezzone della prossima carta: se indovini, +1 extra."},
+ {"titolo": "Silenzio in sala", "testo": "Durante la prossima carta vietato canticchiare: chi lo fa perde 1 punto."},
+ {"titolo": "Salvataggio", "testo": "Se sei ultimo in classifica prendi 2 punti, altrimenti passa la carta all'ultimo."}
+]

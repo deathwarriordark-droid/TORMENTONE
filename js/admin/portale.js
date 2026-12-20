@@ -1,6 +1,5 @@
 // Portale: catalogo canzoni (filtri, modifica, verifica video e anno) + stampa carte.
 import { esc, nuovoId, toast } from '../util.js';
-import { stampaCarte } from './carte.js';
 
 let brani = [];
 let selId = null;
@@ -100,7 +99,7 @@ function disegnaEditor() {
       <iframe class="anteprima" id="anteprima" src="https://www.youtube-nocookie.com/embed/${b.youtubeId}?start=${b.inizio || 0}&end=${b.fine || (b.inizio || 0) + 15}" allow="autoplay; encrypted-media" allowfullscreen></iframe>` : '<p class="errore">Nessun video: senza video la carta non si può giocare.</p>'}
     <div class="riga">
       <button class="btn-ok" data-a="verificato" ${b.youtubeId ? '' : 'disabled'}>✔ Verificato</button>
-      <button class="btn-no btn-piccolo" data-a="elimina">🗑 Elimina</button>
+      <button class="btn-no btn-piccolo" data-a="elimina">${b.ritirata ? '↩ Rimetti in gioco' : '🗄 Ritira dal mazzo'}</button>
     </div>`;
 }
 
@@ -146,10 +145,10 @@ const AZ = {
     disegna();
   },
   elimina() {
+    // Le carte non si cancellano mai: un codice già stampato deve continuare a funzionare.
     const b = brani.find((x) => x.id === selId);
-    if (!b || !confirm(`Eliminare "${b.titolo}"? Le carte già stampate con il codice ${b.id} smetteranno di funzionare.`)) return;
-    brani = brani.filter((x) => x.id !== selId);
-    selId = null;
+    if (!b) return;
+    b.ritirata = !b.ritirata;
     segnaModificato();
     disegna();
   },
@@ -195,22 +194,22 @@ const AZ = {
     disegna();
   },
   apriStampa() {
-    const filtrate = filtrati().filter((b) => b.youtubeId);
-    const tutte = brani.filter((b) => b.youtubeId);
+    const filtrate = filtrati().filter((b) => b.youtubeId && !b.ritirata);
+    const tutte = brani.filter((b) => b.youtubeId && !b.ritirata);
     const base = localStorage.getItem('tormentone.base') || location.href.replace(/admin\.html.*$/, 'index.html');
     $('#modale').innerHTML = `<div class="finestra pannello colonna">
-      <h2>Stampa carte</h2>
-      <label class="riga"><input type="radio" name="quali" value="filtrate" checked> Le canzoni filtrate ora (${filtrate.length})</label>
-      <label class="riga"><input type="radio" name="quali" value="tutte"> Tutte quelle con video (${tutte.length})</label>
-      <label class="colonna">Indirizzo del gioco (finisce nel QR)<input id="s-base" value="${esc(base)}"></label>
+      <h2>Stampa carte musicali</h2>
+      <label class="riga"><input type="radio" name="quali" value="tutte" checked> Tutte (${tutte.length})</label>
+      <label class="riga"><input type="radio" name="quali" value="filtrate"> Solo quelle filtrate ora (${filtrate.length})</label>
+      <label class="colonna">Indirizzo del gioco (finisce nel QR, non cambiarlo più dopo aver stampato)<input id="s-base" value="${esc(base)}"></label>
       <p id="s-avviso" class="avviso"></p>
       <label class="riga"><input type="checkbox" id="s-eco"> Risparmia inchiostro (sfondo bianco)</label>
-      <p class="tenue">${Math.ceil(filtrate.length / 9)} fogli A4 per le filtrate, solo fronte: la soluzione si vede solo nell'app. Nella finestra di stampa scegli "Salva come PDF", margini "Nessuno", grafica di sfondo attiva.</p>
-      <div class="riga"><button data-a="chiudiModale">Annulla</button><span class="spazio"></span><button class="btn-pri" data-a="stampa">🖨️ Genera e stampa</button></div>
+      <p class="tenue">Si apre la pagina di stampa con la grafica scelta in 🎨 Grafica carte. Solo fronte: la soluzione si vede solo nell'app.</p>
+      <div class="riga"><button data-a="chiudiModale">Annulla</button><span class="spazio"></span><button class="btn-pri" data-a="stampa">🖨️ Apri la stampa</button></div>
     </div>`;
     const avvisa = () => {
       const v = $('#s-base').value;
-      $('#s-avviso').textContent = /localhost|127\.0\.0\.1/.test(v) ? '⚠ I telefoni non raggiungono "localhost": metti l\'indirizzo pubblico (es. GitHub Pages), altrimenti funzionerà solo lo scanner interno del gioco.' : '';
+      $('#s-avviso').textContent = /localhost|127\.0\.0\.1/.test(v) ? '⚠ I telefoni non raggiungono "localhost": metti l\'indirizzo pubblico (GitHub Pages).' : '';
     };
     $('#s-base').oninput = avvisa;
     avvisa();
@@ -219,12 +218,13 @@ const AZ = {
   stampa() {
     const base = $('#s-base').value.trim();
     localStorage.setItem('tormentone.base', base);
-    const tutte = document.querySelector('input[name="quali"]:checked').value === 'tutte';
-    const lista = (tutte ? [...brani] : filtrati()).filter((b) => b.youtubeId);
-    if (!lista.length) return toast('Nessuna carta da stampare');
-    const opz = { base, eco: $('#s-eco').checked };
+    const p = new URLSearchParams({ mazzo: 'musica', base });
+    if (document.querySelector('input[name="quali"]:checked').value === 'filtrate') {
+      p.set('ids', filtrati().filter((b) => b.youtubeId && !b.ritirata).map((b) => b.id).join(','));
+    }
+    if ($('#s-eco').checked) p.set('eco', '');
     $('#modale').innerHTML = '';
-    stampaCarte(lista, opz);
+    window.open('stampa.html?' + p, '_blank');
   },
 };
 

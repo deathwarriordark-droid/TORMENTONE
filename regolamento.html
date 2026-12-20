@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TORMENTONE – Regolamento</title>
+  <link rel="icon" href="icona.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    @page { size: A4; margin: 14mm 13mm; }
+    * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { margin: 0; font-family: "Outfit", system-ui, sans-serif; color: #1a1030; background: #eee; line-height: 1.45; font-size: 10.5pt; }
+    .pagina { max-width: 190mm; margin: 0 auto; background: #fff; padding: 12mm; }
+    @media screen { .pagina { margin: 1em auto; box-shadow: 0 4px 20px rgba(0,0,0,.2); } }
+    @media print { body { background: #fff; } .pagina { padding: 0; } .no-stampa { display: none; } }
+    h1 { font-family: "Bungee", sans-serif; font-weight: 400; font-size: 30pt; margin: 0; background: linear-gradient(90deg, #e6a800, #ff3d8b 50%, #0bb4d6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    h2 { font-family: "Bungee", sans-serif; font-weight: 400; font-size: 13pt; color: #6a1fd1; margin: 1.1em 0 .3em; break-after: avoid; }
+    h3 { font-size: 11pt; margin: .8em 0 .2em; break-after: avoid; }
+    .sottotitolo { font-size: 12pt; color: #6b5c8f; margin: .2em 0 1em; }
+    .colonne { columns: 2; column-gap: 8mm; }
+    .box { break-inside: avoid; border: 1.5px solid #e2d8f5; border-radius: 10px; padding: .6em .8em; margin: 0 0 .7em; }
+    .box.ind { border-color: #ff3d8b; } .box.con { border-color: #ff8a3d; } .box.ext { border-color: #0bb4d6; }
+    .tag { font-family: "Bungee", sans-serif; font-size: 8pt; padding: .15em .6em; border-radius: 99px; color: #fff; background: #ff3d8b; }
+    .tag.con { background: #ff8a3d; } .tag.ext { background: #0bb4d6; }
+    ul, ol { padding-left: 1.2em; margin: .3em 0; } li { margin: .15em 0; }
+    table { border-collapse: collapse; width: 100%; font-size: 9.5pt; } td, th { border-bottom: 1px solid #e2d8f5; padding: .25em .3em; text-align: left; }
+    .barra { position: sticky; top: 0; background: #120a24; color: #fff; padding: .6em 1em; display: flex; gap: 1em; align-items: center; }
+    .barra button, .barra a { font: inherit; background: #ff3d8b; color: #fff; border: 0; border-radius: 99px; padding: .4em 1em; text-decoration: none; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="barra no-stampa"><a href="index.html">← Gioco</a><button onclick="print()">🖨️ Stampa / Salva PDF</button></div>
+  <div class="pagina">
+    <h1>TORMENTONE</h1>
+    <p class="sottotitolo">Il party game delle canzoni che non ti escono dalla testa · da 3 a 20 giocatori · 30–90 minuti</p>
+
+    <div class="colonne">
+      <h2>Cosa serve</h2>
+      <ul>
+        <li><b>Carte musicali</b> con QR: <span class="tag">🎵 INDOVINA</span> e <span class="tag con">🎤 CONTINUA</span>. Le stelle ★ indicano quanto è difficile la canzone.</li>
+        <li><b>Carte extra</b> <span class="tag ext">EXTRA</span>: Botta e risposta, Parola al microfono, Mima o canticchia, Imprevisti.</li>
+        <li>Il <b>telefono del game master</b> con il sito del gioco: legge le carte, fa ascoltare lo spezzone e mostra la soluzione solo quando serve.</li>
+        <li>Facoltativo: i <b>telefoni dei giocatori</b> come buzzer, un <b>timer</b> e il <b>segnapunti</b> (sono nel sito).</li>
+      </ul>
+
+      <h2>Preparazione</h2>
+      <ol>
+        <li>Scegliete un <b>game master</b> (GM): legge le carte e fa da giudice. Si può cambiare a ogni giro.</li>
+        <li>Il GM apre il sito, tocca <b>Leggi le carte → Inizia a giocare</b> e sceglie la <b>difficoltà dello spezzone</b>.</li>
+        <li>Buzzer (facoltativo): il GM tocca <b>Collega i telefoni</b>; i giocatori inquadrano il QR della stanza e scrivono il loro nome.</li>
+        <li>Mescolate i mazzi e metteteli coperti al centro.</li>
+      </ol>
+
+      <h2>Difficoltà</h2>
+      <table>
+        <tr><th>Spezzone</th><th>Cosa si sente</th></tr>
+        <tr><td>Facile</td><td>il ritornello, 15 secondi</td></tr>
+        <tr><td>Medio</td><td>il pezzo scelto per ogni canzone, ~15 secondi, di solito prima del titolo</td></tr>
+        <tr><td>Difficile</td><td>solo 6 secondi</td></tr>
+      </table>
+      <p>Le stelle sulla carta (★ facile, ★★ media, ★★★ difficile) dicono quanto è conosciuta la canzone. Variante: <b>★★★ indovinata vale 1 punto in più</b>.</p>
+
+      <h2>Il turno base</h2>
+      <ol>
+        <li>Il GM pesca una carta musicale e la inquadra: lo spezzone parte da solo.</li>
+        <li>Chi vuole rispondere <b>si prenota</b>: con il buzzer sul telefono, oppure battendo la mano sul tavolo. Il primo risponde; la musica si ferma.</li>
+        <li>Se sbaglia, risponde il secondo che si è prenotato, poi il terzo… Chi ha sbagliato non può riprovare su quella carta.</li>
+        <li>Il GM tocca <b>Rivela</b>: la soluzione compare solo ora. Il GM assegna i punti.</li>
+      </ol>
+
+      <div class="box ind"><span class="tag">🎵 INDOVINA LA CANZONE</span>
+        <p><b>Titolo e artista: 2 punti.</b> Solo uno dei due: 1 punto. Il GM accetta piccoli errori di pronuncia o titoli abbreviati.</p></div>
+
+      <div class="box con"><span class="tag con">🎤 CONTINUA IL TESTO</span>
+        <p>La musica si ferma un attimo prima di una frase famosa. Chi si prenota deve <b>cantare come continua</b> (bastano 4-5 parole giuste): <b>2 punti</b>, +1 se dice anche titolo e artista. Per controllare, il GM tocca <b>Senti come continua</b>.</p></div>
+
+      <h2>Le sfide con le carte extra</h2>
+      <div class="box ext"><span class="tag ext">⚡ BOTTA E RISPOSTA</span>
+        <p>Un giocatore di un'altra squadra legge le domande a raffica per <b>45 secondi</b> (timer). La risposta è stampata capovolta in fondo alla carta: la vede solo chi legge. <b>1 punto per risposta</b>, si può passare.</p></div>
+      <div class="box ext"><span class="tag ext">🎭 MIMA O CANTICCHIA</span>
+        <p>Chi recita guarda la carta di nascosto, sceglie una delle tre canzoni e la mima o la canticchia senza parole per <b>45 secondi</b>. La sua squadra indovina: <b>2 punti</b>. Se nessuno ci arriva, gli avversari hanno 15 secondi per rubare.</p></div>
+      <div class="box ext"><span class="tag ext">🎤 PAROLA AL MICROFONO</span>
+        <p>Si gira la carta: tutti cercano una canzone che contenga quella parola. Chi si prenota per primo canta il pezzo: <b>1 punto</b> per ogni canzone valida, poi si riapre il buzzer. Niente canzoni ripetute; i verbi si possono coniugare. Quando per 20 secondi nessuno canta, si passa alla parola dopo.</p></div>
+      <div class="box ext"><span class="tag ext">🎲 IMPREVISTO</span>
+        <p>Ogni volta che qualcuno indovina <b>tre carte di fila</b>, pesca un imprevisto e lo applica subito (o lo tiene, se la carta lo dice).</p></div>
+
+      <h2>Formati di partita</h2>
+      <h3>⚡ Serata veloce (30 minuti)</h3>
+      <p>Solo carte musicali, livello Medio. Vince chi arriva per primo a <b>15 punti</b>.</p>
+      <h3>🎪 Gran varietà (60–90 minuti)</h3>
+      <p>Si gioca a giri: 5 carte musicali, 1 Botta e risposta per squadra, 1 Mima per squadra, 3 Parole al microfono. Dopo ogni giro si guarda il segnapunti. Si gioca per 3 giri o fino all'ora stabilita.</p>
+      <h3>⏳ Linea del tempo</h3>
+      <p>Ognuno parte con una carta già rivelata, con l'anno scritto a matita sul retro bianco. A turno il GM fa ascoltare una carta solo a te: mettila nella tua fila prima, dopo o tra le tue carte, poi il GM tocca Rivela. Se l'anno è al posto giusto la tieni (scrivi l'anno sul retro), altrimenti va scartata. Anni uguali vanno bene da entrambi i lati. Vince chi arriva prima a <b>10 carte</b>.</p>
+      <h3>🤝 Tutti contro il juke-box</h3>
+      <p>Cooperativo: giocate tutti insieme con 5 vite. Ogni carta sbagliata costa una vita; arrivate a 20 carte indovinate prima di finirle.</p>
+
+      <h2>Il game master decide</h2>
+      <ul>
+        <li>Risposte a metà, nomi storpiati e versioni cover: decide il GM, in modo coerente per tutta la serata.</li>
+        <li>Se una carta non suona (video non disponibile), si pesca la successiva: nessuna penalità.</li>
+        <li><b>Pareggio:</b> spareggio con carte a livello Difficile finché qualcuno indovina.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

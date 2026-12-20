@@ -3,28 +3,66 @@
 <head>
   <meta charset="utf-8">
   <title>TORMENTONE – Carte da stampare</title>
-  <!-- Tutte le carte pronte: stampa.html?base=<indirizzo del gioco>  (usata anche per generare il PDF) -->
-  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  <!-- stampa.html?mazzo=musica|quiz|parole|mimo|imprevisti|tutti&base=<indirizzo gioco>&ids=A,B&eco -->
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&family=Righteous&family=Monoton&family=Pacifico&family=Bebas+Neue&family=Press+Start+2P&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/carte.css">
   <style>
-    body { margin: 0; background: #888; }
-    #stampa { display: block; }
-    @media screen { .foglio { margin: 10px auto; box-shadow: 0 4px 20px rgba(0, 0, 0, .4); } }
+    body { margin: 0; background: #777; font-family: "Outfit", sans-serif; }
+    .barra-stampa { position: sticky; top: 0; z-index: 5; display: flex; gap: .6em; align-items: center; flex-wrap: wrap; padding: .7em 1em; background: #120a24; color: #fff; }
+    .barra-stampa select, .barra-stampa button { font: inherit; padding: .45em .8em; border-radius: 99px; border: 0; }
+    .barra-stampa button { background: #ff3d8b; color: #fff; font-weight: 700; cursor: pointer; }
+    @media screen { .foglio { margin: 12px auto; box-shadow: 0 4px 20px rgba(0, 0, 0, .4); } }
   </style>
 </head>
 <body>
+  <div class="barra-stampa no-stampa">
+    <b>Carte da stampare</b>
+    <select id="mazzo">
+      <option value="musica">🎵 Carte musicali (QR)</option>
+      <option value="quiz">⚡ Botta e risposta</option>
+      <option value="parole">🎤 Parola al microfono</option>
+      <option value="mimo">🎭 Mima o canticchia</option>
+      <option value="imprevisti">🎲 Imprevisti</option>
+      <option value="tutti">Tutti i mazzi</option>
+    </select>
+    <span id="conta"></span>
+    <button onclick="print()">🖨️ Stampa / Salva PDF</button>
+    <span style="opacity:.7">Margini: nessuno · Grafica di sfondo: sì · Solo fronte</span>
+  </div>
   <div id="stampa">Preparo le carte…</div>
   <script src="vendor/qrcode.js"></script>
   <script type="module">
-    import { htmlFogli } from './js/admin/carte.js';
+    import { caricaGrafica, fogli, cartaMusica, cartaQuiz, cartaParola, cartaMimo, cartaImprevisto, terneMimo, TEMI } from './js/admin/carte.js';
     const p = new URLSearchParams(location.search);
     const base = p.get('base') || new URL('index.html', location.href).href;
-    const brani = (await fetch('dati/brani.json', { cache: 'no-cache' }).then((r) => r.json()))
-      .filter((b) => b.youtubeId)
-      .sort((a, b) => a.anno - b.anno || a.artista.localeCompare(b.artista));
-    document.getElementById('stampa').innerHTML = htmlFogli(brani, { base, eco: p.has('eco') });
+    const sel = document.getElementById('mazzo');
+    sel.value = p.get('mazzo') || 'musica';
+    sel.onchange = () => { p.set('mazzo', sel.value); location.search = p; };
+
+    let g = await caricaGrafica();
+    if (p.has('eco')) g = { ...g, ...TEMI.minimal };
+    const json = (n) => fetch(`dati/${n}.json`, { cache: 'no-cache' }).then((r) => r.json());
+    const brani = (await json('brani')).filter((b) => b.youtubeId).sort((a, b) => a.anno - b.anno || a.artista.localeCompare(b.artista));
+    const ids = p.get('ids')?.split(',');
+    const MAZZI = {
+      musica: async () => (ids ? brani.filter((b) => ids.includes(b.id)) : brani).map((b) => cartaMusica(b, base, g)),
+      quiz: async () => (await json('quiz')).map((q) => cartaQuiz(q, g)),
+      parole: async () => (await json('parole')).map((w) => cartaParola(w, g)),
+      mimo: async () => terneMimo(brani).map((t) => cartaMimo(t, g)),
+      imprevisti: async () => (await json('imprevisti')).map((i) => cartaImprevisto(i, g)),
+    };
+    const scelti = sel.value === 'tutti' ? Object.keys(MAZZI) : [sel.value];
+    let html = '';
+    let n = 0;
+    for (const m of scelti) {
+      const carte = await MAZZI[m]();
+      n += carte.length;
+      html += fogli(carte, g); // ogni mazzo parte da un foglio nuovo
+    }
+    document.getElementById('stampa').innerHTML = html;
+    document.getElementById('conta').textContent = `${n} carte · ${document.querySelectorAll('.foglio').length} fogli A4`;
     await document.fonts.ready;
-    document.title = `TORMENTONE – ${brani.length} carte`;
+    document.title = `TORMENTONE – ${n} carte`;
   </script>
 </body>
 </html>

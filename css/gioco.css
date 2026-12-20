@@ -78,7 +78,7 @@ body[data-audio="suona"] .vinile { animation: gira 1.8s linear infinite; box-sha
 .audio-msg { min-height: 1.4em; margin: 0; color: var(--tenue); text-align: center; }
 .audio-msg::after { content: "Tocca ▶ per ascoltare"; }
 body[data-audio="carica"] .audio-msg::after { content: "Carico il brano…"; }
-body[data-audio="bloccato"] .audio-msg::after { content: "Il telefono ha bloccato l'avvio: tocca ▶"; color: var(--giallo); }
+body[data-audio="bloccato"] .audio-msg::after { content: "Caricamento lento (o pubblicità YouTube): tocca ▶ se non parte"; color: var(--giallo); }
 body[data-audio="suona"] .audio-msg::after { content: "In ascolto…"; }
 body[data-audio="pausa"] .audio-msg::after { content: "In pausa"; }
 body[data-audio="fine"] .audio-msg::after { content: "Brano finito: ↺ per riascoltare"; }
@@ -222,3 +222,23 @@ details summary { cursor: pointer; text-align: center; color: var(--tenue); padd
 .qr-stanza { width: 190px; height: 190px; padding: 10px; background: #fff; border-radius: 14px; }
 .qr-stanza svg { width: 100%; height: 100%; display: block; }
 .codice-stanza { font-family: var(--f-titolo); letter-spacing: .15em; color: var(--giallo); }
+
+/* Kit fisico: game master, coda, registro, timer, segnapunti */
+.gm { border: 2px solid var(--viola); }
+.gm-titolo { font-family: var(--f-titolo); color: var(--viola); text-align: center; font-size: .9em; letter-spacing: .05em; }
+.coda { list-style: none; padding: 0; margin: 0; display: grid; gap: .35em; }
+.coda li { display: flex; align-items: center; gap: .6em; padding: .55em .8em; border-radius: 12px; background: var(--bg2); }
+.coda li.risponde { background: rgba(61, 255, 154, .18); box-shadow: inset 0 0 0 2px var(--verde); }
+.coda li.fuori { opacity: .45; text-decoration: line-through; }
+.coda .pos { font-family: var(--f-titolo); color: var(--giallo); width: 2.2em; }
+.coda .ms { margin-left: auto; color: var(--tenue); font-variant-numeric: tabular-nums; }
+.tag-risp { font-size: .75em; font-weight: 800; color: #06240f; background: var(--verde); padding: .15em .6em; border-radius: 99px; }
+.registro { padding-left: 1.4em; margin: .5em 0; display: grid; gap: .5em; font-size: .9em; }
+.registro small { color: var(--tenue); }
+.timer-grande { width: min(70vw, 300px); height: min(70vw, 300px); font-size: 5em; margin: 1em auto; }
+.timer-grande.zero { font-size: 2.4em; }
+.classifica.punti li { gap: .5em; }
+.classifica.punti .num { min-width: 2em; text-align: center; }
+.livelli .toggle { min-width: 6.5em; }
+.small { font-size: .85em; }
+.scanner-video { max-height: 52vh; }

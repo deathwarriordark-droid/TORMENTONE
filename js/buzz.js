@@ -18,6 +18,8 @@ function mostra() {
   else if (s.stato === 'armato' && s.escluso) { vista = 'escluso'; msg = 'Hai già risposto: tocca agli altri'; }
   else if (s.stato === 'armato') { vista = 'armato'; msg = 'PRENOTATI!'; }
   else if (s.stato === 'preso' && s.tuo) { vista = 'mio'; msg = 'Tocca a te: rispondi!'; }
+  else if (s.stato === 'preso' && s.posizione) { vista = 'altro'; msg = `Risponde ${s.primo} · tu sei ${s.posizione}° in coda`; }
+  else if (s.stato === 'preso' && !s.escluso) { vista = 'armato'; msg = `Risponde ${s.primo}: prenotati per il turno dopo!`; }
   else if (s.stato === 'preso') { vista = 'altro'; msg = `Risponde ${s.primo}`; }
   document.body.dataset.s = vista;
   $('#msg').textContent = msg;
@@ -62,7 +64,7 @@ $('#entra').onsubmit = (e) => {
 // pointerdown: scatta al primo contatto del dito, senza aspettare che si alzi
 $('#pulsante').addEventListener('pointerdown', (e) => {
   e.preventDefault();
-  if (conn?.open && stato.stato === 'armato' && !stato.escluso) conn.send({ tipo: 'buzz' });
+  if (conn?.open && stato.stato !== 'attesa' && !stato.escluso && !stato.posizione) conn.send({ tipo: 'buzz' });
 });
 
 if (nome && codice.length === 4) $('#entra').requestSubmit();

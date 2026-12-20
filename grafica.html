@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TORMENTONE – Grafica delle carte</title>
+  <link rel="icon" href="icona.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&family=Righteous&family=Monoton&family=Pacifico&family=Bebas+Neue&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tema.css">
+  <link rel="stylesheet" href="css/carte.css">
+  <style>
+    body { display: grid; grid-template-columns: 360px 1fr; height: 100vh; font-size: 15px; }
+    aside { overflow: auto; padding: 1em; background: var(--bg2); display: flex; flex-direction: column; gap: .7em; }
+    aside label { display: flex; justify-content: space-between; align-items: center; gap: .6em; font-size: .9em; color: var(--tenue); }
+    aside input[type=text], aside select { width: 60%; }
+    aside input[type=color] { width: 54px; height: 32px; padding: 0; border: 0; background: none; }
+    aside h3 { margin: .6em 0 0; font-size: 1em; color: var(--testo); }
+    main { overflow: auto; background: #6c6c6c; padding: 1em; }
+    .anteprima .foglio { zoom: .82; margin: 0 auto; height: auto; grid-template-rows: repeat(2, 88mm); padding: 8mm; gap: 3mm; }
+    #toast { position: fixed; left: 50%; top: 1em; transform: translateX(-50%); display: grid; gap: .4em; z-index: 9; }
+    #toast div { background: var(--giallo); color: #2a2000; font-weight: 700; padding: .7em 1.1em; border-radius: 99px; }
+    #avviso { color: var(--giallo); font-size: .9em; min-height: 1.2em; }
+  </style>
+</head>
+<body>
+  <aside>
+    <div class="riga"><a class="btn btn-piccolo" href="admin.html">← Portale</a><h2 style="margin:0">Grafica carte</h2></div>
+    <label>Tema pronto <select id="tema"></select></label>
+    <h3>Testi</h3>
+    <label>Titolo <input type="text" data-g="titolo" maxlength="20"></label>
+    <label>Sotto il QR <input type="text" data-g="sottotitolo" maxlength="30"></label>
+    <label>Carattere titolo <select data-g="font"></select></label>
+    <label>Titolo arcobaleno <input type="checkbox" data-g="titoloGradiente"></label>
+    <label>Colore titolo <input type="color" data-g="titoloColore"></label>
+    <label>Colore testi <input type="color" data-g="testo"></label>
+    <h3>Sfondo</h3>
+    <label>Colore 1 <input type="color" data-g="sfondo1"></label>
+    <label>Colore 2 <input type="color" data-g="sfondo2"></label>
+    <label>Direzione sfumatura <input type="range" min="0" max="360" step="5" data-g="angolo"></label>
+    <label>Motivo <select data-g="motivo">
+      <option value="nessuno">Nessuno</option><option value="dischi">Dischi</option><option value="solchi">Solchi del vinile</option>
+      <option value="puntini">Puntini pop</option><option value="griglia">Griglia anni '80</option><option value="stelle">Stelle</option>
+    </select></label>
+    <label>Immagine tua <input type="file" id="img" accept="image/*" style="width:60%"></label>
+    <label>Trasparenza immagine <input type="range" min="0.05" max="1" step="0.05" data-g="opacitaImmagine"></label>
+    <button class="btn-piccolo" id="togli-img">Togli immagine</button>
+    <h3>Colori delle modalità</h3>
+    <label>🎵 Indovina <input type="color" data-g="accentoIndovina"></label>
+    <label>🎤 Continua il testo <input type="color" data-g="accentoContinua"></label>
+    <label>Carte extra <input type="color" data-g="accentoExtra"></label>
+    <label>Bordo colorato <input type="checkbox" data-g="bordo"></label>
+    <h3>QR</h3>
+    <label>Colore QR <input type="color" data-g="qrColore"></label>
+    <label>Fondo QR <input type="color" data-g="qrFondo"></label>
+    <label>Mostra stelle difficoltà <input type="checkbox" data-g="mostraStelle"></label>
+    <label>Mostra codice <input type="checkbox" data-g="mostraCodice"></label>
+    <p id="avviso"></p>
+    <h3>Salva</h3>
+    <button class="btn-pri" id="salva">💾 Usa questa grafica</button>
+    <div class="riga"><button class="btn-piccolo" id="esporta">⬇ Esporta grafica.json</button><button class="btn-piccolo" id="importa">⬆ Importa</button></div>
+    <a class="btn" href="stampa.html" target="_blank">🖨️ Vai alla stampa</a>
+    <p class="tenue" style="font-size:.85em">"Usa questa grafica" la salva in questo browser. Per averla su un altro PC o nel PDF automatico, esporta <code>grafica.json</code> e mettilo nella cartella <code>dati/</code>.</p>
+  </aside>
+  <main><div class="anteprima" id="anteprima"></div></main>
+  <div id="toast"></div>
+  <script src="vendor/qrcode.js"></script>
+  <script type="module" src="js/admin/grafica.js"></script>
+</body>
+</html>

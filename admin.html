@@ -8,7 +8,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tema.css">
   <link rel="stylesheet" href="css/portale.css">
-  <link rel="stylesheet" href="css/carte.css">
 </head>
 <body>
   <div id="portale">
@@ -19,6 +18,7 @@
       <span id="stato-file" class="tenue"></span>
       <button data-a="apri">📂 Apri file</button>
       <button class="btn-pri" data-a="salva">💾 Salva</button>
+      <a class="btn" href="grafica.html">🎨 Grafica carte</a>
       <a class="btn" href="index.html#buzzer">🔔 Buzzer</a>
       <a class="btn" href="index.html">🎮 Gioco</a>
     </header>
@@ -38,6 +38,7 @@
       <span class="spazio"></span>
       <button data-a="nuovo">➕ Nuova canzone</button>
       <button class="btn-giallo" data-a="apriStampa">🖨️ Stampa carte</button>
+      <a class="btn" href="stampa.html?mazzo=tutti" target="_blank">🃏 Carte extra</a>
     </section>
 
     <main class="corpo">
@@ -46,7 +47,6 @@
     </main>
   </div>
 
-  <div id="stampa"></div>
   <div id="modale"></div>
   <div id="toast"></div>
   <script src="vendor/qrcode.js"></script>
