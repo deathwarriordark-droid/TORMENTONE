@@ -3,7 +3,8 @@ import { D, caricaDati, giocabili, filtra, mazzo } from './dati.js';
 import { S, salva, imposta } from './stato.js';
 import { $, esc, toast, coriandoli, idDaTesto } from './util.js';
 import { apriStanza } from './buzzer.js';
-import { SCHERMI, AZ_KIT, initKit, apriCarta, playLettore, dopoRender, inviaForm } from './kit.js';
+import { SCHERMI, AZ_KIT, initKit, apriCarta, scegliModo, playLettore, dopoRender, inviaForm } from './kit.js';
+import { modoDaTesto } from './modi.js';
 import * as audio from './audio.js';
 import { suoni } from './suoni.js';
 import { avviaTimer, fermaTimer, pausaTimer, riprendiTimer, tick, onScaduto } from './timer.js';
@@ -100,7 +101,15 @@ function leggiHash() {
   if (vai) {
     history.replaceState(null, '', location.pathname + location.search);
     schermo = vai[1];
-    apriStanza();
+    if (schermo === 'buzzer') apriStanza();
+    render();
+    return;
+  }
+  const k = modoDaTesto(location.hash); // casella del tabellone inquadrata con la fotocamera del telefono
+  if (k) {
+    history.replaceState(null, '', location.pathname + location.search);
+    schermo = 'lettore';
+    scegliModo(k);
     render();
     return;
   }

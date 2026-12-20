@@ -1,6 +1,7 @@
 // Carte da stampare: musicali (QR) ed extra (quiz, parole, mimo, imprevisti), con grafica personalizzabile.
 // La soluzione delle carte musicali NON è stampata: si vede solo nell'app.
 import { esc, qrSvg } from '../util.js';
+import { MODI } from '../modi.js';
 
 const PER_FOGLIO = 9;
 
@@ -79,6 +80,27 @@ export const cartaMimo = (tre, g) => extra(g, '🎭 MIMA O CANTICCHIA',
 
 export const cartaImprevisto = (i, g) => extra(g, '🎲 IMPREVISTO',
   `<div class="imp-titolo">${esc(i.titolo)}</div><div class="spiega">${esc(i.testo)}</div>`);
+
+/** Carte Malus: dati/malus.json, ogni voce stampata "copie" volte. */
+export const carteMalus = (lista, g) => lista.flatMap((m) => Array.from({ length: m.copie || 1 }, () =>
+  `<div class="carta fronte extra malus">${marchio(g)}<div class="modo">⚠️ MALUS</div>
+    <div class="corpo"><div class="imp-titolo">${esc(m.titolo)}</div><div class="spiega">${esc(m.chiede)}</div>
+      <div class="esiti"><div>✔ Tutto giusto<b>${esc(m.giusto)}</b></div><div>✘ Sbagli anche una cosa<b>${esc(m.sbagliato)}</b></div></div></div>
+    <div class="hint">Tienila davanti a te finché non rispondi</div></div>`));
+
+/** Tabellone delle modalità: 2 fogli A4 da affiancare, 4 caselle con QR "#m/NOME" per foglio. */
+export function fogliTabellone(base, g) {
+  const caselle = Object.entries(MODI).map(([k, m]) => `<div class="casella">
+    <div class="cas-nome">${m.icona} ${esc(m.nome)}</div>
+    <div class="qr">${qrSvg(`${base}#m/${k}`)}</div>
+    <div class="cas-chiede">${esc(m.chiede)}</div>
+    <div class="cas-punti">${esc(m.punti)}</div>
+    ${g.mostraCodice ? `<div class="cod">M/${k}</div>` : ''}</div>`);
+  const meta = Math.ceil(caselle.length / 2);
+  return [caselle.slice(0, meta), caselle.slice(meta)].map((c, i) => `<div class="${classiFoglio(g)} tabellone" style="${stileFoglio(g)}">
+    <div class="tab-testa">${marchio(g)}<span>Tabellone delle modalità · ${i + 1}/2 · il game master inquadra una casella, poi le carte</span></div>
+    <div class="tab-griglia">${c.join('')}</div></div>`).join('');
+}
 
 /** Impagina le carte (già in HTML) in fogli A4 da 9. */
 export function fogli(carte, g) {

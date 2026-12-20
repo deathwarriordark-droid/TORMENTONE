@@ -6,6 +6,7 @@ di lavoro, esclusa dal repo: i testi servono solo per decidere, non entrano nel 
 
 Uso:  python strumenti/analizza_brani.py            (tutti i brani con video)
       python strumenti/analizza_brani.py --id 7KQ2M (un brano solo)
+      python strumenti/analizza_brani.py --nuovi    (solo i brani che non sono in nessun lotto: nuovo lotto)
 """
 import json, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
@@ -97,6 +98,18 @@ def main():
     if "--id" in sys.argv:
         b = next(x for x in brani if x["id"] == sys.argv[sys.argv.index("--id") + 1])
         print(json.dumps(analizza(b), ensure_ascii=False, indent=1))
+        return
+    if "--nuovi" in sys.argv:
+        fatti = {r["id"] for f in OUT.glob("lotto_*.json") for r in json.loads(f.read_text(encoding="utf-8"))}
+        nuovi = [b for b in brani if b["id"] not in fatti]
+        f = OUT / f"lotto_{len(list(OUT.glob('lotto_*.json'))) + 1:02d}.json"
+        lotto = []
+        for b in nuovi:
+            lotto.append(analizza(b))
+            print(b["id"], b["artista"], "-", b["titolo"], "testo", "sì" if lotto[-1]["righe"] else "no", flush=True)
+            time.sleep(0.3)
+        f.write_text(json.dumps(lotto, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        print("scritto", f.name, len(lotto), flush=True)
         return
     for n in range(0, len(brani), LOTTO):
         f = OUT / f"lotto_{n // LOTTO + 1:02d}.json"

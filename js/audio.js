@@ -88,7 +88,12 @@ export function suona(videoId, inizio = 0, fine = null) {
   if (!pronto) { inCoda = corrente; return; }
   player.loadVideoById({ videoId, startSeconds: inizio });
   clearTimeout(guardia);
-  guardia = setTimeout(() => { if (statoAudio === 'carica') imposta('bloccato'); }, 7000);
+  // Il player incorporato non dice se c'è una pubblicità: dopo 3 s avvisiamo, dopo 20 s proponiamo di cambiare.
+  guardia = setTimeout(() => {
+    if (statoAudio !== 'carica') return;
+    imposta('attesa');
+    guardia = setTimeout(() => { if (statoAudio === 'attesa') imposta('bloccato'); }, 17000);
+  }, 3000);
 }
 
 export function play() {

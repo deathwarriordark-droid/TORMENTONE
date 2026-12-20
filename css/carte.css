@@ -70,3 +70,21 @@
 .extra .mimo li { font-size: 3.4mm; line-height: 1.2; }
 .extra .mimo span { display: block; font-size: 2.6mm; opacity: .75; }
 .extra .imp-titolo { font-family: var(--font-tit), "Bungee", sans-serif; font-size: 6mm; color: var(--acc); line-height: 1.1; }
+
+/* Carte Malus */
+.fronte.malus { --acc: var(--acc-ind); }
+.malus .esiti { width: 100%; display: grid; gap: 1.2mm; font-size: 2.7mm; text-align: left; }
+.malus .esiti div { display: flex; justify-content: space-between; gap: 2mm; border-bottom: .25mm dashed currentColor; padding-bottom: .8mm; }
+
+/* Tabellone delle modalità: 2 fogli A4 da affiancare */
+.foglio.tabellone { display: flex; flex-direction: column; gap: 6mm; padding: 12mm; color: var(--testo); background: linear-gradient(var(--ang), var(--sf1), var(--sf2)); font-family: "Outfit", system-ui, sans-serif; }
+.tab-testa { display: flex; align-items: baseline; gap: 4mm; flex-wrap: wrap; }
+.tab-testa .marchio { font-size: 9mm; }
+.tab-testa span { font-size: 3.4mm; opacity: .85; }
+.tab-griglia { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 6mm; }
+.casella { --acc: var(--acc-ind); border-radius: 5mm; box-shadow: inset 0 0 0 1.4mm var(--acc); padding: 6mm 5mm; display: flex; flex-direction: column; align-items: center; justify-content: space-between; text-align: center; gap: 2mm; }
+.casella:nth-child(even) { --acc: var(--acc-con); }
+.casella .qr { width: 52mm; height: 52mm; }
+.cas-nome { font-family: "Bungee", sans-serif; font-size: 5.4mm; color: var(--tit-col); line-height: 1.1; }
+.cas-chiede { font-size: 4mm; font-weight: 800; line-height: 1.2; }
+.cas-punti { font-size: 3.2mm; opacity: .85; line-height: 1.25; }

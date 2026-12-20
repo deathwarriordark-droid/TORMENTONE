@@ -1,0 +1,5 @@
+[
+ {"titolo": "Il cantante!", "chiede": "Alla prossima carta a cui rispondi devi dire anche chi la canta.", "giusto": "+1 punto extra", "sbagliato": "−1 punto", "copie": 6},
+ {"titolo": "L'anno esatto!", "chiede": "Alla prossima carta a cui rispondi devi dire anche l'anno esatto.", "giusto": "+1 punto extra", "sbagliato": "−2 punti", "copie": 6},
+ {"titolo": "Cantante e anno!", "chiede": "Alla prossima carta a cui rispondi devi dire anche chi la canta e l'anno esatto.", "giusto": "+1 punto extra", "sbagliato": "−3 punti", "copie": 6}
+]

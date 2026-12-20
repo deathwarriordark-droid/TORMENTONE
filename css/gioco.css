@@ -78,7 +78,8 @@ body[data-audio="suona"] .vinile { animation: gira 1.8s linear infinite; box-sha
 .audio-msg { min-height: 1.4em; margin: 0; color: var(--tenue); text-align: center; }
 .audio-msg::after { content: "Tocca ▶ per ascoltare"; }
 body[data-audio="carica"] .audio-msg::after { content: "Carico il brano…"; }
-body[data-audio="bloccato"] .audio-msg::after { content: "Caricamento lento (o pubblicità YouTube): tocca ▶ se non parte"; color: var(--giallo); }
+body[data-audio="attesa"] .audio-msg::after { content: "Pubblicità YouTube o rete lenta: il brano parte da solo, attendi…"; color: var(--giallo); }
+body[data-audio="bloccato"] .audio-msg::after { content: "Non parte ancora? Tocca ▶ oppure cambia brano"; color: var(--giallo); }
 body[data-audio="suona"] .audio-msg::after { content: "In ascolto…"; }
 body[data-audio="pausa"] .audio-msg::after { content: "In pausa"; }
 body[data-audio="fine"] .audio-msg::after { content: "Brano finito: ↺ per riascoltare"; }

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <title>TORMENTONE – Carte da stampare</title>
-  <!-- stampa.html?mazzo=musica|quiz|parole|mimo|imprevisti|tutti&base=<indirizzo gioco>&ids=A,B&eco -->
+  <!-- stampa.html?mazzo=musica|quiz|parole|mimo|imprevisti|malus|tabellone|tutti&base=<indirizzo gioco>&ids=A,B&eco -->
   <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&family=Righteous&family=Monoton&family=Pacifico&family=Bebas+Neue&family=Press+Start+2P&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/carte.css">
   <style>
@@ -23,6 +23,8 @@
       <option value="parole">🎤 Parola al microfono</option>
       <option value="mimo">🎭 Mima o canticchia</option>
       <option value="imprevisti">🎲 Imprevisti</option>
+      <option value="malus">⚠️ Malus</option>
+      <option value="tabellone">🗺️ Tabellone modalità (2×A4)</option>
       <option value="tutti">Tutti i mazzi</option>
     </select>
     <span id="conta"></span>
@@ -32,7 +34,7 @@
   <div id="stampa">Preparo le carte…</div>
   <script src="vendor/qrcode.js"></script>
   <script type="module">
-    import { caricaGrafica, fogli, cartaMusica, cartaQuiz, cartaParola, cartaMimo, cartaImprevisto, terneMimo, TEMI } from './js/admin/carte.js';
+    import { caricaGrafica, fogli, cartaMusica, cartaQuiz, cartaParola, cartaMimo, cartaImprevisto, carteMalus, fogliTabellone, terneMimo, TEMI } from './js/admin/carte.js';
     const p = new URLSearchParams(location.search);
     const base = p.get('base') || new URL('index.html', location.href).href;
     const sel = document.getElementById('mazzo');
@@ -50,19 +52,22 @@
       parole: async () => (await json('parole')).map((w) => cartaParola(w, g)),
       mimo: async () => terneMimo(brani).map((t) => cartaMimo(t, g)),
       imprevisti: async () => (await json('imprevisti')).map((i) => cartaImprevisto(i, g)),
+      malus: async () => carteMalus(await json('malus'), g),
+      tabellone: async () => null, // fogli interi, non carte
     };
     const scelti = sel.value === 'tutti' ? Object.keys(MAZZI) : [sel.value];
     let html = '';
     let n = 0;
     for (const m of scelti) {
+      if (m === 'tabellone') { html += fogliTabellone(base, g); continue; }
       const carte = await MAZZI[m]();
       n += carte.length;
       html += fogli(carte, g); // ogni mazzo parte da un foglio nuovo
     }
     document.getElementById('stampa').innerHTML = html;
-    document.getElementById('conta').textContent = `${n} carte · ${document.querySelectorAll('.foglio').length} fogli A4`;
+    document.getElementById('conta').textContent = `${n ? n + " carte · " : ""}${document.querySelectorAll('.foglio').length} fogli A4`;
     await document.fonts.ready;
-    document.title = `TORMENTONE – ${n} carte`;
+    document.title = `TORMENTONE – ${n ? n + " carte" : sel.selectedOptions[0].text}`;
   </script>
 </body>
 </html>

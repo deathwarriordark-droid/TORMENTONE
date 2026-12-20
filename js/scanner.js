@@ -1,6 +1,7 @@
 // Lettore QR: usa BarcodeDetector se il browser lo offre, altrimenti jsQR (vendor/jsQR.js).
 // C'è sempre l'alternativa del codice di 5 lettere stampato sotto il QR.
 import { idDaTesto } from './util.js';
+import { modoDaTesto } from './modi.js';
 
 let flusso = null;
 let attivo = false;
@@ -103,12 +104,16 @@ export function spegniCamera() {
 
 export const cameraAccesa = () => !!flussoL?.active;
 
-/** Collega la fotocamera a un <video> della pagina e cerca un QR del gioco; onId viene chiamata una volta. */
-export async function cercaCarta(video, onId) {
+/**
+ * Collega la fotocamera a un <video> della pagina e cerca un QR del gioco (carta o casella del tabellone).
+ * onTesto riceve il testo del QR: se restituisce true la ricerca continua (stesso QR ignorato), altrimenti si ferma.
+ */
+export async function cercaCarta(video, onTesto) {
   if (!flussoL?.active || !video) return;
   video.srcObject = flussoL;
   await video.play().catch(() => {});
   cercando = true;
+  let ultimo = null;
   const tela = document.createElement('canvas');
   const c2d = tela.getContext('2d', { willReadFrequently: true });
   const ciclo = async () => {
@@ -125,8 +130,13 @@ export async function cercaCarta(video, onId) {
         }
       } catch { /* frame non leggibile */ }
     }
-    const id = testo && idDaTesto(testo);
-    if (id) { cercando = false; navigator.vibrate?.(50); onId(id); return; }
+    if (testo && testo !== ultimo && (idDaTesto(testo) || modoDaTesto(testo))) {
+      ultimo = testo;
+      navigator.vibrate?.(50);
+      cercando = false;
+      if (!onTesto(testo)) return;
+      cercando = true;
+    }
     requestAnimationFrame(() => setTimeout(ciclo, 60));
   };
   ciclo();
