@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <title>TORMENTONE – Carte da stampare</title>
-  <!-- stampa.html?mazzo=musica|quiz|parole|mimo|imprevisti|malus|modi|tutti&base=<indirizzo gioco>&ids=A,B&eco -->
+  <!-- stampa.html?mazzo=musica|quiz|parole|mimo|imprevisti|malus|modi|tutti|esp-<id espansione>&base=<indirizzo gioco>&ids=A,B&eco -->
   <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&family=Righteous&family=Monoton&family=Pacifico&family=Bebas+Neue&family=Press+Start+2P&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/carte.css">
   <style>
@@ -27,6 +27,7 @@
       <option value="punteggio">🏁 Tabellone segnapunti</option>
       <option value="modi">🧭 Carte modalità</option>
       <option value="tutti">Tutti i mazzi</option>
+      <optgroup label="Mazzi espansione" id="espansioni"></optgroup>
     </select>
     <span id="conta"></span>
     <button onclick="print()">🖨️ Stampa / Salva PDF</button>
@@ -36,9 +37,12 @@
   <script src="vendor/qrcode.js"></script>
   <script type="module">
     import { caricaGrafica, fogli, cartaMusica, cartaQuiz, cartaParola, cartaMimo, cartaImprevisto, carteMalus, carteModi, fogliPunteggio, terneMimo, TEMI } from './js/admin/carte.js';
+    import { caricaEspansioni, inEspansione } from './js/espansioni.js';
     const p = new URLSearchParams(location.search);
     const base = p.get('base') || new URL('index.html', location.href).href;
     const sel = document.getElementById('mazzo');
+    const espansioni = await caricaEspansioni();
+    document.getElementById('espansioni').innerHTML = espansioni.map((e) => `<option value="esp-${e.id}">${e.icona} ${e.nome}</option>`).join('');
     sel.value = p.get('mazzo') || 'musica';
     sel.onchange = () => { p.set('mazzo', sel.value); location.search = p; };
 
@@ -57,7 +61,11 @@
       modi: async () => carteModi(base, g),
       punteggio: async () => null, // fogli interi, non carte
     };
-    const scelti = sel.value === 'tutti' ? Object.keys(MAZZI) : [sel.value];
+    // Mazzi espansione: fuori da "tutti" (sono carte del mazzo musicale con un retro diverso)
+    for (const e of espansioni) {
+      MAZZI[`esp-${e.id}`] = async () => brani.filter((b) => !b.ritirata && inEspansione(b, e) && (!ids || ids.includes(b.id))).map((b) => cartaMusica(b, base, g, e));
+    }
+    const scelti = sel.value === 'tutti' ? Object.keys(MAZZI).filter((m) => !m.startsWith('esp-')) : [sel.value];
     let html = '';
     let n = 0;
     for (const m of scelti) {

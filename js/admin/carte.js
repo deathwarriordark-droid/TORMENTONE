@@ -54,8 +54,12 @@ const STELLE = { 1: '★', 2: '★★', 3: '★★★' };
 const retro = (g, etichetta, classe = '') => `<div class="carta retro ${classe}">
   <div class="disco-retro"></div>${marchio(g)}<div class="modo">${etichetta}</div></div>`;
 
+/** Retro di un mazzo espansione: icona e nome dell'espansione, colore suo (si riconosce e si separa). */
+const retroEsp = (g, e, etichetta) => `<div class="carta retro esp" style="--esp:${esc(e.colore || '#7b3fe4')}">
+  <div class="esp-icona">${esc(e.icona || '🎶')}</div>${marchio(g)}<div class="modo">${esc(e.nome)}</div><div class="esp-tipo">${etichetta}</div></div>`;
+
 // ---------- carte musicali ----------
-export function cartaMusica(b, base, g) {
+export function cartaMusica(b, base, g, esp = null) {
   const continua = b.tipo === 'continua';
   const etichetta = continua ? '🎤 CONTINUA IL TESTO' : '🎵 INDOVINA LA CANZONE';
   const f = `<div class="carta fronte ${continua ? 'continua' : ''}">
@@ -66,7 +70,7 @@ export function cartaMusica(b, base, g) {
       <div class="hint">${esc(g.sottotitolo)}${g.mostraStelle ? ` · <span class="stelle">${STELLE[b.difficolta] || '★★'}</span>` : ''}</div>
     </div>
   </div>`;
-  return { f, r: retro(g, etichetta, continua ? 'continua' : '') };
+  return { f, r: esp ? retroEsp(g, esp, etichetta) : retro(g, etichetta, continua ? 'continua' : '') };
 }
 
 // ---------- carte extra ----------

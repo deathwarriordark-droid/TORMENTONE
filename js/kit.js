@@ -5,7 +5,7 @@ import * as audio from './audio.js';
 import { suoni } from './suoni.js';
 import { disco, cartaSol, barra } from './ui.js';
 import { accendiCamera, cercaCarta, fermaRicerca, cameraAccesa } from './scanner.js';
-import { MODI, modoDaTesto } from './modi.js';
+import { MODI, modoDaTesto, pannelloModo, suonaInModo } from './modi.js';
 import {
   B as BZ, onBuzzer, apriStanza, chiudiStanza, arma, disarma, giusto, sbagliato,
   azzeraPunti, cambiaPunti, rimuoviGiocatore, svuotaRegistro, salvaPunti, urlGiocatore,
@@ -19,7 +19,7 @@ let render = () => {};
 let vai = () => {};
 
 /** Stato del lettore (in memoria: dopo una ricarica si riparte con "Inizia a giocare"). */
-const L = { attivo: false, fase: 'scan', id: null, rivelato: false, livello: localStorage.getItem('tormentone.livello') || 'medio', camera: true,
+const L = { attivo: false, fase: 'scan', id: null, rivelato: false, passo: 0, mostra: false, livello: localStorage.getItem('tormentone.livello') || 'medio', camera: true,
   modo: MODI[localStorage.getItem('tormentone.modo')] ? localStorage.getItem('tormentone.modo') : 'CLASSICA' };
 const modo = () => MODI[L.modo];
 
@@ -33,7 +33,10 @@ function spezzone(b, livello = L.livello) {
 
 function suonaCarta(b, { seguito = false } = {}) {
   const [ini, fin] = spezzone(b);
+  const m = modo();
   if (seguito) audio.suona(b.youtubeId, fin, fin + DURATA);
+  else if (!suonaInModo(m, b, L.rivelato)) audio.stop();
+  else if (m.lampo && !L.rivelato) { const [i0, f0] = spezzone(b, 'medio'); audio.suona(b.youtubeId, i0, Math.min(i0 + m.lampo[L.passo], f0)); }
   else audio.suona(b.youtubeId, ini, fin);
 }
 
@@ -54,7 +57,7 @@ export function apriCarta(id) {
   if (!b) { toast('Carta non riconosciuta'); return; }
   if (!b.youtubeId) { toast('Questa carta non ha ancora un brano'); return; }
   fermaRicerca();
-  Object.assign(L, { id, rivelato: false, fase: 'carta' });
+  Object.assign(L, { id, rivelato: false, fase: 'carta', passo: 0, mostra: false });
   if (L.attivo) suonaCarta(b);
   else audio.stop();
   const t = modo().timer;
@@ -165,7 +168,7 @@ function vLettore() {
       : '<p class="centro tenue">Fotocamera non disponibile: scrivi il codice sotto il QR.</p>';
     return `<div class="schermo">${testata('📷 Scansiona')}
       ${cam}
-      <form class="riga centro" data-form="codice"><input class="codice-input" maxlength="9" placeholder="CODICE" autocomplete="off" autocapitalize="characters"><button class="btn-pri">OK</button></form>
+      <form class="riga centro" data-form="codice"><input class="codice-input" maxlength="12" placeholder="CODICE" autocomplete="off" autocapitalize="characters"><button class="btn-pri">OK</button></form>
       ${sceltaLivello()}${rigaModo()}
       ${BZ.aperto ? pannelloBuzzer() : ''}</div>`;
   }
@@ -187,7 +190,7 @@ function vLettore() {
     : `<div class="riga centro"><button class="btn-giallo btn-grande" data-a="lettoreRivela">👀 Rivela la soluzione</button></div>`;
   const avvia = L.attivo ? '' : '<p class="centro tenue">Tocca ▶ per ascoltare. Per le prossime carte usa "Scansiona": partiranno da sole.</p>';
   return `<div class="schermo" style="--rc:${continua ? 'var(--arancio)' : 'var(--rosa)'}">${testata(`🃏 Carta ${esc(L.id)}`, continua ? 'var(--arancio)' : 'var(--rosa)')}
-    ${consegna}${info}${disco({ cambia: 'lettoreProssima' })}${avvia}${timer}${sol}
+    ${consegna}${info}${pannelloModo(m, b, L)}${suonaInModo(m, b, L.rivelato) ? disco({ cambia: 'lettoreProssima' }) + avvia : ''}${timer}${sol}
     ${BZ.aperto ? pannelloBuzzer() : '<div class="riga centro"><button class="btn-piccolo" data-a="buzzApri">🔔 Collega i telefoni (buzzer)</button></div>'}
     ${barra('<button class="btn-pri btn-grande" data-a="lettoreProssima">📷 Prossima carta</button>')}</div>`;
 }
@@ -279,6 +282,7 @@ export const AZ_KIT = {
   lettoreRivela() {
     L.rivelato = true;
     if (BZ.stato !== 'attesa') disarma();
+    if (modo().muto && branoLettore()) suonaCarta(branoLettore()); // Muto: dopo il Rivela si ascolta
   },
   lettoreSeguito() { const b = branoLettore(); if (b) suonaCarta(b, { seguito: true }); },
   async lettoreProssima() {
@@ -288,6 +292,8 @@ export const AZ_KIT = {
     L.fase = 'scan';
   },
   modoClassica() { scegliModo('CLASSICA'); },
+  lampoAncora() { const b = branoLettore(); if (b) { L.passo = Math.min(L.passo + 1, modo().lampo.length - 1); suonaCarta(b); } },
+  mutoMostra() { L.mostra = !L.mostra; },
   buzzApri() { apriStanza(); },
   buzzChiudi() { if (confirm('Chiudere la stanza? I telefoni verranno scollegati.')) chiudiStanza(); },
   buzzRiapri() { arma(); },
