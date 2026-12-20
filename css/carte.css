@@ -109,3 +109,6 @@
 .m-nessuno .modo { border: 0; padding: 0; }
 .m-nessuno .casella { box-shadow: none; border: .3mm dashed #999; }
 .m-nessuno .modo, .m-nessuno .cas-nome { filter: grayscale(1); }
+/* Il logo sul retro resta sempre colorato, anche in risparmio inchiostro */
+.retro .marchio { background: linear-gradient(90deg, #ffb800, #ff3d8b 50%, #12b8e0); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.m-nessuno .retro .disco-retro { background: radial-gradient(circle, #fff 0 7%, #ff3d8b 8% 30%, #111 31% 33%, transparent 34%), repeating-radial-gradient(circle, #1a1a1a 0 .5mm, #2e2e2e .6mm 1mm); box-shadow: 0 0 0 .5mm #000; }
