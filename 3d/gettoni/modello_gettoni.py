@@ -49,8 +49,8 @@ def icona_maschere():
 CATEGORIE = [  # (nome, icona, filamento) — colori come sul tabellone
     ("indovina", icona_nota, "PLA Rosso"),
     ("continua", icona_microfono, "PLA Giallo"),
-    ("botta-e-risposta", icona_fulmine, BLU),
-    ("mima", icona_maschere, VERDINO),
+    ("botta-e-risposta", icona_fulmine, VERDINO),  # cartoncino verde
+    ("mima", icona_maschere, BLU),                 # cartoncino azzurro
 ]
 
 

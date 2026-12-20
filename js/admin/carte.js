@@ -62,7 +62,7 @@ const retroEsp = (g, e, etichetta) => `<div class="carta retro esp" style="--esp
 export function cartaMusica(b, base, g, esp = null) {
   const continua = b.tipo === 'continua';
   const etichetta = continua ? '🎤 CONTINUA IL TESTO' : '🎵 INDOVINA LA CANZONE';
-  const f = `<div class="carta fronte ${continua ? 'continua' : ''}">
+  const f = `<div class="carta fronte mz-musica ${continua ? 'continua' : ''}">
     <div class="modo">${etichetta}</div>
     <div class="qr">${qrSvg(urlCarta(base, b.id))}</div>
     <div class="piede-carta">
@@ -70,31 +70,31 @@ export function cartaMusica(b, base, g, esp = null) {
       <div class="hint">${esc(g.sottotitolo)}${g.mostraStelle ? ` · <span class="stelle">${STELLE[b.difficolta] || '★★'}</span>` : ''}</div>
     </div>
   </div>`;
-  return { f, r: esp ? retroEsp(g, esp, etichetta) : retro(g, etichetta, continua ? 'continua' : '') };
+  return { f, r: esp ? retroEsp(g, esp, etichetta) : retro(g, etichetta, `mz-musica ${continua ? 'continua' : ''}`) };
 }
 
 // ---------- carte extra ----------
-const extra = (g, etichetta, corpo, piede = '') => ({
-  f: `<div class="carta fronte extra"><div class="modo">${etichetta}</div><div class="corpo">${corpo}</div>${piede}</div>`,
-  r: retro(g, etichetta, 'extra'),
+const extra = (g, etichetta, corpo, piede = '', mazzo = '') => ({
+  f: `<div class="carta fronte extra ${mazzo}"><div class="modo">${etichetta}</div><div class="corpo">${corpo}</div>${piede}</div>`,
+  r: retro(g, etichetta, `extra ${mazzo}`),
 });
 
 export const cartaQuiz = (q, g) => extra(g, '⚡ BOTTA E RISPOSTA',
-  `<div class="domanda">${esc(q.d)}</div>`, `<div class="risposta">Risposta: <b>${esc(q.r)}</b></div>`);
+  `<div class="domanda">${esc(q.d)}</div>`, `<div class="risposta">Risposta: <b>${esc(q.r)}</b></div>`, 'mz-quiz');
 
 export const cartaParola = (p, g) => extra(g, '🎤 PAROLA AL MICROFONO',
-  `<div class="parola">${esc(p)}</div><div class="spiega">Canta un pezzo di canzone che la contiene!</div>`);
+  `<div class="parola">${esc(p)}</div><div class="spiega">Canta un pezzo di canzone che la contiene!</div>`, '', 'mz-parole');
 
 export const cartaMimo = (tre, g) => extra(g, '🎭 MIMA O CANTICCHIA',
   `<ol class="mimo">${tre.map((b) => `<li><b>${esc(b.titolo)}</b><span>${esc(b.artista)}</span></li>`).join('')}</ol>`,
-  '<div class="spiega">Scegline una. Niente parole del titolo!</div>');
+  '<div class="spiega">Scegline una. Niente parole del titolo!</div>', 'mz-mimo');
 
 export const cartaImprevisto = (i, g) => extra(g, '🎲 IMPREVISTO',
-  `<div class="imp-titolo">${esc(i.titolo)}</div><div class="spiega">${esc(i.testo)}</div>`);
+  `<div class="imp-titolo">${esc(i.titolo)}</div><div class="spiega">${esc(i.testo)}</div>`, '', 'mz-imp');
 
 /** Carte Malus: dati/malus.json, ogni voce stampata "copie" volte. */
-export const carteMalus = (lista, g) => lista.flatMap((m) => Array.from({ length: m.copie || 1 }, () => ({ r: retro(g, '⚠️ MALUS', 'extra malus'), f:
-  `<div class="carta fronte extra malus"><div class="modo">⚠️ MALUS</div>
+export const carteMalus = (lista, g) => lista.flatMap((m) => Array.from({ length: m.copie || 1 }, () => ({ r: retro(g, '⚠️ MALUS', 'extra malus mz-malus'), f:
+  `<div class="carta fronte extra malus mz-malus"><div class="modo">⚠️ MALUS</div>
     <div class="corpo"><div class="imp-titolo">${esc(m.titolo)}</div><div class="spiega">${esc(m.chiede)}</div>
       <div class="esiti"><div>✔ Tutto giusto<b>${esc(m.giusto)}</b></div><div>✘ Sbagli anche una cosa<b>${esc(m.sbagliato)}</b></div></div></div>
     <div class="hint">Tienila davanti a te finché non rispondi</div></div>` })));
@@ -120,9 +120,9 @@ export function cartaModoEsp(e, base, g) {
  * Dopo ogni foglio di fronti viene il foglio dei retri, specchiato riga per riga:
  * stampando fronte-retro sul lato lungo ogni retro finisce dietro la sua carta.
  */
-export function fogli(carte, g, { conRetro = true } = {}) {
+export function fogli(carte, g, { conRetro = true, nota = '' } = {}) {
   const vuota = '<div class="carta vuota"></div>';
-  const apri = (extraClasse = '') => `<div class="${classiFoglio(g)} ${extraClasse}" style="${stileFoglio(g)}">`;
+  const apri = (extraClasse = '') => `<div class="${classiFoglio(g)} ${extraClasse}" style="${stileFoglio(g)}">${nota ? `<div class="nota-foglio">🖨️ ${esc(nota)}</div>` : ''}`;
   let h = '';
   for (let i = 0; i < carte.length; i += PER_FOGLIO) {
     const celle = Array.from({ length: PER_FOGLIO }, (_, k) => carte[i + k]);
@@ -185,15 +185,15 @@ export function fogliPunteggio(base, espansioni = []) {
 
 // ---------- tabellone Trivia "Il Vinile": anello di 36 caselle, 4 raggi verso il Palco, su 2 A4 da affiancare ----------
 const TV_CAT = { // le 4 categorie dei gettoni, nell'ordine dei Dischi d'oro
-  ind: { icona: '🎵', nome: 'Indovina la canzone', r: ['INDOVINA', 'LA CANZONE'], c: '#e6006e' },
-  con: { icona: '🎤', nome: 'Continua il testo', r: ['CONTINUA', 'IL TESTO'], c: '#d98a00' },
-  bot: { icona: '⚡', nome: 'Botta e risposta', r: ['BOTTA E', 'RISPOSTA'], c: '#0098c7' },
-  mim: { icona: '🎭', nome: 'Mima o canticchia', r: ['MIMA O', 'CANTICCHIA'], c: '#13a35a' },
+  ind: { icona: '🎵', nome: 'Indovina la canzone', r: ['INDOVINA', 'LA CANZONE'], c: '#120a24' }, // carte musicali bianche: bordo nero
+  con: { icona: '🎤', nome: 'Continua il testo', r: ['CONTINUA', 'IL TESTO'], c: '#120a24', tratteggio: true },
+  bot: { icona: '⚡', nome: 'Botta e risposta', r: ['BOTTA E', 'RISPOSTA'], c: '#2f9e44' },  // carte verdi
+  mim: { icona: '🎭', nome: 'Mima o canticchia', r: ['MIMA O', 'CANTICCHIA'], c: '#1c7ed6' }, // carte azzurre
 };
 const TV_SPEC = {
-  sfida: { icona: '⚔️', nome: 'Sfida per tutti', r: ['SFIDA', 'PER TUTTI'], c: '#120a24' },
-  malus: { icona: '⚠️', nome: 'Malus', r: ['MALUS'], c: '#ff4d5e', fondo: 'url(#tv-righe)' },
-  imp: { icona: '🎲', nome: 'Imprevisto', r: ['IMPREVISTO'], c: '#7b3fe4', fondo: 'url(#tv-punti)' },
+  sfida: { icona: '⚔️', nome: 'Sfida per tutti', r: ['SFIDA', 'PER TUTTI'], c: '#7b3fe4' },
+  malus: { icona: '⚠️', nome: 'Malus', r: ['MALUS'], c: '#d9480f', fondo: 'url(#tv-righe)' },     // carte arancione scuro
+  imp: { icona: '🎲', nome: 'Imprevisto', r: ['IMPREVISTO'], c: '#ff922b', t: '#120a24', fondo: 'url(#tv-punti)' }, // arancione chiaro
 };
 
 /** Tabellone Trivia: disco su 400 × 297 mm diviso su 2 A4 (ogni foglio mostra la sua parte con il viewBox) (il foglio 2 si taglia sulla linea e si sovrappone al foglio 1). Fondo bianco, colori sui bordi. */
@@ -202,9 +202,9 @@ export function fogliTrivia(base) {
   const p = (r, a) => `${(CX + r * Math.sin(a * Math.PI / 180)).toFixed(2)} ${(CY - r * Math.cos(a * Math.PI / 180)).toFixed(2)}`;
   const settore = (r1, r2, a1, a2) => `M${p(r2, a1)}A${r2} ${r2} 0 0 1 ${p(r2, a2)}L${p(r1, a2)}A${r1} ${r1} 0 0 0 ${p(r1, a1)}Z`;
   const tipo = (t) => TV_CAT[t] || TV_SPEC[t];
-  const stile = (t, disco) => { const d = tipo(t); return `fill="${d.fondo || (disco ? d.c + '24' : '#fff')}" stroke="${d.c}" stroke-width="${disco ? 1.8 : 1.1}" stroke-linejoin="round"`; };
+  const stile = (t, disco) => { const d = tipo(t); return `fill="${d.fondo || (disco ? d.c + '24' : '#fff')}" stroke="${d.c}" stroke-width="${disco ? 1.8 : 1.1}" stroke-linejoin="round"${d.tratteggio ? ' stroke-dasharray="2.2 1.4"' : ''}`; };
   // scritte girate per leggerle da fuori: chi siede su quel lato le vede dritte
-  const scritta = (t, a, r, disco) => { const d = tipo(t); return `<g transform="rotate(${a} ${CX} ${CY}) translate(${CX} ${CY - r}) rotate(180)" fill="${d.c}">
+  const scritta = (t, a, r, disco) => { const d = tipo(t); return `<g transform="rotate(${a} ${CX} ${CY}) translate(${CX} ${CY - r}) rotate(180)" fill="${d.t || d.c}">
     ${disco ? '<text y="-8" font-size="2.2" font-weight="800">💿 DISCO D\'ORO</text>' : ''}
     <text y="${disco ? -2.4 : -3}" font-size="${disco ? 7 : 7.5}">${d.icona}</text>
     ${d.r.map((s, i) => `<text y="${(disco ? 4 : 3.6) + i * 2.6}" font-size="2.2" font-weight="800">${s}</text>`).join('')}</g>`; };
@@ -230,8 +230,8 @@ export function fogliTrivia(base) {
   }
   const solchi = Array.from({ length: 27 }, (_, n) => `<circle cx="${CX}" cy="${CY}" r="${33 + n * 3}" fill="none" stroke="#e6e6e6" stroke-width=".25"/>`).join('');
   const svg = (x0) => `<svg viewBox="${x0} 0 210 297" xmlns="http://www.w3.org/2000/svg">
-    <defs><pattern id="tv-righe" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="4" fill="#fff"/><rect width="2" height="4" fill="#fff0f1"/></pattern>
-      <pattern id="tv-punti" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="3" fill="#fff"/><circle cx="1.5" cy="1.5" r=".6" fill="#efe6ff"/></pattern></defs>
+    <defs><pattern id="tv-righe" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="4" fill="#fff"/><rect width="2" height="4" fill="#fff0e6"/></pattern>
+      <pattern id="tv-punti" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="3" fill="#fff"/><circle cx="1.5" cy="1.5" r=".7" fill="#ffe8cc"/></pattern></defs>
     <circle cx="${CX}" cy="${CY}" r="${RE + 1.5}" fill="#fff" stroke="#120a24" stroke-width=".5"/>${solchi}${caselle}
     <circle cx="${CX}" cy="${CY}" r="${RP}" fill="#fff" stroke="#120a24" stroke-width="1.3"/>
     <circle cx="${CX}" cy="${CY}" r="${RP - 2.2}" fill="none" stroke="#ff3d8b" stroke-width=".5"/>
@@ -240,7 +240,7 @@ export function fogliTrivia(base) {
     <text x="${CX}" y="${CY + 6.5}" font-size="2.6" font-weight="800" fill="#120a24">PARTENZA · FINALE</text>
     ${[8, 289].map((y) => `<path d="M${CX - 3} ${y}h6M${CX} ${y - 3}v6" stroke="#120a24" stroke-width=".3"/>`).join('')}</svg>`;
 
-  const voce = (t, spiega, disco) => { const d = tipo(t); return `<div class="tv-voce"><span class="tv-cas" style="--c:${disco ? '#d4a017' : d.c};${disco ? 'background:#d4a01724;border-width:.6mm' : ''}">${disco ? '💿' : d.icona}</span><div><b>${disco ? 'Disco d\'oro' : d.nome}</b>${spiega}</div></div>`; };
+  const voce = (t, spiega, disco) => { const d = tipo(t); return `<div class="tv-voce"><span class="tv-cas" style="--c:${disco ? '#d4a017' : d.c};${disco ? 'background:#d4a01724;border-width:.6mm' : ''}${d.tratteggio ? 'border-style:dashed' : ''}">${disco ? '💿' : d.icona}</span><div><b>${disco ? 'Disco d\'oro' : d.nome}</b>${spiega}</div></div>`; };
   const sinistra = `
     <div class="tv-blocco" style="left:8mm;top:8mm;width:98mm">${logoColori()}<div class="tv-tit">💿 TRIVIA · Il Vinile</div></div>
     <div class="tv-blocco tv-legenda" style="left:8mm;top:46mm;width:49mm">

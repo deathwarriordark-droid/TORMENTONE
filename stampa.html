@@ -68,6 +68,8 @@
       MAZZI[`esp-${e.id}`] = async () => [...(ids ? [] : [cartaModoEsp(e, base, g)]),
         ...brani.filter((b) => !b.ritirata && inEspansione(b, e) && (!ids || ids.includes(b.id))).map((b) => cartaMusica(b, base, g, e))];
     }
+    // colore dei cartoncini su cui si stampano i mazzi (le carte extra non hanno fondo: il colore è il cartoncino)
+    const CARTONCINO = { musica: 'bianco', parole: 'giallo', quiz: 'verde', mimo: 'azzurro', imprevisti: 'arancione chiaro', malus: 'arancione scuro' };
     const scelti = sel.value === 'tutti' ? Object.keys(MAZZI).filter((m) => !m.startsWith('esp-')) : [sel.value];
     let html = '';
     let n = 0;
@@ -76,7 +78,7 @@
       if (m === 'trivia') { html += fogliTrivia(base); continue; }
       const carte = await MAZZI[m]();
       n += carte.length;
-      html += fogli(carte, g); // ogni mazzo parte da un foglio nuovo
+      html += fogli(carte, g, { nota: CARTONCINO[m] ? `Stampa su cartoncino ${CARTONCINO[m]}` : '' }); // ogni mazzo parte da un foglio nuovo
     }
     document.getElementById('stampa').innerHTML = html;
     document.getElementById('conta').textContent = `${n ? n + " carte · " : ""}${document.querySelectorAll('.foglio').length} fogli A4`;

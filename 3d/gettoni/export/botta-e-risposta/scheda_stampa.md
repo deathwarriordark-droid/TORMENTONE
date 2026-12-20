@@ -8,9 +8,9 @@
 
 | Parte | Filamento | Dove caricarlo |
 |---|---|---|
-| botta-e-risposta | PLA Blu | AMS slot 1 |
+| botta-e-risposta | PLA Verdino | AMS slot 1 |
 
-Peso stimato: PLA Blu ≈ 5.7 g
+Peso stimato: PLA Verdino ≈ 5.7 g
 
 ## Impostazioni Bambu Studio
 
@@ -35,7 +35,7 @@ Controllo stampabilità — TORMENTONE gettoni botta-e-risposta
 ✅ Base d'appoggio 1688 mm², stabile
 ✅ Nessuno sbalzo oltre 45°: stampa senza supporti
 ⚠️  Dettagli/pareti < 0,8 mm (2 linee ugello 0.4) che rischiano di non uscire: 'botta-e-risposta' (Z 2.5–3.3 mm, ~1 mm²)
-Filamento stimato: PLA Blu ≈ 5.7 g
+Filamento stimato: PLA Verdino ≈ 5.7 g
 ESITO: STAMPABILE CON ACCORGIMENTI
 ```
 

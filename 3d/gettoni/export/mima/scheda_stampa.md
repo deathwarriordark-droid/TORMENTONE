@@ -8,9 +8,9 @@
 
 | Parte | Filamento | Dove caricarlo |
 |---|---|---|
-| mima | PLA Verdino | AMS slot 1 |
+| mima | PLA Blu | AMS slot 1 |
 
-Peso stimato: PLA Verdino ≈ 6.0 g
+Peso stimato: PLA Blu ≈ 6.0 g
 
 ## Impostazioni Bambu Studio
 
@@ -35,7 +35,7 @@ Controllo stampabilità — TORMENTONE gettoni mima
 ✅ Base d'appoggio 1688 mm², stabile
 ✅ Nessuno sbalzo oltre 45°: stampa senza supporti
 ✅ Pareti e dettagli ≥ 0,8 mm
-Filamento stimato: PLA Verdino ≈ 6.0 g
+Filamento stimato: PLA Blu ≈ 6.0 g
 ESITO: PRONTO PER LA STAMPA
 ```
 
