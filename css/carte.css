@@ -155,8 +155,6 @@
 .tv-voce { display: flex; gap: 2mm; align-items: center; font-size: 2.7mm; line-height: 1.2; }
 .tv-voce b { display: block; font-size: 3mm; }
 .tv-cas { flex: none; width: 9mm; height: 9mm; display: flex; align-items: center; justify-content: center; font-size: 5mm; border: .4mm solid var(--c); border-radius: 1.5mm; }
-.tv-gettoni { display: grid; grid-template-columns: repeat(4, 12.5mm); gap: 1.5mm; margin-top: 1.5mm; }
-.tv-gettone { width: 12.5mm; height: 12.5mm; border-radius: 50%; border: .9mm solid var(--c); display: flex; align-items: center; justify-content: center; font-size: 6mm; box-sizing: border-box; }
 .tv-lettore { display: flex; gap: 3mm; align-items: center; }
 .tv-lettore .qr { flex: none; width: 26mm; height: 26mm; padding: 1mm; background: #fff; box-shadow: none; border-radius: 0; }
 .tv-lettore .qr svg rect { fill: #fff; }

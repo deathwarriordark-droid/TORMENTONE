@@ -241,7 +241,6 @@ export function fogliTrivia(base) {
     ${[8, 289].map((y) => `<path d="M${CX - 3} ${y}h6M${CX} ${y - 3}v6" stroke="#120a24" stroke-width=".3"/>`).join('')}</svg>`;
 
   const voce = (t, spiega, disco) => { const d = tipo(t); return `<div class="tv-voce"><span class="tv-cas" style="--c:${disco ? '#d4a017' : d.c};${disco ? 'background:#d4a01724;border-width:.6mm' : ''}">${disco ? '💿' : d.icona}</span><div><b>${disco ? 'Disco d\'oro' : d.nome}</b>${spiega}</div></div>`; };
-  const gettoni = CAT.map((k) => Array.from({ length: 4 }, () => `<span class="tv-gettone" style="--c:${TV_CAT[k].c}">${TV_CAT[k].icona}</span>`).join('')).join('');
   const sinistra = `
     <div class="tv-blocco" style="left:8mm;top:8mm;width:98mm">${logoColori()}<div class="tv-tit">💿 TRIVIA · Il Vinile</div></div>
     <div class="tv-blocco tv-legenda" style="left:8mm;top:46mm;width:49mm">
@@ -259,7 +258,6 @@ export function fogliTrivia(base) {
   const destra = `
     <div class="tv-blocco tv-testo" style="left:102mm;top:8mm;width:100mm"><b>Come si vince:</b> conquista i 4 gettoni sui 💿 Dischi d'oro, torna al 🏆 Palco e supera la finale:
       3 carte con le categorie scelte dagli avversari, ne bastano 2 giuste.</div>
-    <div class="tv-blocco" style="left:144mm;top:27mm;width:55mm"><div class="tv-h">✂ Gettoni</div><div class="tv-nota">4 per squadra, uno per categoria</div><div class="tv-gettoni">${gettoni}</div></div>
     <div class="tv-blocco tv-lettore" style="left:108mm;top:256mm;width:94mm"><div class="qr">${qrSvg(`${base}#m/CLASSICA`)}</div>
       <div><b>Lettore carte</b> in modalità 🃏 Classica: inquadra prima di iniziare. Pile separate: carte 🎵 e carte 🎤.</div></div>`;
   return `<div class="foglio trivia">${svg(0)}${sinistra}</div>
