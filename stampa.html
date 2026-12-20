@@ -61,7 +61,7 @@
     let html = '';
     let n = 0;
     for (const m of scelti) {
-      if (m === 'punteggio') { html += fogliPunteggio(); continue; }
+      if (m === 'punteggio') { html += fogliPunteggio(base); continue; }
       const carte = await MAZZI[m]();
       n += carte.length;
       html += fogli(carte, g); // ogni mazzo parte da un foglio nuovo

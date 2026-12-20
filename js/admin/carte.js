@@ -144,7 +144,7 @@ const COLORI_PEDINE = ['#ff3d8b', '#ffd23f', '#22e4ff', '#3dff9a', '#a66bff', '#
 const logoColori = () => '<div class="logo-stampa">T<span class="o"></span>RMENT<span class="o"></span>NE</div>';
 
 /** Due fogli A4: il percorso dei punti (serpentina 0–50) e 16 pedine "a cavaliere" da ritagliare e piegare. */
-export function fogliPunteggio() {
+export function fogliPunteggio(base) {
   const COL = 6;
   const MAX = 50;
   const caselle = Array.from({ length: MAX + 1 }, (_, n) => {
@@ -157,7 +157,10 @@ export function fogliPunteggio() {
   }).join('');
   const percorso = `<div class="foglio punteggio">
     <div class="pt-testa">${logoColori()}<div class="pt-sotto">Segnapunti · ogni pedina avanza di una casella per punto</div></div>
-    <div class="pt-griglia">${caselle}</div></div>`;
+    <div class="pt-griglia">${caselle}</div>
+    <div class="pt-sotto">Modalità: il game master inquadra un QR con il lettore</div>
+    <div class="pt-modi">${Object.entries(MODI).map(([k, m], i) => `<div class="pt-modo" style="--c:${COLORI_PEDINE[i % 6]}">
+      <div class="qr">${qrSvg(`${base}#m/${k}`)}</div><b>${m.icona} ${esc(m.nome)}</b></div>`).join('')}</div></div>`;
   const pedine = COLORI_PEDINE.flatMap((c) => [c, c]).map((c) => `<div class="pedina" style="--c:${c}">
       <div class="faccia giu"><span class="disco-ped"></span><span class="nome-ped">nome</span></div>
       <div class="faccia"><span class="disco-ped"></span><span class="nome-ped">nome</span></div></div>`).join('');
