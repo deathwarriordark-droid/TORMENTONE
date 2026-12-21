@@ -3,7 +3,7 @@ import { D } from './dati.js';
 import { esc, qrSvg, idDaTesto, toast } from './util.js';
 import * as audio from './audio.js';
 import { suoni } from './suoni.js';
-import { disco, cartaSol, barra } from './ui.js';
+import { disco, cartaSol, barra, coloreNome } from './ui.js';
 import { accendiCamera, cercaCarta, fermaRicerca, cameraAccesa } from './scanner.js';
 import { MODI, trovaModo, modoDaTesto, pannelloModo, suonaInModo } from './modi.js';
 import {
@@ -132,7 +132,7 @@ function pannelloBuzzer({ apri = false } = {}) {
     return `<div class="pannello colonna centro"><p class="tenue">${esc(BZ.errore) || 'Collega i telefoni: chi si prenota per primo risponde, il buzzer fa tutto da solo.'}</p>
       <button data-a="buzzApri">🔔 Apri il buzzer</button></div>`;
   }
-  const coda = BZ.coda.map((c, i) => `<li class="${c.nome === BZ.primo ? 'risponde' : ''} ${BZ.esclusi.has(c.nome) ? 'fuori' : ''}">
+  const coda = BZ.coda.map((c, i) => `<li data-flip="${esc(c.nome)}" class="${c.nome === BZ.primo ? 'risponde' : ''} ${BZ.esclusi.has(c.nome) ? 'fuori' : ''}">
       <span class="pos">${i + 1}°</span><b>${esc(c.nome)}</b><span class="ms">${i === 0 ? (c.ms / 1000).toFixed(2) + ' s' : '+' + ((c.ms - BZ.coda[0].ms) / 1000).toFixed(2) + ' s'}</span>
       ${c.nome === BZ.primo ? '<span class="tag-risp">risponde</span>' : ''}</li>`).join('');
   let stato;
@@ -198,7 +198,7 @@ function vLettore() {
   }
   if (L.fase === 'scan' || !b) {
     const cam = L.camera
-      ? '<video id="cam" class="scanner-video" playsinline muted></video><p class="centro tenue">Inquadra la prossima carta (o una carta modalità)</p>'
+      ? '<div class="mirino"><video id="cam" class="scanner-video" playsinline muted></video></div><p class="centro tenue">Inquadra la prossima carta (o una carta modalità)</p>'
       : '<p class="centro tenue">Fotocamera non disponibile: scrivi il codice sotto il QR.</p>';
     return `<div class="schermo">${testata('📷 Scansiona')}
       ${cam}
@@ -223,7 +223,7 @@ function vLettore() {
   const info = `<p class="centro tenue">Spezzone ${LIVELLI[L.livello].toLowerCase()} · canzone ${STELLE[b.difficolta] || '★★'}</p>`;
   const sol = L.rivelato
     ? `${cartaSol(L.id)}<div class="riga centro"><button data-a="lettoreSeguito">▶ ${continua ? 'Senti come continua' : 'Ascolta ancora un po\''}</button></div>`
-    : `<div class="riga centro"><button class="btn-giallo btn-grande" data-a="lettoreRivela">👀 Rivela la soluzione</button></div>`;
+    : `<div class="carta-dorso"><span class="nome-gioco">TORMENTONE</span><button class="btn-giallo btn-grande" data-a="lettoreRivela">👀 Rivela la soluzione</button></div>`;
   const avvia = L.attivo ? '' : '<p class="centro tenue">Tocca ▶ per ascoltare. Per le prossime carte usa "Scansiona": partiranno da sole.</p>';
   return `<div class="schermo" style="--rc:${continua ? 'var(--arancio)' : 'var(--rosa)'}">${testata(`🃏 Carta ${esc(L.id)}`, continua ? 'var(--arancio)' : 'var(--rosa)')}
     ${consegna}${info}${pannelloModo(m, b, L)}${suonaInModo(m, b, L) ? disco({ cambia: 'lettoreProssima' }) + avvia : ''}${timer}${sol}
@@ -272,8 +272,9 @@ setInterval(tickTimer, 200);
 // ---------- segnapunti ----------
 function vPunti() {
   const nomi = Object.keys(BZ.punti).sort((a, b) => BZ.punti[b] - BZ.punti[a]);
-  const righe = nomi.map((n) => `<li><button class="btn-piccolo" data-a="puntiTogli" data-n="${esc(n)}" title="Rimuovi">✕</button>
-    <b>${esc(n)}</b><span class="spazio"></span>
+  const max = BZ.punti[nomi[0]] || 0;
+  const righe = nomi.map((n) => `<li data-flip="${esc(n)}" class="${max > 0 && BZ.punti[n] === max ? 'primo' : ''}" style="--sq:${coloreNome(Object.keys(BZ.punti), n)}"><button class="btn-piccolo" data-a="puntiTogli" data-n="${esc(n)}" title="Rimuovi">✕</button>
+    <b>${max > 0 && BZ.punti[n] === max ? '👑 ' : ''}${esc(n)}</b><span class="spazio"></span>
     <button class="btn-piccolo" data-a="puntiMeno" data-n="${esc(n)}">−</button><span class="num">${BZ.punti[n]}</span>
     <button class="btn-piccolo btn-ok" data-a="puntiPiu" data-n="${esc(n)}">+</button></li>`).join('');
   return `<div class="schermo">${testata('🏆 Segnapunti', 'var(--giallo)')}

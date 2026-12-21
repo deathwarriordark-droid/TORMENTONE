@@ -21,10 +21,19 @@ export function chipSquadre(attiva, { gettoni = false, carte = false, vite = fal
     </div>`).join('')}</div>`;
 }
 
+/** Giradischi: disco, puntina e alone seguono body[data-audio]; "acceso" = gira sempre (home). */
+export const piatto = (cls = '') => `<div class="piatto ${cls}"><div class="alone"></div><div class="vinile"></div>
+    <svg class="braccio" viewBox="0 0 60 170" aria-hidden="true"><circle cx="44" cy="14" r="13" fill="#4a3680" stroke="#b3a6d6" stroke-width="2"/><circle cx="44" cy="14" r="4" fill="#f6f1ff"/><path d="M44 14V118L29 148" stroke="#d9d0f0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="18" y="144" width="17" height="22" rx="3" transform="rotate(27 27 153)"/></svg></div>`;
+export const equalizer = (n) => `<div class="equalizer" aria-hidden="true">${'<i></i>'.repeat(n)}</div>`;
+
+/** Colore fisso di un nome del segnapunti (non cambia quando cambia posto). */
+export const coloreNome = (nomi, n) => COLORI[nomi.indexOf(n) % COLORI.length];
+
 /** Il disco che "nasconde" il brano: solo comandi, nessuna informazione. */
 export function disco({ cambia = 'cambia' } = {}) {
   return `<div class="disco-box">
-    <div class="vinile"></div>
+    ${piatto()}
+    ${equalizer(15)}
     <div class="riga centro ctrl-audio">
       <button data-a="audioDaCapo" title="Da capo">↺</button>
       <button class="play" data-a="audioPlay" title="Play">▶</button>
@@ -35,13 +44,14 @@ export function disco({ cambia = 'cambia' } = {}) {
   </div>`;
 }
 
-let ultimaGirata = null;
+const GIRO = 900; // ms, come gira-carta in effetti.css
+let girata = { id: null, t: 0 };
 /** Carta soluzione: anima la girata solo la prima volta che compare. */
 export function cartaSol(id, extra = '') {
   const b = D.perId.get(id);
-  const flip = ultimaGirata !== id;
-  ultimaGirata = id;
-  return `<div class="carta-sol ${flip ? 'flip' : ''}">
+  if (girata.id !== id || !document.querySelector('.carta-sol')) girata = { id, t: Date.now() };
+  const fatto = Date.now() - girata.t; // un ridisegno a metà giro continua, non ricomincia
+  return `<div class="carta-sol ${fatto < GIRO ? 'flip' : ''}" data-giro="${girata.t}" style="animation-delay:-${fatto}ms">
     <div class="sol-etichetta">🎵 Titolo</div><div class="titolo">${esc(b.titolo)}</div>
     <div class="sol-etichetta">🎤 Cantante</div><div class="artista">${esc(b.artista)}</div>
     <div class="anno">📅 ${b.anno}</div>${extra}

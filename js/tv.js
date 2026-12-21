@@ -1,6 +1,7 @@
 // Schermo TV: si collega alla stanza del buzzer come "schermo" (non gioca, non si prenota)
 // e mostra in grande buzzer, coda, classifica, timer. La soluzione arriva dal banco solo dopo il Rivela.
 import { esc } from './util.js';
+import { prima, dopo, salta, scoppio } from './effetti.js';
 
 const PREFISSO = 'tormentone-buzz-';
 const $ = (s) => document.querySelector(s);
@@ -13,6 +14,9 @@ let fineTimer = null;
 const GETTONI = [['ind', '🎵'], ['con', '🎤'], ['bot', '⚡'], ['mim', '🎭']]; // come CAT_TRIVIA in kit.js
 const sec = (ms) => (ms / 1000).toFixed(2).replace('.', ',') + ' s';
 
+let solMostrata = null; // il sipario si apre una volta sola per soluzione
+$('#vu').innerHTML = Array.from({ length: 13 }, (_, i) => `<i style="--n:${(i * 5) % 7}"></i>`).join('');
+
 function disegna() {
   $('#info').textContent = `Stanza ${codice}${st ? ` · ${st.giocatori} giocatori` : ''}`;
   if (!conn?.open || !st) { $('#stato').textContent = 'Collegamento al banco…'; $('#stato').className = ''; return; }
@@ -20,6 +24,8 @@ function disegna() {
   $('#modo').style.background = st.modo?.colore || ''; // mazzo espansione: il suo colore
   $('#carta').hidden = !st.carta;
   $('#carta').textContent = `Carta ${st.carta}`;
+  const scritta = $('#stato').textContent;
+  prima();
 
   let stato = '';
   let sotto = '';
@@ -33,13 +39,30 @@ function disegna() {
   $('#sotto').textContent = sotto || '';
 
   const s = st.soluzione;
+  const inOnda = st.stato === 'armato' && !!st.carta && !s;
+  $('#onair').classList.toggle('on', inOnda);
+  $('#palco').classList.toggle('vivo', inOnda);
+  $('#palco').hidden = !s && st.stato === 'preso'; // risponde qualcuno: tutto lo spazio al nome e alla coda
+  $('.disco-tv').hidden = !!s;
+  $('#coda').classList.toggle('fila', !$('#palco').hidden);
+  $('#vu').hidden = !!s;
   $('#sol').hidden = !s;
+  const chiave = s ? `${st.carta}|${s.titolo}` : null;
+  if (chiave !== solMostrata) {
+    solMostrata = chiave;
+    $('#palco').classList.remove('sipario');
+    if (s) {
+      void $('#palco').offsetWidth; // riparte da sipario aperto
+      $('#palco').classList.add('sipario');
+      setTimeout(() => { if (solMostrata === chiave) scoppio($('#palco'), 70); }, 1200);
+    }
+  }
   if (s) $('#sol').innerHTML = `<div class="etichetta">🎵 Titolo</div><div class="titolo">${esc(s.titolo)}</div>
     <div class="etichetta">🎤 Cantante</div><div class="artista">${esc(s.artista)}</div><div class="anno">📅 ${esc(s.anno)}</div>`;
 
   const esclusi = new Set(st.esclusi || []);
   const primoMs = st.coda[0]?.ms ?? 0;
-  $('#coda').innerHTML = st.coda.map((c, i) => `<li class="${c.nome === st.primo ? 'risponde' : ''} ${esclusi.has(c.nome) ? 'fuori' : ''}">
+  $('#coda').innerHTML = st.coda.map((c, i) => `<li data-flip="coda-${esc(c.nome)}" class="${c.nome === st.primo ? 'risponde' : ''} ${esclusi.has(c.nome) ? 'fuori' : ''}">
     <b>${i + 1}°</b> ${esc(c.nome)}<span class="ms">${i ? '+' + sec(c.ms - primoMs) : sec(c.ms)}</span></li>`).join('');
 
   const tr = st.trivia; // Trivia "Il Vinile": al posto dei punti, i gettoni di ogni squadra e chi è di turno
@@ -48,10 +71,12 @@ function disegna() {
   $('#classifica').classList.toggle('trivia', !!tr);
   const cl = Object.entries(st.punti || {}).sort((a, b) => b[1] - a[1]).slice(0, 10);
   $('#classifica').innerHTML = (tr
-    ? Object.keys(st.punti || {}).map((n) => `<li class="${n === tr.turno ? 'turno' : ''}"><b>${esc(n)}</b><span class="gettoni">${GETTONI.map(([c, i]) =>
+    ? Object.keys(st.punti || {}).map((n) => `<li data-flip="cl-${esc(n)}" class="${n === tr.turno ? 'turno' : ''}"><b>${esc(n)}</b><span class="gettoni">${GETTONI.map(([c, i]) =>
       `<i class="${(tr.gettoni[n] || []).includes(c) ? 'on' : ''}">${i}</i>`).join('')}</span></li>`).join('')
-    : cl.map(([n, p], i) => `<li><span>${i + 1}.</span><b>${esc(n)}</b><span class="num">${p}</span></li>`).join(''))
+    : cl.map(([n, p], i) => `<li data-flip="cl-${esc(n)}"><span>${i + 1}.</span><b>${esc(n)}</b><span class="num">${p}</span></li>`).join(''))
     || '<li class="tenue">Ancora nessuno</li>';
+  dopo('tv');
+  if ($('#stato').textContent !== scritta) salta($('#stato'));
   tick();
 }
 

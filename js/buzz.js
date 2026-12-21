@@ -1,5 +1,6 @@
 // Pagina del giocatore: si collega alla stanza del banco e manda il "buzz".
 import { esc } from './util.js';
+import { scoppio } from './effetti.js';
 const PREFISSO = 'tormentone-buzz-';
 const $ = (s) => document.querySelector(s);
 let conn = null;
@@ -26,6 +27,7 @@ function mostra() {
   if (!(s.stato === 'preso' && s.tuo)) $('#scelte').hidden = true;
   $('#pulsante').hidden = !$('#scelte').hidden;
   document.body.dataset.s = vista;
+  $('#pulsante').textContent = vista === 'mio' ? 'TOCCA A TE!' : 'BUZZ';
   $('#msg').textContent = esito || msg;
   $('#info').textContent = `${nome} · stanza ${codice} · ${s.punti ?? 0} punti`;
 }
@@ -44,6 +46,7 @@ function collega() {
       if (m?.tipo === 'esito') {
         esito = m.ok ? '✔ Giusto! +1' : '✘ Sbagliato';
         navigator.vibrate?.(m.ok ? [60, 40, 60] : 300);
+        if (m.ok) scoppio($('#msg'), 40);
         setTimeout(() => { esito = null; mostra(); }, 2500);
         mostra();
         return;
@@ -98,7 +101,7 @@ $('#entra').onsubmit = (e) => {
 // pointerdown: scatta al primo contatto del dito, senza aspettare che si alzi
 $('#pulsante').addEventListener('pointerdown', (e) => {
   e.preventDefault();
-  if (conn?.open && stato.stato !== 'attesa' && !stato.escluso && !stato.posizione) conn.send({ tipo: 'buzz' });
+  if (conn?.open && stato.stato !== 'attesa' && !stato.escluso && !stato.posizione) { conn.send({ tipo: 'buzz' }); navigator.vibrate?.(30); }
 });
 
 if (nome && codice.length === 4) $('#entra').requestSubmit();

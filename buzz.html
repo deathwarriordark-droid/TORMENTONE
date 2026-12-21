@@ -9,25 +9,40 @@
   <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tema.css">
   <style>
-    body { min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2em; padding: 1em; text-align: center; user-select: none; -webkit-user-select: none; }
+    body { min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2em; padding: 1em; text-align: center; user-select: none; -webkit-user-select: none; overflow-x: hidden; }
+    /* luce di fondo: cambia colore con lo stato (si anima solo l'opacità) */
+    body::before, body::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0; transition: opacity .35s; }
+    body::before { background: radial-gradient(circle at 50% 60%, rgba(255, 61, 139, .4), transparent 70%); }
+    body::after { background: radial-gradient(circle at 50% 60%, rgba(61, 255, 154, .45), transparent 75%); }
+    body[data-s="armato"]::before, body[data-s="mio"]::after { opacity: 1; }
     .logo { font-size: 2.2rem; }
     #pulsante {
       width: min(78vw, 340px); aspect-ratio: 1; border-radius: 50%; border: 0;
       font-family: var(--f-titolo); font-size: 2.2em; color: #fff;
       background: radial-gradient(circle at 35% 30%, #6b5a8f, #3a2766 70%);
       box-shadow: 0 14px 0 #1d1238, 0 20px 40px rgba(0,0,0,.5);
-      transition: transform .05s;
+      transition: transform .05s; position: relative; padding: .4em; line-height: 1.1;
     }
     #pulsante:active { transform: translateY(10px); box-shadow: 0 4px 0 #1d1238; }
     body[data-s="armato"] #pulsante { background: radial-gradient(circle at 35% 30%, #ff7bb0, var(--rosa) 60%, #b0004a); box-shadow: 0 14px 0 #7a0033, 0 0 60px var(--rosa); animation: pulsa .8s infinite; }
-    body[data-s="mio"] #pulsante { background: radial-gradient(circle at 35% 30%, #a6ffd0, var(--verde) 60%, #0a8a45); box-shadow: 0 14px 0 #06532a, 0 0 80px var(--verde); color: #06240f; }
+    /* onde che si allargano quando ci si può prenotare */
+    #pulsante::before, #pulsante::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 4px solid var(--rosa); opacity: 0; pointer-events: none; }
+    body[data-s="armato"] #pulsante::before, body[data-s="armato"] #pulsante::after { animation: onda 1.6s ease-out infinite; }
+    body[data-s="armato"] #pulsante::after { animation-delay: .8s; }
+    @keyframes onda { from { transform: scale(1); opacity: .9; } to { transform: scale(1.5); opacity: 0; } }
+    body[data-s="mio"] #pulsante { background: radial-gradient(circle at 35% 30%, #a6ffd0, var(--verde) 60%, #0a8a45); box-shadow: 0 14px 0 #06532a, 0 0 80px var(--verde); color: #06240f; animation: scossa .5s; }
+    @keyframes scossa { 20% { transform: translateX(-12px) rotate(-4deg); } 40% { transform: translateX(12px) rotate(4deg); } 60% { transform: translateX(-7px); } 80% { transform: translateX(5px); } }
     body[data-s="altro"] #pulsante, body[data-s="escluso"] #pulsante { opacity: .55; }
     @keyframes pulsa { 50% { transform: scale(1.04); } }
     #msg { font-size: 1.3em; font-weight: 800; min-height: 2.6em; }
     [hidden] { display: none !important; }
     #scelte { display: flex; flex-direction: column; gap: .6em; width: min(92vw, 420px); }
     #scelte .domanda { font-weight: 800; margin: 0; }
-    #scelte .scelta { padding: 1em; font-size: 1.1em; border-radius: 16px; }
+    #scelte .scelta { padding: 1em; font-size: 1.1em; border-radius: 16px; animation: sali .3s ease-out backwards; }
+    #scelte .scelta:nth-child(3) { animation-delay: .06s; }
+    #scelte .scelta:nth-child(4) { animation-delay: .12s; }
+    #scelte .scelta:nth-child(5) { animation-delay: .18s; }
+    @keyframes sali { from { transform: translateY(18px); opacity: 0; } }
     #scelte .scelta.scelto { background: var(--viola); opacity: 1; }
     form { display: flex; flex-direction: column; gap: .8em; width: min(90vw, 340px); }
   </style>

@@ -12,7 +12,8 @@ import { suoni } from './suoni.js';
 import { avviaTimer, fermaTimer, pausaTimer, riprendiTimer, tick, onScaduto } from './timer.js';
 import { apriScanner } from './scanner.js';
 import { PRESET, preset, ORDINE_ROUND } from './regolamenti.js';
-import { COLORI, chipSquadre, disco, cartaSol, barra } from './ui.js';
+import { COLORI, chipSquadre, disco, cartaSol, barra, piatto, equalizer } from './ui.js';
+import { prima, dopo } from './effetti.js';
 import linea from './round/linea.js';
 import blind from './round/blind.js';
 import quiz from './round/quiz.js';
@@ -246,16 +247,19 @@ audio.onAudio((s) => {
 // ---------- viste ----------
 function vHome() {
   return `<div class="schermo home">
-    <div class="equalizer">${'<i></i>'.repeat(9)}</div>
+    ${piatto('acceso')}
     <div><span class="logo" role="img" aria-label="Tormentone">T<span class="o"></span>RMENT<span class="o"></span>NE</span></div>
     <p class="slogan">Il party game delle canzoni che non ti escono dalla testa</p>
+    ${equalizer(21)}
     <div class="menu-home">
       <button class="btn-pri btn-grande" data-a="vai" data-s="lettore">🃏 Leggi le carte</button>
-      <button class="btn-grande" data-a="vai" data-s="buzzer">🔔 Buzzer</button>
-      <div class="riga centro"><button data-a="vai" data-s="timer">⏱ Timer</button><button data-a="vai" data-s="punti">🏆 Segnapunti</button></div>
-      <a class="btn" href="#m/TRIVIA">💿 Trivia · Il Vinile</a>
-      <a class="btn" href="regolamento.html">📖 Regolamento</a>
-      <a class="btn" href="admin.html">🗂️ Portale: catalogo e stampa</a>
+      <div class="tasti">
+        <button class="tasto" style="--tc:var(--rosa)" data-a="vai" data-s="buzzer"><span class="ico">🔔</span>Buzzer</button>
+        <button class="tasto" style="--tc:var(--ciano)" data-a="vai" data-s="timer"><span class="ico">⏱</span>Timer</button>
+        <button class="tasto" style="--tc:var(--giallo)" data-a="vai" data-s="punti"><span class="ico">🏆</span>Segnapunti</button></div>
+      <a class="btn tasto-largo" href="#m/TRIVIA">💿 Trivia · Il Vinile</a>
+      <div class="riga centro"><a class="btn" href="regolamento.html">📖 Regolamento</a>
+        <a class="btn" href="admin.html" title="Catalogo e stampa">🗂️ Portale</a></div>
     </div>
     <p class="tenue">${giocabili().length} canzoni nel juke-box</p>
   </div>`;
@@ -334,7 +338,7 @@ function vGioco() {
     const alt = { 0: 150, 1: 110, 2: 80 };
     podio = `<div class="podio">${g.map((q) => {
       const pos = ord.indexOf(q);
-      return `<div class="gradino" style="--sq:${q.colore}"><div class="nome">${esc(q.nome)}</div>
+      return `<div class="gradino" style="--sq:${q.colore};--pos:${pos}"><div class="nome">${esc(q.nome)}</div>
         <div class="blocco" style="height:${alt[pos]}px">${pos + 1}</div></div>`;
     }).join('')}</div>`;
   }
@@ -349,9 +353,11 @@ function render() {
   else if (SCHERMI[schermo]) html = SCHERMI[schermo]();
   else if (schermo === 'gioco' && S?.fase) html = vGioco();
   else { schermo = 'home'; html = vHome(); }
+  prima();
   $('#app').innerHTML = html;
   tick();
   dopoRender(schermo);
+  dopo(schermo);
 }
 
 // ---------- avvio ----------

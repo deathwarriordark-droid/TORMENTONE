@@ -6,6 +6,7 @@ import { D } from './dati.js';
 import { esc, mescola, toast, coriandoli } from './util.js';
 import * as audio from './audio.js';
 import { suoni } from './suoni.js';
+import { coloreNome } from './ui.js';
 import { L, T, restoTimer, modo, branoLettore, SCHERMI, AZ_KIT, TR, diTurno } from './kit.js';
 import { B as BZ, onBuzzer, impostaFonteTv, inviaA, giusto, sbagliato, disarma, giocatori, azzeraPunti } from './buzzer.js';
 import { esporta as esportaStatistiche } from './statistiche.js';
@@ -162,6 +163,14 @@ async function disegnaImmagine(r) {
   const scrivi = (t, x, y, { font = `600 40px ${TESTO}`, colore = '#f6f1ff', allinea = 'left', max = allinea === 'left' ? W - x - 70 : W - 140 } = {}) => {
     c.font = font; c.fillStyle = colore; c.textAlign = allinea; c.fillText(taglia(t, max), x, y);
   };
+  // vinile sullo sfondo, mezzo fuori dal foglio
+  const cerchio = (raggio, colore) => { c.beginPath(); c.arc(W - 60, 230, raggio, 0, Math.PI * 2); c.fillStyle = colore; c.fill(); };
+  cerchio(430, 'rgba(8, 4, 18, .6)');
+  c.strokeStyle = 'rgba(255, 255, 255, .05)';
+  c.lineWidth = 2;
+  for (let raggio = 150; raggio < 430; raggio += 12) { c.beginPath(); c.arc(W - 60, 230, raggio, 0, Math.PI * 2); c.stroke(); }
+  cerchio(125, 'rgba(255, 61, 139, .28)');
+  cerchio(16, '#120a24');
   scrivi('TORMENTONE', W / 2, 120, { font: `92px ${TITOLO}`, colore: '#ff3d8b', allinea: 'center' });
   scrivi(`Fine serata · ${r.data} · ${r.carteGiocate} carte`, W / 2, 180, { font: `600 36px ${TESTO}`, colore: '#b3a6d6', allinea: 'center' });
   let y = 270;
@@ -249,10 +258,24 @@ async function condividi(file, titolo) {
   setTimeout(() => URL.revokeObjectURL(url), 5000);
 }
 
+/** Podio dei primi tre; a pari punti stesso gradino. */
+function podio() {
+  const nomi = Object.keys(BZ.punti);
+  const cl = nomi.map((n) => [n, BZ.punti[n]]).sort((a, b) => b[1] - a[1]);
+  if (!(cl[0]?.[1] > 0)) return '';
+  const gradino = (q) => {
+    const pos = cl.findIndex((x) => x[1] === q[1]);
+    return `<div class="gradino" style="--sq:${coloreNome(nomi, q[0])};--pos:${pos}"><div class="nome">${esc(q[0])}<br><small>${q[1]} pt</small></div>
+      <div class="blocco" style="height:${[140, 100, 70][pos]}px">${pos + 1}</div></div>`;
+  };
+  return `<div class="podio">${[cl[1], cl[0], cl[2]].filter(Boolean).map(gradino).join('')}</div>`;
+}
+
 function vFine() {
   setTimeout(preparaImmagine);
   return `<div class="schermo"><div class="testata" style="--rc:var(--giallo)"><span class="round-tag">🏁 Fine serata</span>
     <span class="icone"><button class="btn-piccolo" data-a="home" title="Menu">⌂</button></span></div>
+    ${podio()}
     <img id="fine-img" src="${IMG.url}" alt="${esc(IMG.alt || 'Preparo il riepilogo…')}"
       style="display:block;width:100%;max-width:520px;margin:0 auto;border-radius:var(--raggio);box-shadow:var(--ombra);aspect-ratio:1080/1350;background:var(--pannello)">
     <div class="riga centro"><button class="btn-pri btn-grande" data-a="fineCondividi">📤 Condividi</button>

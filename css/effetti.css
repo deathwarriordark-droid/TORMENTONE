@@ -1,0 +1,140 @@
+/* TORMENTONE — giradischi, transizioni e animazioni del gioco (dopo gioco.css).
+   Si animano solo transform e opacity: scanner e audio non devono rallentare. */
+
+/* Entrata di una schermata: i blocchi salgono uno dopo l'altro. Fuori la barra (è fissa) e la fotocamera */
+.schermo.entra > :not(.barra):not(.mirino):not(.carta-sol) { animation: sali .32s ease-out backwards; animation-delay: calc(var(--i, 0) * 40ms - var(--gia, 0ms)); }
+.schermo > :nth-child(2) { --i: 1; }
+.schermo > :nth-child(3) { --i: 2; }
+.schermo > :nth-child(n+4) { --i: 3; }
+@keyframes sali { from { transform: translateY(18px); opacity: 0; } }
+
+/* Giradischi: --g è il diametro del disco */
+.piatto {
+  --g: min(50vw, 22vh, 190px);
+  position: relative;
+  width: calc(var(--g) * 1.36);
+  height: calc(var(--g) * 1.17);
+  border-radius: 22px;
+  background: linear-gradient(160deg, #35255f, #180f30);
+  box-shadow: inset 0 0 0 2px var(--bordo), inset 0 2px 0 rgba(255, 255, 255, .12), var(--ombra);
+}
+.piatto > .vinile, .piatto .alone, .piatto::before { position: absolute; left: calc(var(--g) * .085); top: calc(var(--g) * .085); width: var(--g); height: var(--g); border-radius: 50%; }
+.piatto > .vinile { animation: gira 1.8s linear infinite paused; box-shadow: 0 0 0 3px #000; }
+body[data-audio="suona"] .piatto > .vinile { animation: gira 1.8s linear infinite; box-shadow: 0 0 0 3px #000; }
+.piatto .alone { box-shadow: 0 0 44px 8px var(--rc, var(--rosa)); opacity: 0; transition: opacity .6s; }
+/* riflesso fermo sul vinile che gira */
+.piatto::before { content: ""; z-index: 1; pointer-events: none; background: conic-gradient(from 20deg, transparent 0 8%, rgba(255, 255, 255, .13) 13%, transparent 19% 58%, rgba(255, 255, 255, .1) 63%, transparent 69%); }
+.piatto .braccio {
+  position: absolute;
+  z-index: 2;
+  right: calc(var(--g) * .098);
+  top: calc(var(--g) * .087);
+  width: calc(var(--g) * .326);
+  height: calc(var(--g) * .924);
+  overflow: visible;
+  transform-origin: 73.3% 8.2%;
+  transform: rotate(-4deg);
+  transition: transform .8s cubic-bezier(.4, 1.3, .5, 1);
+  filter: drop-shadow(3px 4px 3px rgba(0, 0, 0, .5));
+}
+.piatto .braccio rect { fill: var(--rc, var(--rosa)); }
+body[data-audio="pausa"] .piatto .braccio { transform: rotate(3deg); }
+body[data-audio="suona"] .piatto .braccio, .piatto.acceso .braccio { transform: rotate(16deg); }
+body[data-audio="suona"] .piatto .alone, .piatto.acceso .alone { opacity: .5; }
+.piatto.acceso > .vinile { animation-play-state: running; }
+
+/* Lettore compatto: disco, comandi e carta coperta in una sola schermata */
+.schermo > p, .disco-box > p { margin: 0; }
+.schermo > .consegna { font-size: clamp(1rem, 4.6vw, 1.3em); }
+.disco-box { gap: .55em; padding: 0; }
+.disco-box .equalizer { height: 24px; }
+
+/* Equalizzatore: fermo finché non suona */
+.equalizer i, .equalizer i:nth-child(2n), .equalizer i:nth-child(3n) { height: 100%; transform-origin: bottom; transform: scaleY(.12); animation: eq-salta .9s ease-in-out infinite alternate; }
+.equalizer i:nth-child(2n) { animation-duration: .62s; animation-delay: -.3s; }
+.equalizer i:nth-child(3n) { animation-duration: .74s; animation-delay: -.5s; }
+.equalizer i:nth-child(5n) { animation-duration: .5s; animation-delay: -.2s; }
+.disco-box .equalizer i { animation-play-state: paused; animation-name: none; }
+body[data-audio="suona"] .disco-box .equalizer i { animation-name: eq-salta; animation-play-state: running; }
+@keyframes eq-salta { 0% { transform: scaleY(.15); } 35% { transform: scaleY(.9); } 65% { transform: scaleY(.4); } 100% { transform: scaleY(1); } }
+
+/* Home */
+.home { gap: 1.1em; padding-bottom: 1.5em; }
+.home .piatto { --g: min(38vw, 25vh, 190px); margin: 0 auto; }
+.home .equalizer { height: 22px; }
+.home .slogan { margin: -.4em 0 0; }
+.home .menu-home { max-width: 420px; gap: .7em; }
+.tasti { display: grid; grid-template-columns: repeat(3, 1fr); gap: .7em; }
+.tasto { flex-direction: column; gap: .15em; border-radius: var(--raggio); padding: .8em .3em; font-size: .95em; background: linear-gradient(170deg, var(--pannello), var(--bg2)); box-shadow: inset 0 0 0 2px var(--tc); }
+.tasto .ico { font-size: 1.9em; line-height: 1.2; }
+.tasto-largo { background: linear-gradient(100deg, rgba(166, 107, 255, .45), var(--bg2)); box-shadow: inset 0 0 0 2px var(--viola); }
+.menu-home .riga .btn { flex: 1; font-weight: 600; font-size: .9em; padding: .7em .8em; }
+
+/* Carta coperta (prima del Rivela: qui dentro la soluzione non c'è) e carta che si gira */
+.carta-dorso, .carta-sol.flip::after { background: repeating-linear-gradient(45deg, #35255f 0 12px, #2a1c50 12px 24px); }
+.carta-dorso {
+  margin: 0 auto;
+  width: min(86vw, 330px);
+  border-radius: 22px;
+  padding: .7em;
+  display: grid;
+  justify-items: center;
+  gap: .4em;
+  box-shadow: 0 0 0 4px var(--giallo), 0 0 26px rgba(255, 210, 63, .35), var(--ombra);
+}
+.carta-dorso .nome-gioco { font-family: var(--f-titolo); color: var(--giallo); letter-spacing: .06em; }
+.carta-sol { position: relative; }
+.carta-sol.flip { animation: gira-carta .9s both; }
+.carta-sol.flip::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: 0 0 0 4px var(--giallo); pointer-events: none; animation: dorso .9s both; animation-delay: inherit; }
+@keyframes gira-carta {
+  0% { transform: perspective(900px) rotateY(-180deg) scale(.94); animation-timing-function: ease-in; }
+  45% { transform: perspective(900px) rotateY(-90deg) scale(1.04); animation-timing-function: cubic-bezier(.2, .9, .4, 1.4); }
+  100% { transform: perspective(900px) rotateY(0) scale(1); }
+}
+@keyframes dorso { 0%, 45% { opacity: 1; } 45.1%, 100% { opacity: 0; } }
+
+/* Scanner: mirino con linea che scorre sopra il video */
+.mirino { position: relative; overflow: hidden; border-radius: var(--raggio); }
+.mirino .scanner-video { display: block; }
+.mirino::after { content: ""; position: absolute; left: 8%; right: 8%; top: 0; height: 100%; border-top: 3px solid var(--ciano); opacity: .8; pointer-events: none; animation: scorri 2.6s ease-in-out infinite alternate; }
+@keyframes scorri { from { transform: translateY(8%); } to { transform: translateY(92%); } }
+
+.livelli { flex-wrap: nowrap; width: 100%; max-width: 420px; margin: 0 auto; }
+.livelli .toggle { flex: 1; min-width: 0; }
+
+/* Buzzer sul banco: quando qualcuno si prenota, il pannello con Giusto/Sbagliato sale in cima */
+.schermo:has(.buzz-stato.preso) > .testata { order: -2; }
+.schermo:has(.buzz-stato.preso) > .gm { order: -1; border-color: var(--verde); }
+.buzz-stato.preso { font-size: 1.9em; }
+.btn-ok, .btn-no { box-shadow: inset 0 -4px 0 rgba(0, 0, 0, .18); }
+.buzz-stato.preso + .riga { flex-wrap: nowrap; width: 100%; }
+.buzz-stato.preso + .riga > button { flex: 1; padding: 1em .4em; white-space: nowrap; }
+
+/* Timer: un vinile con l'anello del tempo */
+.timer {
+  background:
+    radial-gradient(circle closest-side, var(--bg) 0 50%, transparent 51%),
+    radial-gradient(circle closest-side, #0d0819 0 82%, transparent 83%),
+    conic-gradient(var(--rc, var(--ciano)) calc(var(--p) * 360deg), var(--bordo) 0);
+  box-shadow: 0 0 30px rgba(34, 228, 255, .18);
+}
+.timer-grande { background:
+    radial-gradient(circle closest-side, var(--bg) 0 56%, transparent 56.5%),
+    radial-gradient(circle closest-side, transparent 0 85%, #000 85.5% 87%, transparent 87.5%),
+    repeating-radial-gradient(circle closest-side, transparent 0 1.6%, rgba(255, 255, 255, .06) 1.8% 2.2%),
+    radial-gradient(circle closest-side, #0d0819 0 86%, transparent 86.5%),
+    conic-gradient(var(--rc, var(--ciano)) calc(var(--p) * 360deg), var(--bordo) 0); }
+.timer.zero { animation: scossa .5s; }
+@keyframes scossa { 20% { transform: translateX(-9px) rotate(-3deg); } 40% { transform: translateX(9px) rotate(3deg); } 60% { transform: translateX(-6px); } 80% { transform: translateX(4px); } }
+
+/* Segnapunti */
+.spazio { flex: 1; }
+.classifica.punti li { background: linear-gradient(90deg, var(--pannello), var(--bg2)); }
+.classifica.punti li.primo { box-shadow: inset 0 0 0 2px var(--giallo), 0 0 18px rgba(255, 210, 63, .25); }
+.classifica.punti .num { display: inline-block; }
+
+/* Fine serata: podio che sale (3°, 2°, 1°) */
+.podio .blocco { transform-origin: bottom; background: linear-gradient(rgba(255, 255, 255, .28), transparent 60%), var(--sq); }
+.schermo.entra .podio .blocco { animation: podio-su .55s cubic-bezier(.3, 1.3, .5, 1) backwards; animation-delay: calc(var(--pos) * -.35s + 1.05s); }
+.schermo.entra .podio .nome { animation: sali .35s ease-out backwards; animation-delay: calc(var(--pos) * -.35s + 1.35s); }
+@keyframes podio-su { from { transform: scaleY(0); } }
