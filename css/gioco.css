@@ -101,9 +101,11 @@ body[data-audio="errore"] .solo-errore, body[data-audio="bloccato"] .solo-errore
   box-shadow: 0 0 0 4px var(--rc, var(--rosa)), 0 0 40px var(--rc, var(--rosa)), var(--ombra);
 }
 .carta-sol.flip { animation: flip .7s cubic-bezier(.2, .9, .3, 1.3); }
-.carta-sol .anno { font-family: var(--f-titolo); font-size: 3.6em; line-height: 1; color: var(--viola); }
-.carta-sol .artista { font-weight: 800; font-size: 1.15em; margin-top: .3em; }
-.carta-sol .titolo { font-style: italic; font-size: 1.1em; }
+.carta-sol .sol-etichetta { font-size: .72em; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #8a7bb0; margin-top: .5em; }
+.carta-sol .sol-etichetta:first-child { margin-top: 0; }
+.carta-sol .titolo { font-family: var(--f-titolo); font-size: 2em; line-height: 1.08; color: #120a24; word-break: break-word; }
+.carta-sol .artista { font-weight: 800; font-size: 1.55em; line-height: 1.15; color: #fff; background: linear-gradient(90deg, var(--rosa), var(--viola)); display: inline-block; padding: .12em .55em; border-radius: 10px; margin-top: .15em; }
+.carta-sol .anno { display: inline-block; margin-top: .7em; padding: .2em .8em; border-radius: 999px; background: #efe6ff; color: var(--viola); font-family: var(--f-titolo); font-size: 1.05em; }
 @keyframes flip { from { transform: perspective(800px) rotateY(90deg) scale(.8); opacity: 0; } to { transform: none; opacity: 1; } }
 
 /* Timer */

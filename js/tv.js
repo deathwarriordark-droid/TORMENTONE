@@ -34,7 +34,8 @@ function disegna() {
 
   const s = st.soluzione;
   $('#sol').hidden = !s;
-  if (s) $('#sol').innerHTML = `<div class="anno">${esc(s.anno)}</div><div class="titolo">${esc(s.titolo)}</div><div class="artista">${esc(s.artista)}</div>`;
+  if (s) $('#sol').innerHTML = `<div class="etichetta">🎵 Titolo</div><div class="titolo">${esc(s.titolo)}</div>
+    <div class="etichetta">🎤 Cantante</div><div class="artista">${esc(s.artista)}</div><div class="anno">📅 ${esc(s.anno)}</div>`;
 
   const esclusi = new Set(st.esclusi || []);
   const primoMs = st.coda[0]?.ms ?? 0;
