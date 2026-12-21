@@ -38,9 +38,10 @@ function collega() {
   const riprova = (ms) => { clearTimeout(attesa); attesa = setTimeout(vai, ms); }; // un solo tentativo in attesa
   const vai = () => {
     try { conn?.close(); } catch { /* già chiusa */ } // prima di riprovare: niente connessioni lasciate aperte
+    riprova(8000); // una chiamata persa (banco che si sta riaprendo) non dà errore: senza scadenza si resta appesi
     const c = peer.connect(PREFISSO + codice, { reliable: true });
     conn = c;
-    conn.on('open', () => { conn.send({ tipo: 'ciao', nome }); mostra(); });
+    conn.on('open', () => { clearTimeout(attesa); conn.send({ tipo: 'ciao', nome }); mostra(); });
     conn.on('data', (m) => {
       if (m?.tipo === 'scelte') { mostraScelte(m); return; }
       if (m?.tipo === 'esito') {
