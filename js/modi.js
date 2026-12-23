@@ -48,6 +48,13 @@ export const MODI = {
     punti: 'Giusto: tiri ancora (max 3 tiri) · sul 💿 Disco d\'oro vale il gettone' },
 };
 
+// Modalità senza carte: l'app pesca da sola un brano a caso fra gli anni da–a. Fuori da MODI: non ha una carta da stampare.
+export const MODI_APP = {
+  CANZONI: { icona: '🎧', nome: 'Solo canzoni 2010-2026', tipo: 'indovina', buzzer: true, timer: null, senzaCarte: true, da: 2010, a: 2026,
+    chiede: 'Indovina titolo e artista',
+    punti: 'Titolo + artista 2 pt · solo uno dei due 1 pt' },
+};
+
 // Modalità mazzo: una per ogni espansione (dati/espansioni.json), QR "#m/ESP-<ID>" (id in maiuscolo).
 // Si gioca solo con le carte di quel mazzo; regole proprie facoltative: { consegna, punti, bonus }.
 export const MODI_ESP = {};
@@ -65,8 +72,8 @@ export function modoEsp(e) {
     punti: [r.punti || MODI.CLASSICA.punti, r.bonus && `Bonus: ${r.bonus}`].filter(Boolean).join(' · ') };
 }
 
-/** Modalità dal nome (normale o mazzo espansione). */
-export const trovaModo = (k) => MODI[k] || MODI_ESP[k] || null;
+/** Modalità dal nome (normale, senza carte o mazzo espansione). */
+export const trovaModo = (k) => MODI[k] || MODI_APP[k] || MODI_ESP[k] || null;
 
 /** Carta fuori dalla modalità: tipo sbagliato (Staffetta) o non del mazzo espansione, finché il GM non tocca "Suona lo stesso". */
 const fuori = (m, b, s) => (m.solo && b.tipo !== m.solo) || (m.esp && !inEspansione(b, m.esp) && !s.ugualmente);

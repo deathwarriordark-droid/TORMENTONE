@@ -22,7 +22,7 @@ function disegna() {
   if (!conn?.open || !st) { $('#stato').textContent = 'Collegamento al banco…'; $('#stato').className = ''; return; }
   $('#modo').textContent = `${st.modo?.icona ?? ''} ${st.modo?.nome ?? ''}`;
   $('#modo').style.background = st.modo?.colore || ''; // mazzo espansione: il suo colore
-  $('#carta').hidden = !st.carta;
+  $('#carta').hidden = !st.carta || !!st.modo?.senzaCarte;
   $('#carta').textContent = `Carta ${st.carta}`;
   const scritta = $('#stato').textContent;
   prima();
@@ -33,6 +33,7 @@ function disegna() {
   else if (st.stato === 'preso') { stato = `🙋 ${st.primo}`; sotto = st.senzaGM ? 'sceglie la risposta sul suo telefono…' : 'risponde!'; }
   else if (st.soluzione) { stato = 'Soluzione'; }
   else if (st.carta) { stato = '⏳ Tocca al banco'; sotto = 'La soluzione arriva col Rivela'; }
+  else if (st.modo?.senzaCarte) { stato = '🎧 Si comincia…'; sotto = 'Il banco fa partire la prima canzone'; }
   else { stato = '🃏 Prossima carta…'; sotto = 'Il banco inquadra la carta'; }
   $('#stato').textContent = stato;
   $('#stato').className = st.stato;

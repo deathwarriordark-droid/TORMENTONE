@@ -1,10 +1,10 @@
 // Kit per il gioco con le carte fisiche: lettore carte, buzzer del game master, timer, segnapunti.
-import { D } from './dati.js';
+import { D, giocabili, filtra } from './dati.js';
 import { esc, qrSvg, idDaTesto, toast } from './util.js';
 import * as audio from './audio.js';
 import { suoni } from './suoni.js';
 import { disco, cartaSol, barra, coloreNome } from './ui.js';
-import { accendiCamera, cercaCarta, fermaRicerca, cameraAccesa } from './scanner.js';
+import { accendiCamera, cercaCarta, fermaRicerca, spegniCamera, cameraAccesa } from './scanner.js';
 import { MODI, trovaModo, modoDaTesto, pannelloModo, suonaInModo } from './modi.js';
 import {
   B as BZ, onBuzzer, apriStanza, chiudiStanza, arma, disarma, giusto, sbagliato,
@@ -53,10 +53,11 @@ export function playLettore() {
 
 // ---------- carte ----------
 /** Una carta letta (scanner, codice o link): suona subito se il lettore è già sbloccato. */
-export function apriCarta(id) {
+export function apriCarta(id, { pescata = false } = {}) {
   const b = D.perId.get(id);
   if (!b) { toast('Carta non riconosciuta'); return; }
   if (!b.youtubeId) { toast('Questa carta non ha ancora un brano'); return; }
+  if (!pescata) tornaAlleCarte();
   fermaRicerca();
   Object.assign(L, { id, rivelato: false, fase: 'carta', passo: 0, mostra: false, ugualmente: false });
   if (L.attivo) suonaCarta(b);
@@ -72,11 +73,44 @@ export function apriCarta(id) {
 export function scegliModo(k) {
   const m = trovaModo(k);
   if (!m || k === L.modo) return;
+  tornaAlleCarte();
   L.modo = k;
-  localStorage.setItem('tormentone.modo', k);
+  if (m.senzaCarte) { // non si salva: "Leggi le carte" ritrova la modalità di prima
+    audio.stop();
+    spegniCamera();
+    if (BZ.stato !== 'attesa') disarma();
+    Object.assign(L, { attivo: false, fase: 'scan', id: null });
+  } else localStorage.setItem('tormentone.modo', k);
   toast(`Modalità: ${m.icona} ${m.nome}`);
   suoni.giusto();
   render();
+}
+
+// ---------- solo canzoni (senza carte) ----------
+const USCITE = 'tormentone.uscite'; // brani già usciti: non si ripetono nemmeno dopo una ricarica
+/** Pesca e suona un brano a caso degli anni della modalità. Va chiamata dentro un tocco (sblocca l'audio). */
+function pescaCanzone() {
+  const pool = filtra(giocabili(), modo()).filter((b) => !b.ritirata);
+  let uscite = [];
+  try { uscite = JSON.parse(localStorage.getItem(USCITE)) || []; } catch { /* elenco rovinato: si riparte */ }
+  let liberi = pool.filter((b) => !uscite.includes(b.id));
+  if (!liberi.length) {
+    toast('Canzoni finite: si rimescola tutto');
+    uscite = [];
+    liberi = pool.filter((b) => b.id !== L.id);
+  }
+  const b = liberi[Math.floor(Math.random() * liberi.length)];
+  localStorage.setItem(USCITE, JSON.stringify([...uscite, b.id]));
+  L.attivo = true;
+  apriCarta(b.id, { pescata: true });
+}
+
+/** Esce da "Solo canzoni": torna la modalità delle carte di prima e il lettore riparte da "Inizia a giocare" (fotocamera). */
+function tornaAlleCarte() {
+  if (!modo().senzaCarte) return;
+  audio.stop();
+  L.modo = localStorage.getItem('tormentone.modo') || 'CLASSICA';
+  Object.assign(L, { attivo: false, fase: 'scan', id: null });
 }
 
 /** Testo letto dallo scanner: carta musicale o carta modalità. true = continua a cercare. */
@@ -88,7 +122,7 @@ function letto(testo) {
 }
 
 const rigaModo = () => `<div class="riga centro modo-attivo">Modalità: <b ${modo().colore ? `style="color:${esc(modo().colore)}"` : ''}>${modo().icona} ${esc(modo().nome)}</b>
-  ${L.modo === 'CLASSICA' ? '' : '<button class="btn-piccolo" data-a="modoClassica">↺ Classica</button>'}
+  ${L.modo === 'CLASSICA' || modo().senzaCarte ? '' : '<button class="btn-piccolo" data-a="modoClassica">↺ Classica</button>'}
   <button class="btn-piccolo toggle ${L.senzaGM ? 'on' : ''}" data-a="senzaGM" title="Chi si prenota sceglie tra 4 risposte sul suo telefono">🤖 Senza game master</button></div>`;
 
 // ---------- Trivia "Il Vinile": turno, tiri e gettoni (le squadre sono i nomi del segnapunti) ----------
@@ -185,6 +219,16 @@ const testata = (tag, colore = 'var(--rosa)') => `<div class="testata" style="--
 
 function vLettore() {
   const b = branoLettore();
+  if (modo().senzaCarte && !b) {
+    return `<div class="schermo">${testata('🎧 Solo canzoni')}
+      <h1 class="centro">Pronti?</h1>
+      <p class="centro tenue">Niente carte: l'app pesca a caso fra ${filtra(giocabili(), modo()).length} canzoni dal ${modo().da} al ${modo().a}, senza ripeterle.</p>
+      <h3 class="centro">Difficoltà dello spezzone</h3>${sceltaLivello()}
+      <p class="centro tenue small">Facile: il ritornello · Medio: lo spezzone scelto · Difficile: 6 secondi</p>
+      ${rigaModo()}
+      ${BZ.aperto ? pannelloBuzzer() : '<div class="riga centro"><button class="btn-piccolo" data-a="buzzApri">🔔 Collega i telefoni (buzzer)</button></div>'}
+      ${barra('<button class="btn-pri btn-grande" data-a="lettoreProssima">▶ Inizia a giocare</button>')}</div>`;
+  }
   if (!L.attivo && !b) {
     return `<div class="schermo">${testata('🃏 Lettore carte')}
       <h1 class="centro">Pronti?</h1>
@@ -209,6 +253,7 @@ function vLettore() {
   }
   const m = modo();
   const continua = (m.tipo ?? b.tipo) === 'continua';
+  const etichetta = m.senzaCarte ? '🎧 Solo canzoni' : `🃏 Carta ${esc(L.id)}`;
   const chiede = (m.trivia ? null : m.chiede) ?? (continua ? 'Continua il testo: quando la musica si ferma, cantate come prosegue' : 'Indovina titolo e artista'); // mazzo espansione e Trivia: segue la carta
   const consegna = L.modo !== 'CLASSICA'
     ? `<div class="consegna ${continua ? 'continua' : ''}" ${m.colore ? `style="--rc:${esc(m.colore)}"` : ''}>${m.icona} ${esc(m.nome)}<small>${esc(chiede)}</small></div>
@@ -225,11 +270,12 @@ function vLettore() {
     ? `${cartaSol(L.id)}<div class="riga centro"><button data-a="lettoreSeguito">▶ ${continua ? 'Senti come continua' : 'Ascolta ancora un po\''}</button></div>`
     : `<div class="carta-dorso"><span class="nome-gioco">TORMENTONE</span><button class="btn-giallo btn-grande" data-a="lettoreRivela">👀 Rivela la soluzione</button></div>`;
   const avvia = L.attivo ? '' : '<p class="centro tenue">Tocca ▶ per ascoltare. Per le prossime carte usa "Scansiona": partiranno da sole.</p>';
-  return `<div class="schermo" style="--rc:${continua ? 'var(--arancio)' : 'var(--rosa)'}">${testata(`🃏 Carta ${esc(L.id)}`, continua ? 'var(--arancio)' : 'var(--rosa)')}
+  return `<div class="schermo" style="--rc:${continua ? 'var(--arancio)' : 'var(--rosa)'}">${testata(etichetta, continua ? 'var(--arancio)' : 'var(--rosa)')}
     ${consegna}${info}${pannelloModo(m, b, L)}${suonaInModo(m, b, L) ? disco({ cambia: 'lettoreProssima' }) + avvia : ''}${timer}${sol}
+    ${m.senzaCarte && !L.rivelato ? sceltaLivello() : ''}
     ${m.trivia ? pannelloTrivia() : ''}
     ${BZ.aperto ? pannelloBuzzer() : '<div class="riga centro"><button class="btn-piccolo" data-a="buzzApri">🔔 Collega i telefoni (buzzer)</button></div>'}
-    ${barra('<button class="btn-pri btn-grande" data-a="lettoreProssima">📷 Prossima carta</button>')}</div>`;
+    ${barra('<button class="btn-pri btn-grande" data-a="lettoreProssima">' + (m.senzaCarte ? '⏭ Prossima canzone' : '📷 Prossima carta') + '</button>')}</div>`;
 }
 
 function vBuzzer() {
@@ -310,6 +356,7 @@ export const AZ_KIT = {
     render();
   },
   apriLettore() {
+    tornaAlleCarte();
     L.fase = L.attivo ? 'scan' : L.fase;
     if (!L.attivo) L.id = null;
   },
@@ -328,6 +375,7 @@ export const AZ_KIT = {
   async lettoreProssima() {
     audio.stop();
     if (BZ.stato !== 'attesa') disarma();
+    if (modo().senzaCarte) { pescaCanzone(); return; }
     if (!L.attivo) { await AZ_KIT.iniziaLettore(); return; }
     L.fase = 'scan';
   },

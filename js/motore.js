@@ -253,6 +253,7 @@ function vHome() {
     ${equalizer(21)}
     <div class="menu-home">
       <button class="btn-pri btn-grande" data-a="vai" data-s="lettore">🃏 Leggi le carte</button>
+      <a class="btn tasto-largo" href="#m/CANZONI">🎧 Solo canzoni 2010-2026</a>
       <div class="tasti">
         <button class="tasto" style="--tc:var(--rosa)" data-a="vai" data-s="buzzer"><span class="ico">🔔</span>Buzzer</button>
         <button class="tasto" style="--tc:var(--ciano)" data-a="vai" data-s="timer"><span class="ico">⏱</span>Timer</button>

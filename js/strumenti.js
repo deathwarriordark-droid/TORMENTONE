@@ -17,7 +17,7 @@ impostaFonteTv(() => {
   const m = modo();
   const resto = restoTimer();
   return {
-    modo: { icona: m.icona, nome: m.nome, chiede: m.chiede, colore: m.colore || null }, // colore: mazzo espansione
+    modo: { icona: m.icona, nome: m.nome, chiede: m.chiede, colore: m.colore || null, senzaCarte: !!m.senzaCarte }, // colore: mazzo espansione
     carta: b ? L.id : null,
     senzaGM: L.senzaGM,
     timer: { durata: T.durata, resto, corre: !!T.fine, visibile: !!T.fine || resto < T.durata * 1000 },
