@@ -2,6 +2,7 @@
 import { D, giocabili, filtra } from './dati.js';
 import { esc, qrSvg, idDaTesto, toast } from './util.js';
 import * as audio from './audio.js';
+import { prepara, pronta, tieniSolo } from './anteprime.js';
 import { suoni } from './suoni.js';
 import { disco, cartaSol, barra, coloreNome } from './ui.js';
 import { accendiCamera, cercaCarta, fermaRicerca, spegniCamera, cameraAccesa } from './scanner.js';
@@ -33,6 +34,7 @@ function spezzone(b, livello = L.livello) {
 }
 
 function suonaCarta(b, { seguito = false } = {}) {
+  if (modo().senzaCarte) { suonaAnteprima(b, seguito); return; }
   const [ini, fin] = spezzone(b);
   const m = modo();
   if (seguito) audio.suona(b.youtubeId, fin, fin + DURATA);
@@ -47,7 +49,8 @@ export const branoLettore = () => (L.id ? D.perId.get(L.id) : null);
 export function playLettore() {
   const b = branoLettore();
   if (!b) return;
-  if (audio.videoCorrente() === b.youtubeId && audio.statoAudio !== 'errore') audio.play();
+  const src = modo().senzaCarte ? pronta(b.id) : b.youtubeId;
+  if (src && audio.videoCorrente() === src && audio.statoAudio !== 'errore') audio.play();
   else suonaCarta(b);
 }
 
@@ -80,6 +83,7 @@ export function scegliModo(k) {
     spegniCamera();
     if (BZ.stato !== 'attesa') disarma();
     Object.assign(L, { attivo: false, fase: 'scan', id: null });
+    preparaProssima();
   } else localStorage.setItem('tormentone.modo', k);
   toast(`Modalità: ${m.icona} ${m.nome}`);
   suoni.giusto();
@@ -88,21 +92,46 @@ export function scegliModo(k) {
 
 // ---------- solo canzoni (senza carte) ----------
 const USCITE = 'tormentone.uscite'; // brani già usciti: non si ripetono nemmeno dopo una ricarica
-/** Pesca e suona un brano a caso degli anni della modalità. Va chiamata dentro un tocco (sblocca l'audio). */
-function pescaCanzone() {
-  const pool = filtra(giocabili(), modo()).filter((b) => !b.ritirata);
-  let uscite = [];
-  try { uscite = JSON.parse(localStorage.getItem(USCITE)) || []; } catch { /* elenco rovinato: si riparte */ }
-  let liberi = pool.filter((b) => !uscite.includes(b.id));
-  if (!liberi.length) {
-    toast('Canzoni finite: si rimescola tutto');
-    uscite = [];
-    liberi = pool.filter((b) => b.id !== L.id);
+const ANTEPRIMA = { facile: [0, 20], medio: [0, 12], difficile: [0, 6] }; // secondi dell'anteprima di 30"
+const canzoni = () => filtra(giocabili(), modo()).filter((b) => !b.ritirata && D.anteprime[b.id]);
+let prossima = null; // la canzone dopo, già scaricata
+
+function leggiUscite() {
+  try { return JSON.parse(localStorage.getItem(USCITE)) || []; } catch { return []; }
+}
+
+/** Sceglie e scarica in anticipo la prossima canzone, così al tocco parte subito. */
+function preparaProssima() {
+  if (!prossima) {
+    const uscite = leggiUscite();
+    let liberi = canzoni().filter((b) => !uscite.includes(b.id));
+    if (!liberi.length) liberi = canzoni().filter((b) => b.id !== L.id); // finite: si ricomincia, ma non dalla stessa
+    prossima = liberi[Math.floor(Math.random() * liberi.length)];
   }
-  const b = liberi[Math.floor(Math.random() * liberi.length)];
+  prepara(prossima.id).catch(() => {}); // senza rete si riprova al momento di suonarla
+}
+
+/** Suona la prossima canzone. Va chiamata dentro un tocco (sblocca l'audio). */
+function pescaCanzone() {
+  preparaProssima();
+  const b = prossima;
+  let uscite = leggiUscite();
+  if (uscite.includes(b.id)) { toast('Canzoni finite: si rimescola tutto'); uscite = []; }
   localStorage.setItem(USCITE, JSON.stringify([...uscite, b.id]));
   L.attivo = true;
   apriCarta(b.id, { pescata: true });
+  prossima = null;
+  preparaProssima();
+  tieniSolo([b.id, prossima.id]);
+}
+
+function suonaAnteprima(b, seguito) {
+  const [ini, fin] = seguito ? [ANTEPRIMA[L.livello][1], null] : ANTEPRIMA[L.livello];
+  if (pronta(b.id)) { audio.suonaFile(pronta(b.id), ini, fin); return; }
+  audio.stop();
+  audio.imposta('carica');
+  const attesa = () => L.id === b.id && modo().senzaCarte && audio.statoAudio === 'carica'; // nel frattempo si può cambiare o uscire
+  prepara(b.id).then((u) => { if (attesa()) audio.suonaFile(u, ini, fin); }, () => { if (attesa()) audio.imposta('errore'); });
 }
 
 /** Esce da "Solo canzoni": torna la modalità delle carte di prima e il lettore riparte da "Inizia a giocare" (fotocamera). */
@@ -222,9 +251,9 @@ function vLettore() {
   if (modo().senzaCarte && !b) {
     return `<div class="schermo">${testata('🎧 Solo canzoni')}
       <h1 class="centro">Pronti?</h1>
-      <p class="centro tenue">Niente carte: l'app pesca a caso fra ${filtra(giocabili(), modo()).length} canzoni dal ${modo().da} al ${modo().a}, senza ripeterle.</p>
+      <p class="centro tenue">Niente carte e niente pubblicità: l'app pesca a caso fra ${canzoni().length} canzoni dal ${modo().da} al ${modo().a}, senza ripeterle.</p>
       <h3 class="centro">Difficoltà dello spezzone</h3>${sceltaLivello()}
-      <p class="centro tenue small">Facile: il ritornello · Medio: lo spezzone scelto · Difficile: 6 secondi</p>
+      <p class="centro tenue small">${Object.entries(ANTEPRIMA).map(([k, [, f]]) => `${LIVELLI[k]}: ${f} secondi`).join(' · ')}</p>
       ${rigaModo()}
       ${BZ.aperto ? pannelloBuzzer() : '<div class="riga centro"><button class="btn-piccolo" data-a="buzzApri">🔔 Collega i telefoni (buzzer)</button></div>'}
       ${barra('<button class="btn-pri btn-grande" data-a="lettoreProssima">▶ Inizia a giocare</button>')}</div>`;

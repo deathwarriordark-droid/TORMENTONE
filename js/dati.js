@@ -1,11 +1,11 @@
-export const D = { brani: [], mazzi: [], quiz: [], parole: [], perId: new Map() };
+export const D = { brani: [], mazzi: [], quiz: [], parole: [], anteprime: {}, perId: new Map() }; // anteprime: { id: numero Deezer }
 
 export async function caricaDati() {
-  const nomi = ['brani', 'mazzi', 'quiz', 'parole'];
-  const [brani, mazzi, quiz, parole] = await Promise.all(
+  const nomi = ['brani', 'mazzi', 'quiz', 'parole', 'anteprime'];
+  const [brani, mazzi, quiz, parole, anteprime] = await Promise.all(
     nomi.map((n) => fetch(`dati/${n}.json`, { cache: 'no-cache' }).then((r) => r.json()))
   );
-  Object.assign(D, { brani, mazzi, quiz, parole, perId: new Map(brani.map((b) => [b.id, b])) });
+  Object.assign(D, { brani, mazzi, quiz, parole, anteprime, perId: new Map(brani.map((b) => [b.id, b])) });
 }
 
 /** Brani che si possono ascoltare (hanno un video). */

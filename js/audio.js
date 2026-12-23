@@ -8,12 +8,13 @@ let ascoltatore = () => {};
 let corrente = null; // { videoId, inizio, fine }
 let aFine = false; // la pausa l'abbiamo data noi a fine spezzone
 let sbloccando = false; // riproduzione muta di sblocco in corso
+const lettore = new Audio(); // secondo lettore, per i file audio diretti (anteprime): niente YouTube, niente pubblicità
 
 export let statoAudio = 'vuoto';
 
 export const onAudio = (f) => { ascoltatore = f; };
 
-function imposta(s) {
+export function imposta(s) {
   statoAudio = s;
   document.body.dataset.audio = s;
   ascoltatore(s);
@@ -40,6 +41,7 @@ export function initAudio() {
         },
         onStateChange: (e) => {
           nascondiTitolo();
+          if (corrente?.file) return; // sta suonando un file: gli eventi in ritardo di YouTube non contano
           if (sbloccando) { // primo tocco: il player ha suonato in muto, ora è sbloccato
             if (e.data === 1) { sbloccando = false; player.pauseVideo(); player.unMute(); }
             return;
@@ -48,7 +50,7 @@ export function initAudio() {
           else if (e.data === 2) { imposta(aFine ? 'fine' : 'pausa'); aFine = false; }
           else if (e.data === 0) imposta('fine');
         },
-        onError: () => { clearTimeout(guardia); imposta('errore'); },
+        onError: () => { if (corrente?.file) return; clearTimeout(guardia); imposta('errore'); },
       },
     });
   };
@@ -60,11 +62,41 @@ export function initAudio() {
 
 // Ferma lo spezzone quando arriva a "fine"
 setInterval(() => {
-  if (statoAudio === 'suona' && corrente?.fine && player?.getCurrentTime?.() >= corrente.fine) {
+  if (statoAudio !== 'suona' || !corrente?.fine) return;
+  if (corrente.file) {
+    if (lettore.currentTime >= corrente.fine) { aFine = true; lettore.pause(); }
+  } else if (player?.getCurrentTime?.() >= corrente.fine) {
     aFine = true;
     player.pauseVideo();
   }
 }, 150);
+
+// ---------- file audio diretti ----------
+lettore.addEventListener('playing', () => { if (corrente?.file) { clearTimeout(guardia); imposta('suona'); } });
+lettore.addEventListener('pause', () => { if (corrente?.file && statoAudio === 'suona') { imposta(aFine || lettore.ended ? 'fine' : 'pausa'); aFine = false; } });
+lettore.addEventListener('ended', () => { if (corrente?.file) imposta('fine'); });
+lettore.addEventListener('error', () => { if (corrente?.file) { clearTimeout(guardia); imposta('errore'); } });
+
+function avviaLettore() {
+  lettore.play().catch((e) => { if (e.name === 'NotAllowedError' && corrente?.file) imposta('bloccato'); }); // il browser vuole un tocco su ▶
+}
+
+/** Suona un file audio (url o blob) da "inizio" a "fine". Come suona(), va chiamata dentro un tocco. */
+export function suonaFile(url, inizio = 0, fine = null) {
+  clearTimeout(guardia);
+  sbloccando = false;
+  inCoda = null;
+  const stesso = corrente?.file && corrente.videoId === url;
+  corrente = { videoId: url, inizio, fine, file: true };
+  aFine = false;
+  imposta('carica');
+  if (!stesso) lettore.src = url;
+  lettore.currentTime = inizio;
+  // la schermata di blocco del telefono non deve svelare il titolo
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: 'TORMENTONE' });
+  avviaLettore();
+  guardia = setTimeout(() => { if (statoAudio === 'carica') imposta('bloccato'); }, 8000);
+}
 
 /**
  * Da chiamare DENTRO un tocco dell'utente, una volta sola: fa partire il player in muto e lo ferma.
@@ -97,15 +129,21 @@ export function suona(videoId, inizio = 0, fine = null) {
 }
 
 export function play() {
+  if (corrente?.file) {
+    if (statoAudio === 'fine') lettore.currentTime = corrente.inizio;
+    avviaLettore();
+    return true;
+  }
   if (!pronto || !corrente) return false;
   if (statoAudio === 'fine') player.seekTo(corrente.inizio, true);
   player.playVideo();
   return true;
 }
 
-export const pausa = () => pronto && player.pauseVideo();
+export const pausa = () => (corrente?.file ? lettore.pause() : pronto && player.pauseVideo());
 
 export function daCapo() {
+  if (corrente?.file) { lettore.currentTime = corrente.inizio; avviaLettore(); return; }
   if (!pronto || !corrente) return;
   player.seekTo(corrente.inizio, true);
   player.playVideo();
@@ -115,6 +153,7 @@ export function stop() {
   clearTimeout(guardia);
   inCoda = null;
   corrente = null;
+  lettore.pause();
   if (pronto) player.stopVideo();
   imposta('vuoto');
 }
