@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <title>TORMENTONE – Carte da stampare</title>
-  <!-- stampa.html?mazzo=musica|quiz|parole|mimo|imprevisti|malus|modi|punteggio|trivia|tutti|esp-<id espansione>&base=<indirizzo gioco>&ids=A,B&eco -->
+  <!-- stampa.html?mazzo=musica|quiz|parole|mimo|imprevisti|malus|modi|app|punteggio|trivia|tutti|esp-<id espansione>&base=<indirizzo gioco>&ids=A,B&eco -->
   <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&family=Righteous&family=Monoton&family=Pacifico&family=Bebas+Neue&family=Press+Start+2P&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/carte.css">
+  <link rel="stylesheet" href="css/carte-app.css">
   <style>
     body { margin: 0; background: #777; font-family: "Outfit", sans-serif; }
     .barra-stampa { position: sticky; top: 0; z-index: 5; display: flex; gap: .6em; align-items: center; flex-wrap: wrap; padding: .7em 1em; background: #120a24; color: #fff; }
@@ -27,6 +28,7 @@
       <option value="punteggio">🏁 Tabellone segnapunti</option>
       <option value="trivia">💿 Tabellone Trivia (2 fogli)</option>
       <option value="modi">🧭 Carte modalità</option>
+      <option value="app">📱 Carte dell'app (copertina + QR)</option>
       <option value="tutti">Tutti i mazzi</option>
       <optgroup label="Mazzi espansione" id="espansioni"></optgroup>
     </select>
@@ -38,6 +40,7 @@
   <script src="vendor/qrcode.js"></script>
   <script type="module">
     import { caricaGrafica, fogli, cartaMusica, cartaQuiz, cartaParola, cartaMimo, cartaImprevisto, carteMalus, carteModi, cartaModoEsp, fogliPunteggio, fogliTrivia, terneMimo, TEMI } from './js/admin/carte.js';
+    import { carteApp } from './js/admin/carte-app.js';
     import { caricaEspansioni, inEspansione } from './js/espansioni.js';
     const p = new URLSearchParams(location.search);
     const base = p.get('base') || new URL('index.html', location.href).href;
@@ -60,6 +63,7 @@
       imprevisti: async () => (await json('imprevisti')).map((i) => cartaImprevisto(i, g)),
       malus: async () => carteMalus(await json('malus'), g),
       modi: async () => carteModi(base, g),
+      app: async () => carteApp(base), // fuori da "tutti": hanno una grafica tutta loro
       punteggio: async () => null, // fogli interi, non carte
       trivia: async () => null,
     };
@@ -70,7 +74,7 @@
     }
     // colore dei cartoncini su cui si stampano i mazzi (le carte extra non hanno fondo: il colore è il cartoncino)
     const CARTONCINO = { musica: 'bianco', parole: 'giallo', quiz: 'verde', mimo: 'azzurro', imprevisti: 'arancione chiaro', malus: 'arancione scuro' };
-    const scelti = sel.value === 'tutti' ? Object.keys(MAZZI).filter((m) => !m.startsWith('esp-')) : [sel.value];
+    const scelti = sel.value === 'tutti' ? Object.keys(MAZZI).filter((m) => !m.startsWith('esp-') && m !== 'app') : [sel.value];
     let html = '';
     let n = 0;
     for (const m of scelti) {

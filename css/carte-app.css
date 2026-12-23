@@ -1,0 +1,16 @@
+/* Carte dell'app (js/admin/carte-app.js): bordo bianco come le carte da gioco, così un taglio impreciso non si vede. */
+.ap, .con-bordo .ap { background: #fff; box-shadow: none; --ink: #160b2e; }
+.ap > svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.ap-logo { position: absolute; left: 0; right: 0; top: 6.3mm; text-align: center; font-family: "Bungee", sans-serif; line-height: .86; transform: rotate(-5deg); }
+.ap-logo .l1 { font-size: 11.2mm; }
+.ap-logo .l2 { font-size: 15.2mm; }
+.ap-logo .l1, .ap-logo .l2 { color: var(--t1); -webkit-text-stroke: 1.5mm var(--ink); paint-order: stroke fill;
+  text-shadow: .3mm .4mm 0 var(--ink), .6mm .8mm 0 var(--ink), .9mm 1.2mm 0 var(--ink), 1.2mm 1.6mm 0 var(--ink); }
+.ap-logo .l2 { color: var(--t2); }
+.ap-logo .o { width: .74em; height: .74em; margin: 0 .07em; vertical-align: -.02em; overflow: visible; }
+.ap-qr { position: absolute; left: 15.3mm; top: 32.8mm; width: 32.4mm; height: 32.4mm; }
+.ap-qr svg { width: 100%; height: 100%; display: block; }
+.ap-testa { position: absolute; left: 0; right: 0; top: 4.9mm; text-align: center; font-family: "Bungee", sans-serif; font-size: 4.6mm; color: #fff; -webkit-text-stroke: 1mm var(--ink); paint-order: stroke fill; }
+.ap-piede { position: absolute; left: 4mm; right: 4mm; top: 71.6mm; text-align: center; color: #fff; }
+.ap-piede b { display: block; font: 400 6.1mm/1 "Bungee", sans-serif; color: var(--t2); -webkit-text-stroke: 1.2mm var(--ink); paint-order: stroke fill; text-shadow: .6mm .8mm 0 var(--ink); }
+.ap-piede span { display: inline-block; margin-top: 1.9mm; padding: .9mm 2.6mm; border-radius: 99px; background: var(--ink); font-size: 2mm; font-weight: 600; white-space: nowrap; }
